@@ -1,0 +1,28 @@
+{
+  "verified_at_bangkok": "2026-11-17T17:25:40.343682+07:00",
+  "branch": "codex/draft-2-validation",
+  "baseline_commit": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "inventory_sha256_matches": true,
+  "payload_files_verified_again": 1381,
+  "payload_bytes": 1143017139,
+  "backup_hash_mismatches": [],
+  "source_files_changed_since_capture": [
+    "checklist.md"
+  ],
+  "expected_source_changes": [
+    "checklist.md (D2-01 progress and evidence links)"
+  ],
+  "baseline_code_configs_data_artifacts_reports_preserved": true,
+  "git_restore_location": "C:\\Users\\ADMIN\\research-backups\\adaptive-lad\\draft2-baseline-20261117T171811+0700-e262bba\\verification_git_restore",
+  "restored_git_head": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "restored_frozen_config_matches_head": true,
+  "git_restore_log": "Cloning into 'C:\\Users\\ADMIN\\research-backups\\adaptive-lad\\draft2-baseline-20261117T171811+0700-e262bba\\verification_git_restore'...\n",
+  "markdown_documents_checked": 6,
+  "existing_local_links_checked": 39,
+  "missing_links": [],
+  "new_document_trailing_whitespace": [],
+  "quality_gates_or_scientific_audit_run": false,
+  "new_experiments_run": false,
+  "off_machine_backup_verified": false,
+  "supervisor_confirmation_received": false
+}

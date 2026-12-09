@@ -1,5 +1,12 @@
 # Final experimental analysis
 
+> Draft 2 revision, 18 November 2026: the RQ2 mechanism interpretation below is
+> corrected using [the 180-run ablation](ablation_study.md). Original primary
+> numerical tables remain as captured; use [numerical errata](analysis_audit_v1.md)
+> and [paired statistical analysis](statistical_analysis.md) for audited rounding
+> and uncertainty. Historical initial-checkpoint identity remains unverified
+> (D2-02.5); reconstructed ablation checkpoints do not close that gap.
+
 ## Evidence and protocol
 
 The primary result contains 120 unique held-out test runs: six scenarios, four methods,
@@ -62,10 +69,29 @@ persistence zero.
 ![Drift signals](figures/drift_signals.png)
 
 Answer to RQ2: magnitude alone is insufficient because S5 can look stronger than a real
-drift window. Persistence plus the transient guard separates S5 from S1--S4 in this
-protocol. New-template rate distinguishes emergence from frequency drift, while S6
+drift window. The persistence threshold rejects the five-window S5 burst in full V1.
+The transient guard adds no independent blocking effect once that threshold is met: its
+condition requires persistence below the same minimum. The D2-04 A0/A3 comparison
+confirmed equal trigger decisions/relevant state across 2,100 windows and identical
+saved predictions in all 30 scenario/seed pairs. A1 removes only the persistence gate
+and retains guard dependencies; its effects and the other component removals are in
+[the exploratory ablation report](ablation_study.md). D2-05 minimum stress
+(18 November 2026) found proposed false requests in 3/3 S7 and
+3/3 S8 seeds; read [stress testing](stress_testing.md) for candidate
+contamination and recovery diagnostics. This extends the five-window control
+with 10/20-window bursts; S9/S10/S11 and broader robustness remain open. New-template rate distinguishes emergence
+from frequency drift, while S6
 establishes the stationary signal floor. These are controlled separability results, not
 a claim that the same thresholds transfer unchanged to every production log stream.
+
+D2-06 diagnostic replay (18 November 2026) traces the actual update rather than
+inferring learning from action counts. On S3/S4, mean newly added vocabulary entries
+are 3.2/3.0; mean 99.5%/100.0% of injected-benign
+false positives in the aligned 206--259 interval remain OOV. The audit distinguishes
+not-observed/outside-buffer templates from eligibility rejection, cropping and known
+top-k misses. These cases do not justify blaming all residual error on epochs or delay.
+See [emergence and contamination analysis](emergence_failure_analysis.md) for per-seed
+template lineage, actual training targets and fixed-input checkpoint probes.
 
 ## RQ3 -- Does selective adaptation improve quality without unsafe updates?
 
@@ -74,6 +100,22 @@ Compared with static, the proposed method raises overall F1 by .429 (S1), .549 (
 for both frequency scenarios and .526/.484 for sudden/gradual emergence. The proposed
 method performs exactly one update in every primary S1--S4 run, no update in any S5--S6
 run, and therefore has FAR 0 across all five test seeds.
+
+The D2-05 minimum extension adds 10/20-window anomaly bursts with the same no-adaptation
+target: proposed makes false requests in 3/3 S7 and 3/3 S8 seeds.
+See [stress testing](stress_testing.md) for contamination, anomaly recall and common
+recovery quality: mean proposed common-recovery F1 is 0.099/0.097
+for S7/S8 versus paired static 0.964. The primary FAR=0 observation
+is limited to its original S1--S6
+conditions and does not establish safety for arbitrary anomaly durations.
+
+D2-06 additionally records selected buffers, incoming tail, deduplicated pool, exact
+sampled targets and retained replay. In these runs the incoming tail is 20,000 events
+and the actual pool/targets are 40,000, below the frozen 300,000-sequence cap; five
+epochs expose 200,000 targets per update. S3/S4 training targets contain no true
+anomalies, while long-burst updates do. Cleaner retained replay after a recovery
+update does not erase anomaly exposure in the pool that just trained. These are
+measured operator/exposure facts, not an isolated proof of one remedy.
 
 The safety filter is observable-label-free. In the seed-1101 primary diagnostics each
 action receives 30,000 buffered events. It rejects all 150 fixed background anomalies

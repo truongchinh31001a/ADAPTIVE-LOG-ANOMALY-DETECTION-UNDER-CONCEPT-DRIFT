@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-11-19T09:41:24.684561+07:00",
+  "destination": "E:\\backups\\adaptive-lad\\thunderbird-pilot\\20261119T093951",
+  "files_verified": 285,
+  "bytes_verified": 2457033324,
+  "method": "SHA-256 of source before/after copy and destination readback",
+  "scope": "Thunderbird pilot, compressed source, prefix, processed data, code/configs/tests",
+  "location": "E drive on this machine; not an off-machine/cloud backup",
+  "manifest_sha256": "4e99a43e8c57460a973efa732adc527b914b08c5f09f443b6045e5fa77e923c8"
+}

@@ -1,0 +1,7 @@
+variant: A1
+base_policy: configs/policy/default.yaml
+persistence_gate_enabled: false
+new_template_branch_enabled: true
+transient_guard_enabled: true
+hysteresis_enabled: true
+recurrence_filter_enabled: true

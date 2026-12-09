@@ -1,0 +1,48 @@
+dataset_id: hdfs_v1
+canonical_name: Hadoop Distributed File System v1
+source_url: https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1
+source_record: https://zenodo.org/records/8196385
+acquired_at: '2026-11-19'
+citation: Xu et al., SOSP 2009; Zhu et al., Loghub, ISSRE 2023.
+label_unit: block trace; no event-level ground truth
+license_or_terms: Research/academic use; retain Loghub license notice and cite source.
+  Notice in data/bronze/hdfs_v1/README.md.
+archive:
+  path: data/bronze/hdfs_v1/HDFS_v1.zip
+  size_bytes: 186645559
+  md5: 76a24b4d9a6164d543fb275f89773260
+  sha256: 04f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01
+raw:
+  path: data/bronze/hdfs_v1/HDFS.log
+  size_bytes: 1577982906
+  lines: 11175629
+  sha256: 0783096174d7832c618337f9609e06e04abd86ddd7089b3c12b407e63bfebc52
+labels:
+  path: data/bronze/hdfs_v1/anomaly_label.csv
+  sha256: 1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8
+processed:
+  path: data/silver/hdfs_v1/baseline_v1/sessions.parquet
+  sha256: 5177ff89e0b3bc8050d2d8c233073aad70e7723a86b24b8d9195f9c07469f3ce
+  parser_templates: 47
+  split_summary:
+  - split: train
+    blocks: 6021
+    anomalous_blocks: 2694
+    event_memberships: 75441
+  - split: purged
+    blocks: 151372
+    anomalous_blocks: 3740
+    event_memberships: 3676598
+  - split: validation
+    blocks: 2634
+    anomalous_blocks: 392
+    event_memberships: 46225
+  - split: test
+    blocks: 415034
+    anomalous_blocks: 10012
+    event_memberships: 7377365
+config: configs/experiments/hdfs_baseline_v1.yaml
+protocol: docs/hdfs_baseline_protocol_v1.md
+notes: Static block baseline only. Full-lifetime purging removes 151372 blocks and
+  strongly affects train population. No adaptation ground truth, no AD/FAR. BGL and
+  Thunderbird unchanged.

@@ -1,0 +1,46 @@
+{
+  "status": "no_adoption_both_domains",
+  "reported_on": "2026-12-04",
+  "baseline_decisions": {
+    "thunderbird": "no_adoption",
+    "hdfs_v1": "no_adoption"
+  },
+  "adopted_baseline": null,
+  "gates": {
+    "each_run_maximum_fpr": 0.01,
+    "minimum_recall": 0.8,
+    "minimum_coverage": 0.99
+  },
+  "operator_validated_for_new_scores": false,
+  "policy_readiness": false,
+  "hdfs_scope": "offline complete recorded-trace classification",
+  "controlled_adaptation_ground_truth": "Not established for external domains",
+  "deferred": [
+    "V2R-04.3/04.4 sampler retraining/results",
+    "V2R-05 new family",
+    "operator/reference/trigger validation",
+    "policy matrix",
+    "holdout scoring"
+  ],
+  "reason": "Approved r1 finite grid exhausted; no candidate meets every-run gates. Coverage deficits support a future registered hypothesis, not causal proof.",
+  "candidate_config_state_sha256": {
+    "src/adaptive_lad/experiments/baseline_followup.py": "f879018ea830b1d4da96f874fe91009195e52d7c96e57ee29409aa69ca6527ea",
+    "configs/experiments/baseline_followup_v2r.yaml": "457bc063d564e2926dfa085a81da8d9d720283fa6379ef69807a9282747be103",
+    "docs/baseline_followup_protocol_v2r.md": "bd7b03e2318261744cf1f7c7751ebb9ad1e2f276199ebcdcdae72ed6ad9c8459",
+    "scripts/freeze_baseline_followup_v2r.py": "b43becdc30dbb4d19854ed71fda88b0c4a0e6c685a3bffea04a02cda5246b7b2",
+    "scripts/run_baseline_followup_v2r.py": "b2e71603e031952cb296414c874bc01c328a0bf2e296f52106ac1c607e85e77a",
+    "tests/test_baseline_followup.py": "22ba706950c315f154de5ad80d05428602cd59f860a7792fb22b9e711fe24ccb"
+  },
+  "actual_incremental": {
+    "fits": 2,
+    "evaluations": 26,
+    "tb_forward_passes": 0,
+    "training_only_audit_jobs": 2
+  },
+  "cumulative": {
+    "baseline_fits": 14,
+    "baseline_evaluations": 85,
+    "baseline_plus_oov_evaluations": 91,
+    "historical_update_arms_separate": 15
+  }
+}

@@ -1,0 +1,116 @@
+revision: baseline_followup_v2r_r1
+protocol: docs/baseline_followup_protocol_v2r.md
+classification: exploratory_development_preflight_then_separately_requested_stages
+controls: artifacts/v2r/01/baseline_followup_v2r_r1
+output: artifacts/{dataset}/v2r/baseline_followup_v2r_r1/{stage}
+seeds: [101, 202, 303]
+evaluation_split: detector_validation
+fit_split: normal_train_only
+forbidden_scoring: [policy_validation, exploratory_evaluation, reserved_holdout]
+execution_stages: [calibrate, count, coverage]
+retraining_and_new_model_family: deferred_new_protocol_and_budget
+thunderbird:
+  events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+  split_assignment: data/silver/thunderbird/v2/validation_design_v2_r1/split_assignment.parquet
+  parent: L20_k9_continuous
+  parent_root: artifacts/thunderbird/v2/baseline_validation_v2_r1/development
+  initial_vocabulary_size: 979
+  train_events: 2000000
+  normal_train_events: 1993410
+  evaluation_events: 2000000
+  anomaly_events: 156363
+  initial_oov_events: 2088
+  context: continuous_causal_host_with_all_observed_train_warmup
+  calibration:
+    multipliers: [0.5, 1.0, 2.0, 4.0, 8.0, 16.0]
+    scale: parent_state_score_scale_normal_training_nll_quantile_0.95
+    prediction: initial_oov_OR_nll_strictly_greater_than_scale_times_multiplier
+    shared_config_across_seeds: multiplier_not_seed_specific_validation_threshold
+    new_fits: 0
+    new_full_population_forward_passes: 0
+    logical_evaluations: 18
+hdfs_v1:
+  sessions: data/silver/hdfs_v1/v2/baseline_validation_v2_r1/sessions.parquet
+  assignment: data/silver/hdfs_v1/v2/validation_design_v2_r1/block_assignment.parquet
+  materialization: data/silver/hdfs_v1/v2/baseline_validation_v2_r1/materialization_manifest.json
+  parent_root: artifacts/hdfs_v1/v2/baseline_validation_v2_r1/development
+  parent: L20_k9
+  initial_vocabulary_size: 18
+  normal_train_blocks: 108683
+  evaluation_blocks: 114932
+  anomaly_blocks: 2579
+  evaluation_event_memberships: 2413445
+  task: offline_complete_recorded_trace_classification
+  parser_availability: causal_ids_with_retrospective_block_end_proxy
+  count:
+    detector: pca_reconstruction
+    feature_variants: [relative_count, relative_count_plus_log_length]
+    feature_vocabulary: frozen_normal_train_vocabulary_plus_OTHER
+    frequency: event_count_per_template_divided_by_total_block_events
+    length: log1p_total_block_events
+    scaler: StandardScaler_fit_on_normal_train_only
+    pca_retained_variance: 0.95
+    pca_solver: full
+    score: mean_squared_standardized_reconstruction_error
+    threshold_quantiles: [0.95, 0.99, 0.995, 0.999]
+    quantile_method: linear
+    minimum_threshold: 1.0e-12
+    prediction: initial_oov_block_OR_score_strictly_greater_than_threshold
+    initial_oov_groups: frozen_deeplog_vocabulary_block_presence
+    deterministic_seed: 0
+    detector_fits: 2
+    logical_evaluations: 8
+coverage:
+  phase: V2R-04.1_train_only_audit
+  datasets: [thunderbird, hdfs_v1]
+  context_length: 20
+  training_targets: 300000
+  parent_training_epochs: 5
+  rare_template_maximum_training_events: 100
+  context_signature: pandas_64bit_hash_context_and_target_nonproof_of_exact_uniqueness
+  inspect_seeds_for_identical_target_uid_order: [101, 202, 303]
+  normal_filtering_context_rule: preserve_original_stitching_no_context_change
+  detector_fits: 0
+  evaluations: 0
+selection:
+  each_run: {maximum_normal_fpr: 0.01, minimum_recall: 0.80, minimum_coverage: 0.99}
+  primary: mean_f1_among_candidates_eligible_in_every_seed
+  tie_f1_tolerance: 0.005
+  tie_break: [lower_mean_normal_fpr, lower_mean_decision_seconds, lexical_candidate_id]
+  deterministic: one_actual_fit_evaluation_per_feature_threshold_not_three_seed_replications
+  no_eligible: no_adoption_no_grid_extension
+  minimum_anomaly_subgroup: 50
+  minimum_normal_oov_subgroup: 100
+  unsupported_subgroup: inconclusive_no_positive_safety_claim
+  policy_readiness: false_operator_and_availability_validation_still_required
+budget:
+  accounting_revision: additive_does_not_replace_or_reset_V2_r1
+  previous_baseline_fits: 12
+  previous_baseline_evaluations: 59
+  previous_oov_fits: 0
+  previous_oov_evaluations: 6
+  previous_historical_update_arms: 15
+  previous_historical_update_sgd_interventions: 9
+  incremental_maximum_detector_fits: 2
+  incremental_maximum_logical_evaluations: 26
+  incremental_maximum_tb_full_population_forward_passes: 0
+  incremental_hdfs_population_scoring_passes: 2
+  cumulative_baseline_fit_cap_after_scope: 14
+  cumulative_baseline_evaluation_cap_after_scope: 85
+  cumulative_baseline_plus_oov_evaluation_cap_after_scope: 91
+  historical_update_arms_accounted_separately: true
+  coverage_audit_jobs: 2
+  maximum_workers: 2
+  threads_per_worker: 1
+  maximum_aggregate_worker_tree_rss_gib: 22
+  minimum_free_workspace_gib: 15
+  minimum_free_backup_gib: 20
+  maximum_additional_workspace_gib: 12
+  maximum_smoke_minutes: 10
+  maximum_minutes_per_run: 30
+  maximum_wall_hours_per_stage: 2
+  on_limit: stop_preserve_attempt_no_automatic_grid_or_budget_extension
+preservation:
+  mutable_progress_docs: [checklist.md, docs/checklist_external_validation_v2.md, docs/checklist_baseline_followup_v2.md]
+  exposure: docs/oov_exposure_v2.csv
+  holdout_reservation: artifacts/v2_plan/02/validation_design_v2_r1/thunderbird_holdout_reservation.json

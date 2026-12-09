@@ -1,0 +1,69 @@
+{
+  "created_at_utc": "2026-11-19T07:34:01.781545+00:00",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "package_version": "0.1.0",
+  "decisions": {
+    "thunderbird": {
+      "decision": "reject_for_adoption",
+      "diagnostic_only": true,
+      "parent_eligible": false,
+      "global_gates_pass": false,
+      "subgroup_support_pass": false,
+      "recall_preserved_observed": true,
+      "lower_mean_normal_oov_fpr": false,
+      "mean_f1_preserved": true,
+      "normal_oov_units": 2070,
+      "anomaly_oov_units": 18,
+      "online_admission_or_quarantine": false,
+      "policy_extension_ready": false
+    },
+    "hdfs_v1": {
+      "decision": "reject_for_adoption",
+      "diagnostic_only": true,
+      "parent_eligible": false,
+      "global_gates_pass": false,
+      "subgroup_support_pass": false,
+      "recall_preserved_observed": true,
+      "lower_mean_normal_oov_fpr": false,
+      "mean_f1_preserved": true,
+      "normal_oov_units": 3,
+      "anomaly_oov_units": 651,
+      "online_admission_or_quarantine": false,
+      "policy_extension_ready": false
+    }
+  },
+  "variant": "frozen_parameter_signature_target_alias",
+  "config": "configs/experiments/oov_study_v2.yaml",
+  "config_sha256": "4f17d8570980a10932f1e0eae693ad6bb8d9e0dca9bd8236377fc69e537fb047",
+  "execution_freeze_sha256": "08041e154af1b24176300ca93bb04fd8b9c0efb9bcceccfaf409daf4e4b84fb2",
+  "catalogue_versions": {
+    "thunderbird": {
+      "frozen_at": "2026-11-19T07:24:25.876836+00:00",
+      "source_rows": 1993410,
+      "normal_train_only": true,
+      "catalogue_sha256": "ac40bd2a9597a74b120b1eeb60c57e99ad6d58534a8f5316e597f34088955f62",
+      "source_cutoff": 2000000,
+      "eligible_signatures": 32173,
+      "before_validation_lookup": true
+    },
+    "hdfs_v1": {
+      "frozen_at": "2026-11-19T07:25:22.848662+00:00",
+      "normal_train_only": true,
+      "source_rows": 2589194,
+      "source_blocks": 108683,
+      "catalogue_sha256": "7caf3985f79cff74c6e35628cbad3961596da3d93bd3f70fdd32a174fc85afb0",
+      "eligible_signatures": 5348,
+      "before_validation_lookup": true
+    }
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "normalization_code_sha256": "b175268a30350310b3d2f5afbfdd073be5281e5252e70eea3b656fb93d760560",
+  "initial_current_vocabulary_identical": true,
+  "no_policy_adoption": true,
+  "full_fits": 0
+}

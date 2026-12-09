@@ -1,0 +1,63 @@
+experiment_id: oov_study_v2_r1
+protocol: docs/oov_study_protocol_v2.md
+classification: diagnostic_development_no_adoption_without_gates
+seeds: [101, 202, 303]
+fit_split: normal_train_only_catalogue_no_sgd
+evaluation_split: detector_validation
+unscored: [policy_validation, exploratory_evaluation, thunderbird_holdout]
+variant: frozen_parameter_signature_target_alias
+normalization:
+  version: narrow_parameters_r1
+  masks: [process_pid_in_brackets, ipv4_and_optional_port, hdfs_block_identifier, prefixed_hex_address]
+  whitespace: collapse
+  preserve: [severity, error_words, usernames, paths, numeric_statuses, numeric_counts, bare_hex]
+catalogue:
+  minimum_observations: 5
+  minimum_distinct_hosts_or_blocks: 2
+  require_unique_normal_train_template: true
+  require_same_component: true
+  validation_extension: false
+operator:
+  target_alias_only: true
+  context_uses_original_template_codes: true
+  top_k: 9
+  vocabulary_expansion: false
+  online_admission: false
+  quarantine: false
+  sgd: false
+  unmapped_oov: anomaly
+  known_target_predictions: unchanged
+datasets:
+  thunderbird:
+    events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+    parent: L20_k9_continuous
+    checkpoint_context: L20
+    initial_vocabulary_size: 979
+  hdfs_v1:
+    sessions: data/silver/hdfs_v1/v2/baseline_validation_v2_r1/sessions.parquet
+    raw: data/bronze/hdfs_v1/HDFS.log
+    parent: L20_k9
+    checkpoint_context: L20
+    initial_vocabulary_size: 18
+    task: offline_recorded_trace_exploratory
+selection:
+  each_seed: {maximum_normal_fpr: 0.01, minimum_recall: 0.80, minimum_coverage: 0.99}
+  require_lower_mean_normal_oov_fpr: true
+  require_no_lower_mean_f1: true
+  maximum_subgroup_recall_drop: 0.02
+  minimum_anomaly_subgroup: 50
+  minimum_normal_oov_subgroup: 100
+  unsupported_group: inconclusive_not_pass
+  no_eligible_parent: diagnostic_only_no_policy_extension
+budget:
+  maximum_full_fits: 0
+  maximum_development_evaluations: 6
+  maximum_workers: 1
+  torch_threads: 1
+  maximum_rss_gib: 22
+  maximum_stage_hours: 2
+  maximum_minutes_per_seed: 30
+  minimum_free_d_gib: 15
+  minimum_free_e_gib: 20
+controls: artifacts/v2_plan/04/oov_study_v2_r1
+output: artifacts/{dataset}/v2/oov_study_v2_r1/development

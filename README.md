@@ -86,6 +86,20 @@ template-frequency config explicitly for the engineering baseline.
 
 ## Repository map
 
+The separate Thunderbird external pilot is specified in
+[`docs/thunderbird_pilot_protocol_v1.md`](docs/thunderbird_pilot_protocol_v1.md).
+It refits DeepLog on a bounded chronological training prefix and keeps V1 policy
+settings unchanged. Preparation and execution commands are in the
+[`Thunderbird source README`](data/bronze/thunderbird/README.md). Natural alert
+labels support detection metrics; adaptation delay and false adaptation rate are
+unavailable without independent drift/adaptation ground truth.
+
+The HDFS_v1 block baseline has a separate
+[`protocol`](docs/hdfs_baseline_protocol_v1.md) and
+[`report`](reports/hdfs_baseline_v1.md). It uses complete block traces, block-level
+labels and purged chronological splits. Commands are in the
+[`HDFS source README`](data/bronze/hdfs_v1/README.md).
+
 ```text
 configs/                  frozen data, detector, drift, policy, and experiment settings
 data/                     bronze/silver/gold/scenario/result zones (large files ignored)

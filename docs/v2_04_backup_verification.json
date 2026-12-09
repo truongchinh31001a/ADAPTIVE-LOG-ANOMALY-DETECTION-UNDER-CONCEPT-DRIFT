@@ -1,0 +1,36 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2-oov-study\\20261119T143452",
+  "files_verified": 260,
+  "bytes_verified": 96052290,
+  "manifest_sha256": "01fc9fdbccf9620556b52e9903907189baca23464c36d129f4e5eb9d786542bc",
+  "method": "source SHA-256 before/after copy and destination readback",
+  "predecessor_files_preserved": 5472,
+  "mismatches": 0,
+  "required_predecessor_packages": [
+    "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+    "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639",
+    "E:\\backups\\adaptive-lad\\v2-baseline-detector\\20261119T140454"
+  ],
+  "off_machine": false,
+  "scope": "V2-04 incremental; source raw/development/checkpoints referenced in prior packages",
+  "final_checks": {
+    "payload_source_destination_hashes_match": true,
+    "files": 260,
+    "V2_04_completed_tasks": 6,
+    "checked_tasks_total": 31,
+    "future_stages_unchecked": true,
+    "pytest": "83 passed in 16.32s",
+    "ruff": "pass;97 files formatted",
+    "mypy_source_files": 37,
+    "yaml_configs": 47,
+    "paired_evaluations": 6,
+    "checkpoint_restores": 6,
+    "accepted_aliases": 0,
+    "changed_predictions": 0,
+    "detector_fits_or_sgd": 0,
+    "holdout_unopened": true,
+    "policy_validation_unscored": true,
+    "decisions": "reject both;no policy extension",
+    "predecessor_files_preserved": 5472
+  }
+}

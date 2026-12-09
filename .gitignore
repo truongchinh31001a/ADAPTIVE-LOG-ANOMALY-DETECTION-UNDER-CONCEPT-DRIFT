@@ -36,3 +36,11 @@ notebooks/.ipynb_checkpoints/
 !reports/figures/.gitkeep
 !reports/tables/.gitkeep
 
+# Track source instructions/license while keeping the new raw dataset local.
+!data/bronze/thunderbird/
+data/bronze/thunderbird/*
+!data/bronze/thunderbird/README.md
+!data/bronze/hdfs_v1/
+data/bronze/hdfs_v1/*
+!data/bronze/hdfs_v1/README.md
+

@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-11-19T10:17:50.434015+07:00",
+  "scope": "Synthesis only; no new model executions or tuning",
+  "source_sha256": {
+    "reports\\tables\\thunderbird_pilot_v1_raw_results.csv": "9463c783bd8423e0f4c3450131f50d4816b3883f09cccdd49dfeeaaad3c8545a",
+    "reports\\tables\\thunderbird_pilot_v1_summary.csv": "96343208643393e58d36e7526a64433c25a826a1ab100f62f59148af16195db6",
+    "reports\\tables\\hdfs_baseline_v1_raw_results.csv": "68b16a55473106d0f14c40674a87f2abbd57411c77af990fccc3ac0d9dc74ed4",
+    "reports\\tables\\hdfs_baseline_v1_summary.csv": "762ea37881db2fe3d216e6a50a20638a9efaf38be2b7cfb75acf820babe8ec86",
+    "reports\\tables\\hdfs_baseline_v1_oov_diagnostics.csv": "aa49bdb590ed72f272996271f9d5b045fd174426af5d05fcccf3d68dfd4980a1",
+    "reports\\thunderbird_pilot_v1.md": "762cbf8c0312e02fa3b4cee871ca01e061ab942cd0bfeceb536904543235ac6c",
+    "reports\\hdfs_baseline_v1.md": "1f03140cfc9785d89e5cf55de246c01844d52147fdfcea3e6972a9410dfc83e8"
+  },
+  "thunderbird_executions": 12,
+  "hdfs_static_fits": 3,
+  "hdfs_evaluated_splits": 6,
+  "computed": {
+    "thunderbird_f1_delta_proposed_minus_static": -0.006429829084879598,
+    "thunderbird_f1_relative_change": -0.2562121576835791,
+    "thunderbird_fp_relative_change": 0.3544775682209629,
+    "hdfs_validation_prevalence": 0.14882308276385725,
+    "hdfs_test_prevalence": 0.02412332483603753,
+    "hdfs_validation_normal_false_positive_rate": 0.006690454950936664,
+    "hdfs_test_normal_false_positive_rate": 0.0618764741997554
+  }
+}

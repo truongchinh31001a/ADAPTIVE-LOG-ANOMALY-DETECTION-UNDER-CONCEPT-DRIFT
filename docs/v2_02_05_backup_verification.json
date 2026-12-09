@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-11-19T12:37:41.107856+07:00",
+  "destination": "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639",
+  "files_verified": 409,
+  "bytes_verified": 1466836504,
+  "method": "source SHA-256 before/after copy and destination readback",
+  "baseline_guard_files": 4927,
+  "baseline_mismatches": 0,
+  "baseline_package_required": "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+  "scope": "incremental V2-02/05 + source/config/docs/tests; V1 raw referenced in baseline package",
+  "off_machine": false,
+  "manifest_sha256": "eed6c2bbda7b4e73df4685f72123a788fe4c6ad77306a641b4db59aae34dcf95",
+  "final_checks": {
+    "completed_stages": {
+      "V2-02": "7/7 design with subgroup/offline limitations",
+      "V2-05": "7/7 minimum diagnostic scope; no adoption"
+    },
+    "checked_tasks": 19,
+    "future_stages_unchecked": true,
+    "metric_rows": 150,
+    "historical_arms": 15,
+    "checkpoint_restores": 15,
+    "new_full_detector_fits": 0,
+    "sgd_interventions": 9,
+    "observed_selection_training_lineage": [
+      {
+        "seed": 1101,
+        "observed": 30000,
+        "selected": 29064,
+        "rejected": 936,
+        "effective_incoming": 20000,
+        "old_replay": 20000,
+        "sampled_targets_sgd_arms": 40000,
+        "optimizer": "fresh Adam per SGD call; frozen original trainer",
+        "source_audit_sha256": "fe74ec3fb99399823f48faa10d677d58e22a89a3344f9259cd08516b34248be1"
+      },
+      {
+        "seed": 1202,
+        "observed": 30000,
+        "selected": 29089,
+        "rejected": 911,
+        "effective_incoming": 20000,
+        "old_replay": 20000,
+        "sampled_targets_sgd_arms": 40000,
+        "optimizer": "fresh Adam per SGD call; frozen original trainer",
+        "source_audit_sha256": "9630c78a9ac0411709173d6c6edbe82c4b7d133c949d1db05521a1276aa362e7"
+      },
+      {
+        "seed": 1303,
+        "observed": 30000,
+        "selected": 29122,
+        "rejected": 878,
+        "effective_incoming": 20000,
+        "old_replay": 20000,
+        "sampled_targets_sgd_arms": 40000,
+        "optimizer": "fresh Adam per SGD call; frozen original trainer",
+        "source_audit_sha256": "ce37fe4be3a30efd0fdcd426c55daa8b50d184bef992fd5c8fdc54aa3b3d5aa6"
+      }
+    ],
+    "holdout_unopened": true,
+    "hdfs_online_ready": false,
+    "anomaly_oov_support_ready": false,
+    "active_dataset_metadata_synchronized": true,
+    "quality": {
+      "pytest": "75 passed in 13.29s",
+      "ruff": "pass",
+      "format": "pass",
+      "mypy_source_files": 35,
+      "yaml_configs": 45
+    }
+  }
+}

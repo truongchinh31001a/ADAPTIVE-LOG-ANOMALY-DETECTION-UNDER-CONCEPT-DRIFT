@@ -1,0 +1,31 @@
+dataset_id: thunderbird
+canonical_name: Thunderbird Supercomputer Log Dataset
+source_url: https://zenodo.org/records/8196385/files/Thunderbird.tar.gz?download=1
+source_record: https://zenodo.org/records/8196385
+acquired_at: '2026-11-19'
+citation: Oliner and Stearley, DSN 2007; Zhu et al., Loghub, ISSRE 2023.
+license_or_terms: Research/academic use; retain Loghub license notice, reference repository
+  and cite paper. Notice included in data/bronze/thunderbird/README.md.
+archive:
+  path: data/bronze/thunderbird/Thunderbird.tar.gz
+  size_bytes: 2016100298
+  md5: 0891b048df2919dc78c99c4428686b44
+  sha256: 228f8589b7cd569b727c5da654c647aa538dd3dd95541e675a40523c5fff37cf
+subset:
+  path: data/bronze/thunderbird/Thunderbird_prefix_2000000.log
+  line_count: 2000000
+  sha256: 3b811ee9db2b9c1955895005f2d04d1e56ec07181c75775ed511a24edc5307ee
+  selection: first physical source lines, fixed before model results
+processed:
+  path: data/silver/thunderbird/pilot_v1/events.parquet
+  sha256: 3a3c727a9b794bd6c469dc4cd30d638c1d28a747d80229c670c3d3402442ff3b
+  total_logs: 2000000
+  normal_logs: 1993410
+  alerts: 6590
+  templates: 982
+  first_timestamp: '2005-11-09T08:05:01+00:00'
+  last_timestamp: '2005-11-12T01:14:25+00:00'
+config: configs/experiments/thunderbird_pilot_v1.yaml
+protocol: docs/thunderbird_pilot_protocol_v1.md
+notes: Frozen-policy transfer with refitted DeepLog; natural chronology; no adaptation/drift
+  ground truth. Train/validation have zero alert support. BGL remains unchanged.

@@ -1,0 +1,65 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2-baseline-detector\\20261119T140454",
+  "files_verified": 473,
+  "bytes_verified": 1507060910,
+  "manifest_sha256": "dbd9b5dcacb61833e874cfa2fc29ed13b6caf7129252b14e3af4b37a782242d3",
+  "method": "SHA-256 source before/after copy and destination readback",
+  "off_machine": false,
+  "predecessor_guard_files": 5173,
+  "mismatches": 0,
+  "required_prior_packages": [
+    "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+    "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639"
+  ],
+  "scope": "V2-03 incremental package; frozen Thunderbird development referenced in prior V2 backup",
+  "covered_metrics_supplement": {
+    "previous_manifest_sha256": "24bc8e5c562cac9bfad520b869808b2c7c4367396424feb32592cfcbf8ab0b15",
+    "added_files": [
+      {
+        "path": "scripts/finalize_baseline_metrics_v2.py",
+        "bytes": 6229,
+        "sha256": "c7bf1abef87a5cb8f77bccae5babd1db46226ca395d3a475f7b125990ff927d8"
+      },
+      {
+        "path": "artifacts/v2_plan/03/baseline_validation_v2_r1/covered_only_metrics.json",
+        "bytes": 2906,
+        "sha256": "7dc076e5769b8359f313389d70a5a1bb738ad04d6b3dcb32eedfb076393dc4b1"
+      },
+      {
+        "path": "reports/tables/baseline_validation_v2_covered_only.csv",
+        "bytes": 686,
+        "sha256": "4cfe1c5a040392c68b651b9db9fe49f54d6cbe2a619af90a9bd26779f39aff9f"
+      },
+      {
+        "path": "artifacts/v2_plan/03/baseline_validation_v2_r1/covered_metrics_finalization.json",
+        "bytes": 806,
+        "sha256": "ef6bf57defddb85f487233af8dae0eff78c3c5f78bebbef30ee2f403fe16e9f1"
+      },
+      {
+        "path": "artifacts/v2_plan/03/baseline_validation_v2_r1/quality/covered_metrics_finalizer.log",
+        "bytes": 46,
+        "sha256": "39c3dc67c451eb192c150c58df16f8b1d66e6c2e92befe842a1f5807e52e794e"
+      }
+    ],
+    "reason": "complete required covered-only evidence, no model rerun"
+  },
+  "final_checks": {
+    "source_and_destination_readback_files": 473,
+    "all_payload_hashes_match": true,
+    "V2_03_completed_tasks": 6,
+    "checked_tasks_total": 25,
+    "future_stages_unchecked": true,
+    "pytest": "79 passed in 17.34s",
+    "ruff": "all checks passed;91 files formatted",
+    "mypy_source_files": 36,
+    "yaml_configs": 46,
+    "full_fits": 12,
+    "logical_evaluations": 59,
+    "independent_checkpoint_restores": 12,
+    "covered_only_metrics_seeds": 3,
+    "holdout_unopened": true,
+    "policy_validation_unscored": true,
+    "no_eligible_baseline": true,
+    "predecessor_files_preserved": 5173
+  }
+}

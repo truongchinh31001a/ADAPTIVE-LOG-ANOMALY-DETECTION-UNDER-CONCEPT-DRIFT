@@ -1,0 +1,22 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2r-semantic-lsa\\20261205T213135+0700",
+  "files_verified": 224,
+  "bytes_verified": 357664508,
+  "mismatches": 0,
+  "manifest_sha256": "da142ca2b5f9c30cdc113b68577932f31735a0f22f87c3b9c359b8dddd123daa",
+  "off_machine": false,
+  "required_upstream_packages": [
+    "E:\\backups\\adaptive-lad\\v2r-sampling\\20261205T012918+0700"
+  ],
+  "source_input_hashes_unchanged": 433,
+  "incremental": {
+    "composite_fits": 3,
+    "idf_components": 1,
+    "svd_components": 3,
+    "ridge_components": 3,
+    "evaluations": 12,
+    "validation_score_passes": 3
+  },
+  "progress": "27/27 scope addressed; supervised05.3 deferred/N/A",
+  "policy_ready": false
+}

@@ -1,0 +1,46 @@
+{
+  "verified_at_bangkok": "2026-11-18T14:09:12.085931+07:00",
+  "session_id": "20261118T131854+0700",
+  "source": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\bgl\\stress_v1\\20261118T131854+0700",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-stress\\20261118T131854+0700",
+  "files_copied_and_sha256_verified": 655,
+  "bytes_copied": 280930627,
+  "inventory_sha256": "395773cf36cc98622106d7519eb5e37e42814d1ef9af3a185241a1b5755276fc",
+  "d2_05_minimum_scope_complete": true,
+  "checklist_items_complete": [
+    "D2-05.1",
+    "D2-05.2",
+    "D2-05.3",
+    "D2-05.5",
+    "D2-05.6",
+    "D2-05.8"
+  ],
+  "deferred_or_not_triggered": [
+    "D2-05.4",
+    "D2-05.7",
+    "D2-05.9"
+  ],
+  "excluded_extensions": [
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "tests_passed": 54,
+  "quality_gates_all_exit_zero": true,
+  "test_executions": 48,
+  "validation_executions": 12,
+  "control_comparisons_passed": 24,
+  "paired_groups": 12,
+  "baseline_files_checked": 1381,
+  "all_other_original_files_unchanged": true,
+  "d2_04_session_files_unchanged": 1387,
+  "candidate_exposures_recomputed": 5850000,
+  "requests_recomputed": 195,
+  "historical_checkpoint_gap_still_open": true,
+  "off_machine_backup": false,
+  "inventory_excludes": [
+    "backup_inventory.json",
+    "verification.json",
+    "project/docs/d2_05_backup_verification.json"
+  ]
+}

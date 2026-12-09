@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-thesis-appendices\\20261209T170012+0700",
+  "files_verified": 17,
+  "bytes_verified": 323589,
+  "mismatches": 0,
+  "payload_manifest_sha256": "5aa78ac1bd7904e7be536431527df7774436d9de8b9057f915eb3b35ee18c506",
+  "upstream_package": "E:\\backups\\adaptive-lad\\draft2-thesis-conclusion\\20261209T121720+0700",
+  "upstream_manifest_sha256": "f652b6302a69610fab9cb535e58226051b1bf146c9631d5bff8fea0a71fb5d64",
+  "source_inputs_verified": 26,
+  "Google_Docs": "https://docs.google.com/document/d/1iEBJWbMjs-oMKliLbSZrJS_F6zCIIop20SduTU3dR4g/edit",
+  "scope": "Documentation increment: appendices, working bibliography, two PNG/PDF assets, verification and publication evidence; not a full cloud export or standalone scientific/data backup.",
+  "D2_07_12_complete": false,
+  "off_machine": false,
+  "fits": 0,
+  "evaluations": 0,
+  "model_forwards": 0,
+  "holdout_opened": false,
+  "metadata_sidecar_manifest": "metadata_sidecar_manifest.json"
+}

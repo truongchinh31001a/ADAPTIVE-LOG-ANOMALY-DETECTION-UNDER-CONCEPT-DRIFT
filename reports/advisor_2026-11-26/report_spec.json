@@ -1,0 +1,1082 @@
+{
+  "title": "Báo cáo tiến độ nghiên cứu",
+  "updated": "26/11/2026",
+  "sections": [
+    [
+      {
+        "text": "BÁO CÁO TIẾN ĐỘ NGHIÊN CỨU",
+        "role": "title"
+      },
+      {
+        "text": "Adaptive Log Anomaly Detection under Concept Drift",
+        "role": "subtitle"
+      },
+      {
+        "text": "Cập nhật: 26/11/2026. Kết quả thực nghiệm đã chốt đến 19/11/2026",
+        "role": "meta"
+      },
+      {
+        "text": "Mục đích: báo cáo kết quả hiện có và xin ý kiến thầy về phạm vi thử nghiệm bổ sung.",
+        "role": "body"
+      },
+      {
+        "text": "1. Nhận định chính",
+        "role": "h1"
+      },
+      {
+        "text": "Policy thích nghi có lợi trong một số kịch bản BGL có drift được kiểm soát, nhưng chưa chứng minh khả năng chuyển giao ổn định. Stress test với anomaly kéo dài đã tạo phản ví dụ: policy cập nhật sai và làm giảm mạnh khả năng phát hiện sau burst.",
+        "role": "body"
+      },
+      {
+        "text": "Trên hai bộ dữ liệu bổ sung, Thunderbird còn nhiều false positive; HDFS_v1 còn nhiều false negative. Sau vòng validation V2, chưa có baseline nào đồng thời đạt ba ngưỡng FPR, recall và coverage đã đặt cho project. Vì vậy, chưa có cơ sở mở tiếp ma trận policy hoặc chọn một update operator để sử dụng.",
+        "role": "body"
+      },
+      {
+        "text": "Đề xuất xin xác nhận: thử calibration NLL trên Thunderbird, baseline PCA theo phân bố template/độ dài trên HDFS và audit coverage mẫu train. V2R-01 mới hoàn tất khóa thiết kế và kiểm tra đầu vào; các nhánh bổ sung chưa chạy.",
+        "role": "body"
+      },
+      {
+        "text": "[[TABLE_STATUS]]",
+        "role": "table",
+        "id": "TABLE_STATUS"
+      },
+      {
+        "text": "Định hướng đóng góp",
+        "role": "h2"
+      },
+      {
+        "text": "Trọng tâm là quyết định khi nào nên hoặc không nên thích nghi: parser Drain3 theo thứ tự thời gian → DeepLog dự đoán template kế tiếp → bằng chứng thay đổi phân bố/template mới/anomaly → persistence và transient guard → chọn mẫu không dùng nhãn tại thời điểm quyết định → update. Đối chứng gồm static, periodic, naive và proposed. Hiện bằng chứng tập trung vào một họ parser/detector; chưa thể khẳng định độc lập với mọi mô hình.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "2. BGL: hiệu quả và giới hạn của policy",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "Primary: 6 kịch bản × 4 phương pháp × 5 seeds = 120 runs. BGL được replay theo protocol có kiểm soát và chèn thay đổi; S6 không chèn drift. Bảng ghi overall F1; riêng cột cuối chỉ đo sau update. Dấu ± là sample SD giữa các model seeds.",
+        "role": "body"
+      },
+      {
+        "text": "[[TABLE_BGL]]",
+        "role": "table",
+        "id": "TABLE_BGL"
+      },
+      {
+        "text": "¹ Chỉ proposed. S1–S4 có 1 update/seed; delay trung bình 5,0 / 11,8 / 5,0 / 8,0 cửa sổ. S5–S6 không update. FAR quan sát bằng 0 trong primary; kết quả này không mở rộng tự động sang các stress case.",
+        "role": "caption"
+      },
+      {
+        "text": "[[FIG_PRIMARY]]",
+        "role": "image",
+        "id": "FIG_PRIMARY",
+        "path": "D:/code/ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT/reports/advisor_2026-11-26/fig1_bgl_primary_stress.png"
+      },
+      {
+        "text": "Hình 1. Mean ± sample SD. (a) Overall F1 của primary, n=5 seeds. (b) F1 trên cùng vùng recovery 240–259, n=3; S5/S7/S8 là burst dài 5/10/20 cửa sổ. Nguồn: primary_summary_audited_v1.csv; stress_v1_summary.csv.",
+        "role": "caption"
+      },
+      {
+        "text": "Ablation cho thấy persistence đổi độ trễ lấy sự thận trọng: bỏ persistence làm S5 F1 giảm 0,992 → 0,653, nhưng giúp phản ứng sớm ở S1. Bỏ transient guard cho kết quả giống policy đầy đủ trong protocol đã thử; chưa chứng minh lợi ích độc lập của guard.",
+        "role": "body"
+      },
+      {
+        "text": "Ở S7/S8, proposed tạo 2 false update requests/seed (FAR 2/70 = 2,857%), ở cả 3 seeds. Recovery F1 chỉ khoảng 0,099/0,097, so với static khoảng 0,964. Đây là phản ví dụ trực tiếp với claim “anomaly kéo dài vẫn được bảo vệ”.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "3. Chuyển giao dataset và thiết kế validation",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "Pilot V1: kết quả trên chronology tự nhiên",
+        "role": "h2"
+      },
+      {
+        "text": "[[TABLE_V1]]",
+        "role": "table",
+        "id": "TABLE_V1"
+      },
+      {
+        "text": "Thunderbird V1 xử lý 2 triệu dòng đầu: train/validation không có alert, còn 6.590 alerts ở test đều initial-OOV (ngoài vocabulary lúc khởi tạo) và bị buộc báo anomaly. Recall 100% chưa chứng minh năng lực phát hiện anomaly dùng template đã biết. HDFS V1 purge 151.372 block vượt ranh giới split (26,32%); train chỉ còn 3.327 normal blocks, dễ thiên lệch về trace kết thúc sớm.",
+        "role": "body"
+      },
+      {
+        "text": "Validation V2: sửa vai trò dữ liệu và kiểm tra support",
+        "role": "h2"
+      },
+      {
+        "text": "[[TABLE_SUPPORT]]",
+        "role": "table",
+        "id": "TABLE_SUPPORT"
+      },
+      {
+        "text": "Thunderbird mở rộng train thành 2 triệu dòng, chỉ fit phần normal. HDFS khôi phục toàn bộ 575.061 block; gán split theo thời điểm cuối cùng được ghi nhận của block. Đây là phân loại trace hồi cứu offline: timestamp cuối không phải cơ chế xác nhận block đã đóng trong vận hành online.",
+        "role": "body"
+      },
+      {
+        "text": "V2 tái sử dụng một phần dữ liệu đã xem ở V1, nên là development/exploratory. Không dùng chênh lệch V1 test và V2 validation để tuyên bố cải thiện held-out. Thunderbird giữ lại [01/12, 08/12/2005) UTC chưa mở; support của holdout chưa được xác nhận. HDFS chưa có holdout độc lập; 230.111 block exploratory-evaluation vẫn chưa score.",
+        "role": "body"
+      },
+      {
+        "text": "Không gộp F1 event của Thunderbird với F1 block của HDFS để xếp hạng hay tính trung bình. Hai dataset thiếu adaptation ground truth, nên adaptation delay và false adaptation rate (FAR) là N/A; FPR phát hiện vẫn tính được từ nhãn nguồn.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "4. Baseline V2: chưa đạt điều kiện thích nghi",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "V2-03 đã thực hiện 12 fits và 59 evaluations: 48 grid evaluations, 9 contrasts và 2 đối chứng OOV-only. Development seeds: 101/202/303. Các biến thể dưới đây là cấu hình chẩn đoán; chưa được chọn làm baseline triển khai.",
+        "role": "body"
+      },
+      {
+        "text": "[[TABLE_BASELINE]]",
+        "role": "table",
+        "id": "TABLE_BASELINE"
+      },
+      {
+        "text": "Gate kỹ thuật hiện tại của project: normal FPR ≤1%, anomaly recall ≥80%, coverage ≥99% ở từng seed/run. Đây là tiêu chí làm việc để xin thầy góp ý, chưa phải yêu cầu đã được thầy phê duyệt. Chưa có variant nào đạt đồng thời ba gate.",
+        "role": "body"
+      },
+      {
+        "text": "[[FIG_GATES]]",
+        "role": "image",
+        "id": "FIG_GATES",
+        "path": "D:/code/ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT/reports/advisor_2026-11-26/fig2_baseline_gates.png"
+      },
+      {
+        "text": "Hình 2. Baseline chẩn đoán L20/k=9: cột = mean, thanh sai số = sample SD, chấm = 3 seeds. Đường đứt = gate. Nguồn: baseline_validation_v2_summary.csv và oov_study_v2_per_seed.csv; OOV contrast giữ nguyên toàn bộ predictions của baseline.",
+        "role": "caption"
+      },
+      {
+        "text": "Thunderbird: 156.345 known-template anomalies đều được phát hiện, nhưng FPR còn cao. HDFS: recall trên 1.928 known-template anomalies chỉ khoảng 38,81%; phần initial-OOV đóng góp đáng kể vào TP.",
+        "role": "body"
+      },
+      {
+        "text": "Đổi cách gộp HDFS theo fraction giảm FPR nhưng recall còn 41,48%. Chỉ giữ full-context cho F1 0,4904 và coverage 39,57%, bỏ qua khoảng 60,43% block; không thể gọi đây là cải thiện deployable. OOV-only cũng không đạt gate ở cả hai domain.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "5. OOV và tác động riêng của update",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "V2-04: alias OOV theo chữ ký tham số",
+        "role": "h2"
+      },
+      {
+        "text": "Quy tắc chỉ dùng normal train, yêu cầu chữ ký cùng component, ít nhất 5 quan sát và 2 hosts/blocks, ánh xạ duy nhất. Kết quả: Thunderbird chấp nhận 0/2.088 OOV events; HDFS chấp nhận 0/953 OOV event-memberships. Sáu paired evaluations không đổi một prediction nào; không có detector fit mới.",
+        "role": "body"
+      },
+      {
+        "text": "Chưa đủ bằng chứng để gọi OOV là nguyên nhân duy nhất. Ngay cả loại hết OOV false positives, với known decisions giữ nguyên, FPR Thunderbird vẫn 2,21–4,43% tùy seed. Nếu giữ known decisions của HDFS, recall tối đa vẫn chỉ khoảng 54,26%. Nhóm Thunderbird anomaly-OOV n=18 và HDFS normal-OOV n=3 quá nhỏ để khẳng định hiệu quả theo subgroup.",
+        "role": "body"
+      },
+      {
+        "text": "V2-05: can thiệp A–E tại cùng thời điểm trên Thunderbird V1",
+        "role": "h2"
+      },
+      {
+        "text": "15 arms = 5 can thiệp × 3 seeds lịch sử. Cùng checkpoint M0 và mẫu đầu vào được chọn; can thiệp sau window 85, chấm tương lai 86–199 (1,14 triệu events). Bảng ghi mean ± sample SD của F1 và mean FPR.",
+        "role": "body"
+      },
+      {
+        "text": "[[TABLE_UPDATE]]",
+        "role": "table",
+        "id": "TABLE_UPDATE"
+      },
+      {
+        "text": "B giống hệt A vì vocabulary không thực sự mở rộng (871 classes ở mọi arm). C/E cùng 40.000 targets, 395 optimizer steps; D chỉ 79 steps, nên phải ghi rõ khác biệt ngân sách. Cấu hình E tốt hơn A về F1 ở 3/3 seeds nhưng FPR vẫn quá cao; chưa đủ để chọn operator.",
+        "role": "body"
+      },
+      {
+        "text": "Mẫu update có contamination bằng 0 theo nhãn nguồn vẫn làm C giảm chất lượng ở tương lai. Ngược lại, FPR trên old-normal probe của C giảm từ 22,03% xuống 18,65%; chỉ nhìn dữ liệu cũ sẽ bỏ qua tác hại phía sau. Recall tương lai 100% bị chi phối bởi OOV: không có known-template anomaly support. Replay E đồng thời đổi sample identities và context; chưa cô lập được riêng tác động coverage.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "6. Đề xuất bổ sung đang chờ xác nhận",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "V2R-01 đã hoàn tất 4/4: khóa giả thuyết, dữ liệu, protocol và ngân sách; kiểm tra checkpoint/cached-score alignment và hashes. Toàn vòng V2R hiện hoàn tất 4/27 đầu việc. Số scientific fits, evaluations và model forward mới đều bằng 0; các số bên dưới là ngân sách dự kiến.",
+        "role": "body"
+      },
+      {
+        "text": "[[TABLE_PROPOSAL]]",
+        "role": "table",
+        "id": "TABLE_PROPOSAL"
+      },
+      {
+        "text": "Thunderbird: dùng ngưỡng NLL liên tục thay quyết định top-k; scale tính từ normal train, hệ số chung cho cả ba seeds là {0,5; 1; 2; 4; 8; 16}. Initial-OOV vẫn luôn báo anomaly. Không chọn threshold riêng theo seed đẹp nhất; không cần fit hoặc forward mới.",
+        "role": "body"
+      },
+      {
+        "text": "HDFS: dùng 18 template classes của normal train + OTHER. So sánh tần suất tương đối với tần suất tương đối cộng log1p(length); độ dài thô là tổng raw counts nên không coi đó là thông tin độc lập. StandardScaler, full-SVD PCA giữ 95% phương sai và residual quantiles {0,95; 0,99; 0,995; 0,999} đều fit trên normal train. Đây là 2 fits deterministic, không nhân lặp để tạo n=3 giả.",
+        "role": "body"
+      },
+      {
+        "text": "Cơ sở tham khảo và giới hạn suy luận",
+        "role": "h2"
+      },
+      {
+        "text": "LogAnomaly [1] gợi ý cần xét cả quan hệ tuần tự lẫn định lượng; từ đó đề xuất contrast count/length, không coi là tái lập LogAnomaly. LogSD [2] đặt vấn đề học từ tần suất log, hỗ trợ động cơ audit mẫu hiếm; audit này chưa phải triển khai LogSD. LogRobust [3] là hướng biểu diễn ngữ nghĩa có giám sát; nếu dùng phải tách khỏi so sánh normal-only. Các công trình chưa chứng minh những thay đổi đề xuất sẽ giải quyết được lỗi trên split hiện tại.",
+        "role": "body"
+      },
+      {
+        "text": "Giữ nguyên gate và split; nếu không cấu hình nào đạt thì ghi nhận no-adoption. Chỉ cân nhắc sampler retraining hoặc tối đa một family mới sau audit, với protocol và budget riêng. Baseline đạt gate vẫn chưa đủ mở policy: cần kiểm tra operator, score/reference/trigger và thời điểm dữ liệu thực sự sẵn có. Giới hạn thực thi đã khóa: tối đa 2 workers, RSS tổng 22 GiB, thêm 12 GiB lưu trữ, 30 phút/run và 2 giờ/stage.",
+        "role": "body"
+      }
+    ],
+    [
+      {
+        "text": "7. Nội dung xin ý kiến thầy",
+        "role": "h1",
+        "newPage": true
+      },
+      {
+        "text": "Đề nghị thầy xác nhận phạm vi trước khi chạy các nhánh V2R-02/03/04:",
+        "role": "body"
+      },
+      {
+        "text": "Giữ trọng tâm đề tài là quyết định thích nghi và điều kiện để thích nghi có lợi; chấp nhận báo cáo kết quả âm và phản ví dụ BGL thay vì khẳng định policy luôn an toàn.",
+        "role": "number"
+      },
+      {
+        "text": "Cho phép vòng bổ sung nhỏ: NLL calibration trên Thunderbird, PCA composition/length trên HDFS và audit normal-train coverage; tổng tối đa 2 fits và 26 evaluations mới.",
+        "role": "number"
+      },
+      {
+        "text": "Thống nhất gate FPR ≤1%, recall ≥80%, coverage ≥99% theo từng run, cùng cách ghi nhận failure nếu không đạt. Mọi kết quả trên detector-validation hiện tại vẫn là development.",
+        "role": "number"
+      },
+      {
+        "text": "Giữ HDFS trong phạm vi offline recorded-trace classification; chỉ mở thử nghiệm policy/holdout hoặc thêm một model family sau khi có protocol và quyết định riêng.",
+        "role": "number"
+      },
+      {
+        "text": "Kết luận hiện tại",
+        "role": "h2"
+      },
+      {
+        "text": "Bằng chứng mạnh nhất hiện có là: policy giảm tác hại của burst ngắn trong BGL nhưng thất bại khi burst kéo dài; chất lượng baseline và update operator là điều kiện tiên quyết trước khi bàn tới transfer của policy. Hướng bổ sung ưu tiên kiểm tra từng nguyên nhân với ngân sách nhỏ và giữ nguyên các kết quả bất lợi đã quan sát.",
+        "role": "body"
+      },
+      {
+        "text": "Phạm vi diễn giải và khả năng kiểm tra lại",
+        "role": "h2"
+      },
+      {
+        "text": "Mean ± SD thể hiện biến thiên giữa model seeds trên cùng population, không phải khoảng tin cậy qua các môi trường độc lập. BGL initial refit dùng normal labels offline ở windows 0–189 trước test 190–259. Danh tính checkpoint primary BGL lịch sử còn thiếu bằng chứng xác nhận; checkpoint tái dựng không khép lại khoảng trống này. Backup ở E:\\backups là bản sao cùng máy, chưa phải backup ngoài máy.",
+        "role": "body"
+      },
+      {
+        "text": "Nguồn số liệu trong project",
+        "role": "h2"
+      },
+      {
+        "text": "Primary đã audit: reports/analysis_audit_v1.md; ablation_study.md; stress_testing.md. External: external_validation_summary_v1.md. V2: baseline_validation_v2.md; oov_study_v2.md; update_intervention_v2.md. Đề xuất: baseline_followup_freeze_v2r.md; docs/baseline_followup_protocol_v2r.md; docs/checklist_baseline_followup_v2.md. Các bảng và hình trong báo cáo được tổng hợp từ CSV hiện có; không chạy lại mô hình để lập báo cáo.",
+        "role": "reference"
+      },
+      {
+        "text": "Tài liệu tham khảo",
+        "role": "h2"
+      },
+      {
+        "text": "[1] Meng et al. (2019). LogAnomaly: Unsupervised Detection of Sequential and Quantitative Anomalies in Unstructured Logs. IJCAI.",
+        "role": "reference",
+        "link": "https://ijcai.org/proceedings/2019/658"
+      },
+      {
+        "text": "[2] Xie, Zhang & Babar (2024). LogSD: Detecting Anomalies from System Logs through Self-supervised Learning and Frequency-based Masking. FSE.",
+        "role": "reference",
+        "link": "https://arxiv.org/abs/2404.11294"
+      },
+      {
+        "text": "[3] Zhang et al. (2019). Robust Log-Based Anomaly Detection on Unstable Log Data (LogRobust). FSE.",
+        "role": "reference",
+        "link": "https://hongyujohn.github.io/FSE19b.pdf"
+      },
+      {
+        "text": "[4] Landauer, Skopik & Wurzenberger (2023). A Critical Review of Common Log Data Sets Used for Evaluation of Sequence-based Anomaly Detection Techniques. Tham khảo khi diễn giải split và giới hạn benchmark.",
+        "role": "reference",
+        "link": "https://arxiv.org/abs/2309.02854"
+      }
+    ]
+  ],
+  "tables": {
+    "TABLE_STATUS": {
+      "rows": [
+        [
+          "Hạng mục",
+          "Bằng chứng đã có",
+          "Trạng thái"
+        ],
+        [
+          "BGL controlled",
+          "120 primary runs; 180 ablation runs; 48 stress runs",
+          "Có lợi ích và phản ví dụ"
+        ],
+        [
+          "Thunderbird / HDFS",
+          "Pilot V1; validation V2; phân tích OOV",
+          "Chưa đạt gate baseline"
+        ],
+        [
+          "Update A–E",
+          "15 arms, 3 seeds; cùng thời điểm can thiệp",
+          "Chưa chọn operator"
+        ],
+        [
+          "Vòng bổ sung V2R",
+          "Protocol, code và input đã khóa",
+          "Chỉ hoàn tất V2R-01"
+        ]
+      ],
+      "widths": [
+        85,
+        235,
+        130
+      ]
+    },
+    "TABLE_BGL": {
+      "rows": [
+        [
+          "Kịch bản",
+          "Static",
+          "Periodic",
+          "Naive",
+          "Proposed",
+          "Sau update¹"
+        ],
+        [
+          "S1: tần suất đột ngột",
+          "0,286",
+          "0,893",
+          "0,921",
+          "0,715 ± 0,017",
+          "0,993 ± 0,010"
+        ],
+        [
+          "S2: tần suất từ từ",
+          "0,245",
+          "0,994",
+          "0,883",
+          "0,793 ± 0,024",
+          "0,993 ± 0,009"
+        ],
+        [
+          "S3: template mới đột ngột",
+          "0,045",
+          "0,320",
+          "0,177",
+          "0,259 ± 0,015",
+          "0,526 ± 0,092"
+        ],
+        [
+          "S4: template mới từ từ",
+          "0,045",
+          "0,512",
+          "0,420",
+          "0,302 ± 0,002",
+          "0,483 ± 0,006"
+        ],
+        [
+          "S5: anomaly ngắn",
+          "0,992",
+          "0,943",
+          "0,653",
+          "0,992 ± 0,001",
+          "N/A"
+        ],
+        [
+          "S6: không chèn drift",
+          "0,965",
+          "0,997",
+          "0,965",
+          "0,965 ± 0,005",
+          "N/A"
+        ]
+      ],
+      "widths": [
+        83,
+        50,
+        55,
+        50,
+        105,
+        107
+      ]
+    },
+    "TABLE_V1": {
+      "rows": [
+        [
+          "Dataset / phương pháp",
+          "Đơn vị",
+          "Test F1 mean ± SD",
+          "Diễn giải"
+        ],
+        [
+          "Thunderbird / static",
+          "Dòng log",
+          "0,025096 ± 0,000371",
+          "Recall 100%; FP cao"
+        ],
+        [
+          "Thunderbird / proposed",
+          "Dòng log",
+          "0,018666 ± 0,000720",
+          "Kém static ở 3/3 seeds"
+        ],
+        [
+          "HDFS_v1 / static",
+          "Block",
+          "0,402602 ± 0,082652",
+          "Chưa chạy policy"
+        ]
+      ],
+      "widths": [
+        125,
+        55,
+        130,
+        140
+      ]
+    },
+    "TABLE_SUPPORT": {
+      "rows": [
+        [
+          "Population",
+          "Thunderbird",
+          "HDFS_v1"
+        ],
+        [
+          "Đơn vị đánh giá",
+          "Event / dòng log",
+          "Block / trace"
+        ],
+        [
+          "Normal train để fit",
+          "1.993.410 events",
+          "108.683 blocks"
+        ],
+        [
+          "Detector-validation",
+          "2.000.000 events",
+          "114.932 blocks"
+        ],
+        [
+          "Normal / anomaly ở detector-val",
+          "1.843.637 / 156.363",
+          "112.353 / 2.579"
+        ],
+        [
+          "Policy-validation, chưa score",
+          "1.720.000 events",
+          "115.096 blocks"
+        ]
+      ],
+      "widths": [
+        150,
+        150,
+        150
+      ]
+    },
+    "TABLE_BASELINE": {
+      "rows": [
+        [
+          "Cấu hình",
+          "F1 mean ± SD",
+          "FPR normal",
+          "Recall",
+          "Coverage"
+        ],
+        [
+          "TB L10 / k=9",
+          "0,7587 ± 0,0856",
+          "5,5956%",
+          "100%",
+          "100%"
+        ],
+        [
+          "TB L20 / k=9",
+          "0,7539 ± 0,0380",
+          "5,5763%",
+          "100%",
+          "100%"
+        ],
+        [
+          "TB L20 / k=9 / continuous",
+          "0,8443 ± 0,0487",
+          "3,1733%",
+          "100%",
+          "100%"
+        ],
+        [
+          "HDFS L10 / k=9",
+          "0,6590 ± 0,0056",
+          "0,2394%",
+          "54,2588%",
+          "100%"
+        ],
+        [
+          "HDFS L20 / k=9",
+          "0,6629 ± 0,0079",
+          "0,2172%",
+          "54,2588%",
+          "100%"
+        ]
+      ],
+      "widths": [
+        149,
+        105,
+        67,
+        67,
+        62
+      ]
+    },
+    "TABLE_UPDATE": {
+      "rows": [
+        [
+          "Arm",
+          "Can thiệp",
+          "Future F1",
+          "FPR normal"
+        ],
+        [
+          "A",
+          "Không update",
+          "0,02570 ± 0,00040",
+          "44,10%"
+        ],
+        [
+          "B",
+          "Chỉ vocabulary",
+          "0,02570 ± 0,00040",
+          "44,10%"
+        ],
+        [
+          "C",
+          "SGD V1, 5 epochs",
+          "0,01900 ± 0,00075",
+          "60,11%"
+        ],
+        [
+          "D",
+          "SGD V1, 1 epoch",
+          "0,02139 ± 0,00292",
+          "53,84%"
+        ],
+        [
+          "E",
+          "Replay normal train đại diện, 5 epochs",
+          "0,02756 ± 0,00083",
+          "41,06%"
+        ]
+      ],
+      "widths": [
+        34,
+        196,
+        145,
+        75
+      ]
+    },
+    "TABLE_PROPOSAL": {
+      "rows": [
+        [
+          "Bước",
+          "Giả thuyết và cách kiểm tra",
+          "Fits mới",
+          "Evals mới"
+        ],
+        [
+          "V2R-02 / TB",
+          "NLL calibration giảm FP known; 6 multipliers × 3 seeds, dùng cached scores",
+          "0",
+          "18"
+        ],
+        [
+          "V2R-03 / HDFS",
+          "PCA: composition vs composition + log1p(length); 4 train quantiles/view",
+          "2",
+          "8"
+        ],
+        [
+          "V2R-04 / coverage",
+          "2 audits normal-train: mẫu 300k targets so với population đầy đủ",
+          "0",
+          "0"
+        ],
+        [
+          "Tổng bổ sung",
+          "Không gồm retraining sampler hoặc family mới",
+          "2",
+          "26"
+        ]
+      ],
+      "widths": [
+        91,
+        263,
+        48,
+        48
+      ]
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "BÁO CÁO TIẾN ĐỘ NGHIÊN CỨU",
+      "role": "title",
+      "start": 1,
+      "end": 28
+    },
+    {
+      "text": "Adaptive Log Anomaly Detection under Concept Drift",
+      "role": "subtitle",
+      "start": 28,
+      "end": 79
+    },
+    {
+      "text": "Cập nhật: 26/11/2026. Kết quả thực nghiệm đã chốt đến 19/11/2026",
+      "role": "meta",
+      "start": 79,
+      "end": 145
+    },
+    {
+      "text": "Mục đích: báo cáo kết quả hiện có và xin ý kiến thầy về phạm vi thử nghiệm bổ sung.",
+      "role": "body",
+      "start": 145,
+      "end": 229
+    },
+    {
+      "text": "1. Nhận định chính",
+      "role": "h1",
+      "start": 229,
+      "end": 248
+    },
+    {
+      "text": "Policy thích nghi có lợi trong một số kịch bản BGL có drift được kiểm soát, nhưng chưa chứng minh khả năng chuyển giao ổn định. Stress test với anomaly kéo dài đã tạo phản ví dụ: policy cập nhật sai và làm giảm mạnh khả năng phát hiện sau burst.",
+      "role": "body",
+      "start": 248,
+      "end": 494
+    },
+    {
+      "text": "Trên hai bộ dữ liệu bổ sung, Thunderbird còn nhiều false positive; HDFS_v1 còn nhiều false negative. Sau vòng validation V2, chưa có baseline nào đồng thời đạt ba ngưỡng FPR, recall và coverage đã đặt cho project. Vì vậy, chưa có cơ sở mở tiếp ma trận policy hoặc chọn một update operator để sử dụng.",
+      "role": "body",
+      "start": 494,
+      "end": 795
+    },
+    {
+      "text": "Đề xuất xin xác nhận: thử calibration NLL trên Thunderbird, baseline PCA theo phân bố template/độ dài trên HDFS và audit coverage mẫu train. V2R-01 mới hoàn tất khóa thiết kế và kiểm tra đầu vào; các nhánh bổ sung chưa chạy.",
+      "role": "body",
+      "start": 795,
+      "end": 1020
+    },
+    {
+      "text": "[[TABLE_STATUS]]",
+      "role": "table",
+      "id": "TABLE_STATUS",
+      "start": 1020,
+      "end": 1037
+    },
+    {
+      "text": "Định hướng đóng góp",
+      "role": "h2",
+      "start": 1037,
+      "end": 1057
+    },
+    {
+      "text": "Trọng tâm là quyết định khi nào nên hoặc không nên thích nghi: parser Drain3 theo thứ tự thời gian → DeepLog dự đoán template kế tiếp → bằng chứng thay đổi phân bố/template mới/anomaly → persistence và transient guard → chọn mẫu không dùng nhãn tại thời điểm quyết định → update. Đối chứng gồm static, periodic, naive và proposed. Hiện bằng chứng tập trung vào một họ parser/detector; chưa thể khẳng định độc lập với mọi mô hình.",
+      "role": "body",
+      "start": 1057,
+      "end": 1487
+    },
+    {
+      "text": "2. BGL: hiệu quả và giới hạn của policy",
+      "role": "h1",
+      "newPage": true,
+      "start": 1487,
+      "end": 1527
+    },
+    {
+      "text": "Primary: 6 kịch bản × 4 phương pháp × 5 seeds = 120 runs. BGL được replay theo protocol có kiểm soát và chèn thay đổi; S6 không chèn drift. Bảng ghi overall F1; riêng cột cuối chỉ đo sau update. Dấu ± là sample SD giữa các model seeds.",
+      "role": "body",
+      "start": 1527,
+      "end": 1763
+    },
+    {
+      "text": "[[TABLE_BGL]]",
+      "role": "table",
+      "id": "TABLE_BGL",
+      "start": 1763,
+      "end": 1777
+    },
+    {
+      "text": "¹ Chỉ proposed. S1–S4 có 1 update/seed; delay trung bình 5,0 / 11,8 / 5,0 / 8,0 cửa sổ. S5–S6 không update. FAR quan sát bằng 0 trong primary; kết quả này không mở rộng tự động sang các stress case.",
+      "role": "caption",
+      "start": 1777,
+      "end": 1976
+    },
+    {
+      "text": "[[FIG_PRIMARY]]",
+      "role": "image",
+      "id": "FIG_PRIMARY",
+      "path": "D:/code/ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT/reports/advisor_2026-11-26/fig1_bgl_primary_stress.png",
+      "start": 1976,
+      "end": 1992
+    },
+    {
+      "text": "Hình 1. Mean ± sample SD. (a) Overall F1 của primary, n=5 seeds. (b) F1 trên cùng vùng recovery 240–259, n=3; S5/S7/S8 là burst dài 5/10/20 cửa sổ. Nguồn: primary_summary_audited_v1.csv; stress_v1_summary.csv.",
+      "role": "caption",
+      "start": 1992,
+      "end": 2202
+    },
+    {
+      "text": "Ablation cho thấy persistence đổi độ trễ lấy sự thận trọng: bỏ persistence làm S5 F1 giảm 0,992 → 0,653, nhưng giúp phản ứng sớm ở S1. Bỏ transient guard cho kết quả giống policy đầy đủ trong protocol đã thử; chưa chứng minh lợi ích độc lập của guard.",
+      "role": "body",
+      "start": 2202,
+      "end": 2454
+    },
+    {
+      "text": "Ở S7/S8, proposed tạo 2 false update requests/seed (FAR 2/70 = 2,857%), ở cả 3 seeds. Recovery F1 chỉ khoảng 0,099/0,097, so với static khoảng 0,964. Đây là phản ví dụ trực tiếp với claim “anomaly kéo dài vẫn được bảo vệ”.",
+      "role": "body",
+      "start": 2454,
+      "end": 2677
+    },
+    {
+      "text": "3. Chuyển giao dataset và thiết kế validation",
+      "role": "h1",
+      "newPage": true,
+      "start": 2677,
+      "end": 2723
+    },
+    {
+      "text": "Pilot V1: kết quả trên chronology tự nhiên",
+      "role": "h2",
+      "start": 2723,
+      "end": 2766
+    },
+    {
+      "text": "[[TABLE_V1]]",
+      "role": "table",
+      "id": "TABLE_V1",
+      "start": 2766,
+      "end": 2779
+    },
+    {
+      "text": "Thunderbird V1 xử lý 2 triệu dòng đầu: train/validation không có alert, còn 6.590 alerts ở test đều initial-OOV (ngoài vocabulary lúc khởi tạo) và bị buộc báo anomaly. Recall 100% chưa chứng minh năng lực phát hiện anomaly dùng template đã biết. HDFS V1 purge 151.372 block vượt ranh giới split (26,32%); train chỉ còn 3.327 normal blocks, dễ thiên lệch về trace kết thúc sớm.",
+      "role": "body",
+      "start": 2779,
+      "end": 3156
+    },
+    {
+      "text": "Validation V2: sửa vai trò dữ liệu và kiểm tra support",
+      "role": "h2",
+      "start": 3156,
+      "end": 3211
+    },
+    {
+      "text": "[[TABLE_SUPPORT]]",
+      "role": "table",
+      "id": "TABLE_SUPPORT",
+      "start": 3211,
+      "end": 3229
+    },
+    {
+      "text": "Thunderbird mở rộng train thành 2 triệu dòng, chỉ fit phần normal. HDFS khôi phục toàn bộ 575.061 block; gán split theo thời điểm cuối cùng được ghi nhận của block. Đây là phân loại trace hồi cứu offline: timestamp cuối không phải cơ chế xác nhận block đã đóng trong vận hành online.",
+      "role": "body",
+      "start": 3229,
+      "end": 3513
+    },
+    {
+      "text": "V2 tái sử dụng một phần dữ liệu đã xem ở V1, nên là development/exploratory. Không dùng chênh lệch V1 test và V2 validation để tuyên bố cải thiện held-out. Thunderbird giữ lại [01/12, 08/12/2005) UTC chưa mở; support của holdout chưa được xác nhận. HDFS chưa có holdout độc lập; 230.111 block exploratory-evaluation vẫn chưa score.",
+      "role": "body",
+      "start": 3513,
+      "end": 3845
+    },
+    {
+      "text": "Không gộp F1 event của Thunderbird với F1 block của HDFS để xếp hạng hay tính trung bình. Hai dataset thiếu adaptation ground truth, nên adaptation delay và false adaptation rate (FAR) là N/A; FPR phát hiện vẫn tính được từ nhãn nguồn.",
+      "role": "body",
+      "start": 3845,
+      "end": 4081
+    },
+    {
+      "text": "4. Baseline V2: chưa đạt điều kiện thích nghi",
+      "role": "h1",
+      "newPage": true,
+      "start": 4081,
+      "end": 4127
+    },
+    {
+      "text": "V2-03 đã thực hiện 12 fits và 59 evaluations: 48 grid evaluations, 9 contrasts và 2 đối chứng OOV-only. Development seeds: 101/202/303. Các biến thể dưới đây là cấu hình chẩn đoán; chưa được chọn làm baseline triển khai.",
+      "role": "body",
+      "start": 4127,
+      "end": 4348
+    },
+    {
+      "text": "[[TABLE_BASELINE]]",
+      "role": "table",
+      "id": "TABLE_BASELINE",
+      "start": 4348,
+      "end": 4367
+    },
+    {
+      "text": "Gate kỹ thuật hiện tại của project: normal FPR ≤1%, anomaly recall ≥80%, coverage ≥99% ở từng seed/run. Đây là tiêu chí làm việc để xin thầy góp ý, chưa phải yêu cầu đã được thầy phê duyệt. Chưa có variant nào đạt đồng thời ba gate.",
+      "role": "body",
+      "start": 4367,
+      "end": 4600
+    },
+    {
+      "text": "[[FIG_GATES]]",
+      "role": "image",
+      "id": "FIG_GATES",
+      "path": "D:/code/ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT/reports/advisor_2026-11-26/fig2_baseline_gates.png",
+      "start": 4600,
+      "end": 4614
+    },
+    {
+      "text": "Hình 2. Baseline chẩn đoán L20/k=9: cột = mean, thanh sai số = sample SD, chấm = 3 seeds. Đường đứt = gate. Nguồn: baseline_validation_v2_summary.csv và oov_study_v2_per_seed.csv; OOV contrast giữ nguyên toàn bộ predictions của baseline.",
+      "role": "caption",
+      "start": 4614,
+      "end": 4852
+    },
+    {
+      "text": "Thunderbird: 156.345 known-template anomalies đều được phát hiện, nhưng FPR còn cao. HDFS: recall trên 1.928 known-template anomalies chỉ khoảng 38,81%; phần initial-OOV đóng góp đáng kể vào TP.",
+      "role": "body",
+      "start": 4852,
+      "end": 5047
+    },
+    {
+      "text": "Đổi cách gộp HDFS theo fraction giảm FPR nhưng recall còn 41,48%. Chỉ giữ full-context cho F1 0,4904 và coverage 39,57%, bỏ qua khoảng 60,43% block; không thể gọi đây là cải thiện deployable. OOV-only cũng không đạt gate ở cả hai domain.",
+      "role": "body",
+      "start": 5047,
+      "end": 5285
+    },
+    {
+      "text": "5. OOV và tác động riêng của update",
+      "role": "h1",
+      "newPage": true,
+      "start": 5285,
+      "end": 5321
+    },
+    {
+      "text": "V2-04: alias OOV theo chữ ký tham số",
+      "role": "h2",
+      "start": 5321,
+      "end": 5358
+    },
+    {
+      "text": "Quy tắc chỉ dùng normal train, yêu cầu chữ ký cùng component, ít nhất 5 quan sát và 2 hosts/blocks, ánh xạ duy nhất. Kết quả: Thunderbird chấp nhận 0/2.088 OOV events; HDFS chấp nhận 0/953 OOV event-memberships. Sáu paired evaluations không đổi một prediction nào; không có detector fit mới.",
+      "role": "body",
+      "start": 5358,
+      "end": 5650
+    },
+    {
+      "text": "Chưa đủ bằng chứng để gọi OOV là nguyên nhân duy nhất. Ngay cả loại hết OOV false positives, với known decisions giữ nguyên, FPR Thunderbird vẫn 2,21–4,43% tùy seed. Nếu giữ known decisions của HDFS, recall tối đa vẫn chỉ khoảng 54,26%. Nhóm Thunderbird anomaly-OOV n=18 và HDFS normal-OOV n=3 quá nhỏ để khẳng định hiệu quả theo subgroup.",
+      "role": "body",
+      "start": 5650,
+      "end": 5990
+    },
+    {
+      "text": "V2-05: can thiệp A–E tại cùng thời điểm trên Thunderbird V1",
+      "role": "h2",
+      "start": 5990,
+      "end": 6050
+    },
+    {
+      "text": "15 arms = 5 can thiệp × 3 seeds lịch sử. Cùng checkpoint M0 và mẫu đầu vào được chọn; can thiệp sau window 85, chấm tương lai 86–199 (1,14 triệu events). Bảng ghi mean ± sample SD của F1 và mean FPR.",
+      "role": "body",
+      "start": 6050,
+      "end": 6250
+    },
+    {
+      "text": "[[TABLE_UPDATE]]",
+      "role": "table",
+      "id": "TABLE_UPDATE",
+      "start": 6250,
+      "end": 6267
+    },
+    {
+      "text": "B giống hệt A vì vocabulary không thực sự mở rộng (871 classes ở mọi arm). C/E cùng 40.000 targets, 395 optimizer steps; D chỉ 79 steps, nên phải ghi rõ khác biệt ngân sách. Cấu hình E tốt hơn A về F1 ở 3/3 seeds nhưng FPR vẫn quá cao; chưa đủ để chọn operator.",
+      "role": "body",
+      "start": 6267,
+      "end": 6529
+    },
+    {
+      "text": "Mẫu update có contamination bằng 0 theo nhãn nguồn vẫn làm C giảm chất lượng ở tương lai. Ngược lại, FPR trên old-normal probe của C giảm từ 22,03% xuống 18,65%; chỉ nhìn dữ liệu cũ sẽ bỏ qua tác hại phía sau. Recall tương lai 100% bị chi phối bởi OOV: không có known-template anomaly support. Replay E đồng thời đổi sample identities và context; chưa cô lập được riêng tác động coverage.",
+      "role": "body",
+      "start": 6529,
+      "end": 6918
+    },
+    {
+      "text": "6. Đề xuất bổ sung đang chờ xác nhận",
+      "role": "h1",
+      "newPage": true,
+      "start": 6918,
+      "end": 6955
+    },
+    {
+      "text": "V2R-01 đã hoàn tất 4/4: khóa giả thuyết, dữ liệu, protocol và ngân sách; kiểm tra checkpoint/cached-score alignment và hashes. Toàn vòng V2R hiện hoàn tất 4/27 đầu việc. Số scientific fits, evaluations và model forward mới đều bằng 0; các số bên dưới là ngân sách dự kiến.",
+      "role": "body",
+      "start": 6955,
+      "end": 7228
+    },
+    {
+      "text": "[[TABLE_PROPOSAL]]",
+      "role": "table",
+      "id": "TABLE_PROPOSAL",
+      "start": 7228,
+      "end": 7247
+    },
+    {
+      "text": "Thunderbird: dùng ngưỡng NLL liên tục thay quyết định top-k; scale tính từ normal train, hệ số chung cho cả ba seeds là {0,5; 1; 2; 4; 8; 16}. Initial-OOV vẫn luôn báo anomaly. Không chọn threshold riêng theo seed đẹp nhất; không cần fit hoặc forward mới.",
+      "role": "body",
+      "start": 7247,
+      "end": 7503
+    },
+    {
+      "text": "HDFS: dùng 18 template classes của normal train + OTHER. So sánh tần suất tương đối với tần suất tương đối cộng log1p(length); độ dài thô là tổng raw counts nên không coi đó là thông tin độc lập. StandardScaler, full-SVD PCA giữ 95% phương sai và residual quantiles {0,95; 0,99; 0,995; 0,999} đều fit trên normal train. Đây là 2 fits deterministic, không nhân lặp để tạo n=3 giả.",
+      "role": "body",
+      "start": 7503,
+      "end": 7883
+    },
+    {
+      "text": "Cơ sở tham khảo và giới hạn suy luận",
+      "role": "h2",
+      "start": 7883,
+      "end": 7920
+    },
+    {
+      "text": "LogAnomaly [1] gợi ý cần xét cả quan hệ tuần tự lẫn định lượng; từ đó đề xuất contrast count/length, không coi là tái lập LogAnomaly. LogSD [2] đặt vấn đề học từ tần suất log, hỗ trợ động cơ audit mẫu hiếm; audit này chưa phải triển khai LogSD. LogRobust [3] là hướng biểu diễn ngữ nghĩa có giám sát; nếu dùng phải tách khỏi so sánh normal-only. Các công trình chưa chứng minh những thay đổi đề xuất sẽ giải quyết được lỗi trên split hiện tại.",
+      "role": "body",
+      "start": 7920,
+      "end": 8364
+    },
+    {
+      "text": "Giữ nguyên gate và split; nếu không cấu hình nào đạt thì ghi nhận no-adoption. Chỉ cân nhắc sampler retraining hoặc tối đa một family mới sau audit, với protocol và budget riêng. Baseline đạt gate vẫn chưa đủ mở policy: cần kiểm tra operator, score/reference/trigger và thời điểm dữ liệu thực sự sẵn có. Giới hạn thực thi đã khóa: tối đa 2 workers, RSS tổng 22 GiB, thêm 12 GiB lưu trữ, 30 phút/run và 2 giờ/stage.",
+      "role": "body",
+      "start": 8364,
+      "end": 8779
+    },
+    {
+      "text": "7. Nội dung xin ý kiến thầy",
+      "role": "h1",
+      "newPage": true,
+      "start": 8779,
+      "end": 8807
+    },
+    {
+      "text": "Đề nghị thầy xác nhận phạm vi trước khi chạy các nhánh V2R-02/03/04:",
+      "role": "body",
+      "start": 8807,
+      "end": 8876
+    },
+    {
+      "text": "Giữ trọng tâm đề tài là quyết định thích nghi và điều kiện để thích nghi có lợi; chấp nhận báo cáo kết quả âm và phản ví dụ BGL thay vì khẳng định policy luôn an toàn.",
+      "role": "number",
+      "start": 8876,
+      "end": 9044
+    },
+    {
+      "text": "Cho phép vòng bổ sung nhỏ: NLL calibration trên Thunderbird, PCA composition/length trên HDFS và audit normal-train coverage; tổng tối đa 2 fits và 26 evaluations mới.",
+      "role": "number",
+      "start": 9044,
+      "end": 9212
+    },
+    {
+      "text": "Thống nhất gate FPR ≤1%, recall ≥80%, coverage ≥99% theo từng run, cùng cách ghi nhận failure nếu không đạt. Mọi kết quả trên detector-validation hiện tại vẫn là development.",
+      "role": "number",
+      "start": 9212,
+      "end": 9387
+    },
+    {
+      "text": "Giữ HDFS trong phạm vi offline recorded-trace classification; chỉ mở thử nghiệm policy/holdout hoặc thêm một model family sau khi có protocol và quyết định riêng.",
+      "role": "number",
+      "start": 9387,
+      "end": 9550
+    },
+    {
+      "text": "Kết luận hiện tại",
+      "role": "h2",
+      "start": 9550,
+      "end": 9568
+    },
+    {
+      "text": "Bằng chứng mạnh nhất hiện có là: policy giảm tác hại của burst ngắn trong BGL nhưng thất bại khi burst kéo dài; chất lượng baseline và update operator là điều kiện tiên quyết trước khi bàn tới transfer của policy. Hướng bổ sung ưu tiên kiểm tra từng nguyên nhân với ngân sách nhỏ và giữ nguyên các kết quả bất lợi đã quan sát.",
+      "role": "body",
+      "start": 9568,
+      "end": 9895
+    },
+    {
+      "text": "Phạm vi diễn giải và khả năng kiểm tra lại",
+      "role": "h2",
+      "start": 9895,
+      "end": 9938
+    },
+    {
+      "text": "Mean ± SD thể hiện biến thiên giữa model seeds trên cùng population, không phải khoảng tin cậy qua các môi trường độc lập. BGL initial refit dùng normal labels offline ở windows 0–189 trước test 190–259. Danh tính checkpoint primary BGL lịch sử còn thiếu bằng chứng xác nhận; checkpoint tái dựng không khép lại khoảng trống này. Backup ở E:\\backups là bản sao cùng máy, chưa phải backup ngoài máy.",
+      "role": "body",
+      "start": 9938,
+      "end": 10336
+    },
+    {
+      "text": "Nguồn số liệu trong project",
+      "role": "h2",
+      "start": 10336,
+      "end": 10364
+    },
+    {
+      "text": "Primary đã audit: reports/analysis_audit_v1.md; ablation_study.md; stress_testing.md. External: external_validation_summary_v1.md. V2: baseline_validation_v2.md; oov_study_v2.md; update_intervention_v2.md. Đề xuất: baseline_followup_freeze_v2r.md; docs/baseline_followup_protocol_v2r.md; docs/checklist_baseline_followup_v2.md. Các bảng và hình trong báo cáo được tổng hợp từ CSV hiện có; không chạy lại mô hình để lập báo cáo.",
+      "role": "reference",
+      "start": 10364,
+      "end": 10792
+    },
+    {
+      "text": "Tài liệu tham khảo",
+      "role": "h2",
+      "start": 10792,
+      "end": 10811
+    },
+    {
+      "text": "[1] Meng et al. (2019). LogAnomaly: Unsupervised Detection of Sequential and Quantitative Anomalies in Unstructured Logs. IJCAI.",
+      "role": "reference",
+      "link": "https://ijcai.org/proceedings/2019/658",
+      "start": 10811,
+      "end": 10940
+    },
+    {
+      "text": "[2] Xie, Zhang & Babar (2024). LogSD: Detecting Anomalies from System Logs through Self-supervised Learning and Frequency-based Masking. FSE.",
+      "role": "reference",
+      "link": "https://arxiv.org/abs/2404.11294",
+      "start": 10940,
+      "end": 11082
+    },
+    {
+      "text": "[3] Zhang et al. (2019). Robust Log-Based Anomaly Detection on Unstable Log Data (LogRobust). FSE.",
+      "role": "reference",
+      "link": "https://hongyujohn.github.io/FSE19b.pdf",
+      "start": 11082,
+      "end": 11181
+    },
+    {
+      "text": "[4] Landauer, Skopik & Wurzenberger (2023). A Critical Review of Common Log Data Sets Used for Evaluation of Sequence-based Anomaly Detection Techniques. Tham khảo khi diễn giải split và giới hạn benchmark.",
+      "role": "reference",
+      "link": "https://arxiv.org/abs/2309.02854",
+      "start": 11181,
+      "end": 11388
+    }
+  ],
+  "text": "BÁO CÁO TIẾN ĐỘ NGHIÊN CỨU\nAdaptive Log Anomaly Detection under Concept Drift\nCập nhật: 26/11/2026. Kết quả thực nghiệm đã chốt đến 19/11/2026\nMục đích: báo cáo kết quả hiện có và xin ý kiến thầy về phạm vi thử nghiệm bổ sung.\n1. Nhận định chính\nPolicy thích nghi có lợi trong một số kịch bản BGL có drift được kiểm soát, nhưng chưa chứng minh khả năng chuyển giao ổn định. Stress test với anomaly kéo dài đã tạo phản ví dụ: policy cập nhật sai và làm giảm mạnh khả năng phát hiện sau burst.\nTrên hai bộ dữ liệu bổ sung, Thunderbird còn nhiều false positive; HDFS_v1 còn nhiều false negative. Sau vòng validation V2, chưa có baseline nào đồng thời đạt ba ngưỡng FPR, recall và coverage đã đặt cho project. Vì vậy, chưa có cơ sở mở tiếp ma trận policy hoặc chọn một update operator để sử dụng.\nĐề xuất xin xác nhận: thử calibration NLL trên Thunderbird, baseline PCA theo phân bố template/độ dài trên HDFS và audit coverage mẫu train. V2R-01 mới hoàn tất khóa thiết kế và kiểm tra đầu vào; các nhánh bổ sung chưa chạy.\n[[TABLE_STATUS]]\nĐịnh hướng đóng góp\nTrọng tâm là quyết định khi nào nên hoặc không nên thích nghi: parser Drain3 theo thứ tự thời gian → DeepLog dự đoán template kế tiếp → bằng chứng thay đổi phân bố/template mới/anomaly → persistence và transient guard → chọn mẫu không dùng nhãn tại thời điểm quyết định → update. Đối chứng gồm static, periodic, naive và proposed. Hiện bằng chứng tập trung vào một họ parser/detector; chưa thể khẳng định độc lập với mọi mô hình.\n2. BGL: hiệu quả và giới hạn của policy\nPrimary: 6 kịch bản × 4 phương pháp × 5 seeds = 120 runs. BGL được replay theo protocol có kiểm soát và chèn thay đổi; S6 không chèn drift. Bảng ghi overall F1; riêng cột cuối chỉ đo sau update. Dấu ± là sample SD giữa các model seeds.\n[[TABLE_BGL]]\n¹ Chỉ proposed. S1–S4 có 1 update/seed; delay trung bình 5,0 / 11,8 / 5,0 / 8,0 cửa sổ. S5–S6 không update. FAR quan sát bằng 0 trong primary; kết quả này không mở rộng tự động sang các stress case.\n[[FIG_PRIMARY]]\nHình 1. Mean ± sample SD. (a) Overall F1 của primary, n=5 seeds. (b) F1 trên cùng vùng recovery 240–259, n=3; S5/S7/S8 là burst dài 5/10/20 cửa sổ. Nguồn: primary_summary_audited_v1.csv; stress_v1_summary.csv.\nAblation cho thấy persistence đổi độ trễ lấy sự thận trọng: bỏ persistence làm S5 F1 giảm 0,992 → 0,653, nhưng giúp phản ứng sớm ở S1. Bỏ transient guard cho kết quả giống policy đầy đủ trong protocol đã thử; chưa chứng minh lợi ích độc lập của guard.\nỞ S7/S8, proposed tạo 2 false update requests/seed (FAR 2/70 = 2,857%), ở cả 3 seeds. Recovery F1 chỉ khoảng 0,099/0,097, so với static khoảng 0,964. Đây là phản ví dụ trực tiếp với claim “anomaly kéo dài vẫn được bảo vệ”.\n3. Chuyển giao dataset và thiết kế validation\nPilot V1: kết quả trên chronology tự nhiên\n[[TABLE_V1]]\nThunderbird V1 xử lý 2 triệu dòng đầu: train/validation không có alert, còn 6.590 alerts ở test đều initial-OOV (ngoài vocabulary lúc khởi tạo) và bị buộc báo anomaly. Recall 100% chưa chứng minh năng lực phát hiện anomaly dùng template đã biết. HDFS V1 purge 151.372 block vượt ranh giới split (26,32%); train chỉ còn 3.327 normal blocks, dễ thiên lệch về trace kết thúc sớm.\nValidation V2: sửa vai trò dữ liệu và kiểm tra support\n[[TABLE_SUPPORT]]\nThunderbird mở rộng train thành 2 triệu dòng, chỉ fit phần normal. HDFS khôi phục toàn bộ 575.061 block; gán split theo thời điểm cuối cùng được ghi nhận của block. Đây là phân loại trace hồi cứu offline: timestamp cuối không phải cơ chế xác nhận block đã đóng trong vận hành online.\nV2 tái sử dụng một phần dữ liệu đã xem ở V1, nên là development/exploratory. Không dùng chênh lệch V1 test và V2 validation để tuyên bố cải thiện held-out. Thunderbird giữ lại [01/12, 08/12/2005) UTC chưa mở; support của holdout chưa được xác nhận. HDFS chưa có holdout độc lập; 230.111 block exploratory-evaluation vẫn chưa score.\nKhông gộp F1 event của Thunderbird với F1 block của HDFS để xếp hạng hay tính trung bình. Hai dataset thiếu adaptation ground truth, nên adaptation delay và false adaptation rate (FAR) là N/A; FPR phát hiện vẫn tính được từ nhãn nguồn.\n4. Baseline V2: chưa đạt điều kiện thích nghi\nV2-03 đã thực hiện 12 fits và 59 evaluations: 48 grid evaluations, 9 contrasts và 2 đối chứng OOV-only. Development seeds: 101/202/303. Các biến thể dưới đây là cấu hình chẩn đoán; chưa được chọn làm baseline triển khai.\n[[TABLE_BASELINE]]\nGate kỹ thuật hiện tại của project: normal FPR ≤1%, anomaly recall ≥80%, coverage ≥99% ở từng seed/run. Đây là tiêu chí làm việc để xin thầy góp ý, chưa phải yêu cầu đã được thầy phê duyệt. Chưa có variant nào đạt đồng thời ba gate.\n[[FIG_GATES]]\nHình 2. Baseline chẩn đoán L20/k=9: cột = mean, thanh sai số = sample SD, chấm = 3 seeds. Đường đứt = gate. Nguồn: baseline_validation_v2_summary.csv và oov_study_v2_per_seed.csv; OOV contrast giữ nguyên toàn bộ predictions của baseline.\nThunderbird: 156.345 known-template anomalies đều được phát hiện, nhưng FPR còn cao. HDFS: recall trên 1.928 known-template anomalies chỉ khoảng 38,81%; phần initial-OOV đóng góp đáng kể vào TP.\nĐổi cách gộp HDFS theo fraction giảm FPR nhưng recall còn 41,48%. Chỉ giữ full-context cho F1 0,4904 và coverage 39,57%, bỏ qua khoảng 60,43% block; không thể gọi đây là cải thiện deployable. OOV-only cũng không đạt gate ở cả hai domain.\n5. OOV và tác động riêng của update\nV2-04: alias OOV theo chữ ký tham số\nQuy tắc chỉ dùng normal train, yêu cầu chữ ký cùng component, ít nhất 5 quan sát và 2 hosts/blocks, ánh xạ duy nhất. Kết quả: Thunderbird chấp nhận 0/2.088 OOV events; HDFS chấp nhận 0/953 OOV event-memberships. Sáu paired evaluations không đổi một prediction nào; không có detector fit mới.\nChưa đủ bằng chứng để gọi OOV là nguyên nhân duy nhất. Ngay cả loại hết OOV false positives, với known decisions giữ nguyên, FPR Thunderbird vẫn 2,21–4,43% tùy seed. Nếu giữ known decisions của HDFS, recall tối đa vẫn chỉ khoảng 54,26%. Nhóm Thunderbird anomaly-OOV n=18 và HDFS normal-OOV n=3 quá nhỏ để khẳng định hiệu quả theo subgroup.\nV2-05: can thiệp A–E tại cùng thời điểm trên Thunderbird V1\n15 arms = 5 can thiệp × 3 seeds lịch sử. Cùng checkpoint M0 và mẫu đầu vào được chọn; can thiệp sau window 85, chấm tương lai 86–199 (1,14 triệu events). Bảng ghi mean ± sample SD của F1 và mean FPR.\n[[TABLE_UPDATE]]\nB giống hệt A vì vocabulary không thực sự mở rộng (871 classes ở mọi arm). C/E cùng 40.000 targets, 395 optimizer steps; D chỉ 79 steps, nên phải ghi rõ khác biệt ngân sách. Cấu hình E tốt hơn A về F1 ở 3/3 seeds nhưng FPR vẫn quá cao; chưa đủ để chọn operator.\nMẫu update có contamination bằng 0 theo nhãn nguồn vẫn làm C giảm chất lượng ở tương lai. Ngược lại, FPR trên old-normal probe của C giảm từ 22,03% xuống 18,65%; chỉ nhìn dữ liệu cũ sẽ bỏ qua tác hại phía sau. Recall tương lai 100% bị chi phối bởi OOV: không có known-template anomaly support. Replay E đồng thời đổi sample identities và context; chưa cô lập được riêng tác động coverage.\n6. Đề xuất bổ sung đang chờ xác nhận\nV2R-01 đã hoàn tất 4/4: khóa giả thuyết, dữ liệu, protocol và ngân sách; kiểm tra checkpoint/cached-score alignment và hashes. Toàn vòng V2R hiện hoàn tất 4/27 đầu việc. Số scientific fits, evaluations và model forward mới đều bằng 0; các số bên dưới là ngân sách dự kiến.\n[[TABLE_PROPOSAL]]\nThunderbird: dùng ngưỡng NLL liên tục thay quyết định top-k; scale tính từ normal train, hệ số chung cho cả ba seeds là {0,5; 1; 2; 4; 8; 16}. Initial-OOV vẫn luôn báo anomaly. Không chọn threshold riêng theo seed đẹp nhất; không cần fit hoặc forward mới.\nHDFS: dùng 18 template classes của normal train + OTHER. So sánh tần suất tương đối với tần suất tương đối cộng log1p(length); độ dài thô là tổng raw counts nên không coi đó là thông tin độc lập. StandardScaler, full-SVD PCA giữ 95% phương sai và residual quantiles {0,95; 0,99; 0,995; 0,999} đều fit trên normal train. Đây là 2 fits deterministic, không nhân lặp để tạo n=3 giả.\nCơ sở tham khảo và giới hạn suy luận\nLogAnomaly [1] gợi ý cần xét cả quan hệ tuần tự lẫn định lượng; từ đó đề xuất contrast count/length, không coi là tái lập LogAnomaly. LogSD [2] đặt vấn đề học từ tần suất log, hỗ trợ động cơ audit mẫu hiếm; audit này chưa phải triển khai LogSD. LogRobust [3] là hướng biểu diễn ngữ nghĩa có giám sát; nếu dùng phải tách khỏi so sánh normal-only. Các công trình chưa chứng minh những thay đổi đề xuất sẽ giải quyết được lỗi trên split hiện tại.\nGiữ nguyên gate và split; nếu không cấu hình nào đạt thì ghi nhận no-adoption. Chỉ cân nhắc sampler retraining hoặc tối đa một family mới sau audit, với protocol và budget riêng. Baseline đạt gate vẫn chưa đủ mở policy: cần kiểm tra operator, score/reference/trigger và thời điểm dữ liệu thực sự sẵn có. Giới hạn thực thi đã khóa: tối đa 2 workers, RSS tổng 22 GiB, thêm 12 GiB lưu trữ, 30 phút/run và 2 giờ/stage.\n7. Nội dung xin ý kiến thầy\nĐề nghị thầy xác nhận phạm vi trước khi chạy các nhánh V2R-02/03/04:\nGiữ trọng tâm đề tài là quyết định thích nghi và điều kiện để thích nghi có lợi; chấp nhận báo cáo kết quả âm và phản ví dụ BGL thay vì khẳng định policy luôn an toàn.\nCho phép vòng bổ sung nhỏ: NLL calibration trên Thunderbird, PCA composition/length trên HDFS và audit normal-train coverage; tổng tối đa 2 fits và 26 evaluations mới.\nThống nhất gate FPR ≤1%, recall ≥80%, coverage ≥99% theo từng run, cùng cách ghi nhận failure nếu không đạt. Mọi kết quả trên detector-validation hiện tại vẫn là development.\nGiữ HDFS trong phạm vi offline recorded-trace classification; chỉ mở thử nghiệm policy/holdout hoặc thêm một model family sau khi có protocol và quyết định riêng.\nKết luận hiện tại\nBằng chứng mạnh nhất hiện có là: policy giảm tác hại của burst ngắn trong BGL nhưng thất bại khi burst kéo dài; chất lượng baseline và update operator là điều kiện tiên quyết trước khi bàn tới transfer của policy. Hướng bổ sung ưu tiên kiểm tra từng nguyên nhân với ngân sách nhỏ và giữ nguyên các kết quả bất lợi đã quan sát.\nPhạm vi diễn giải và khả năng kiểm tra lại\nMean ± SD thể hiện biến thiên giữa model seeds trên cùng population, không phải khoảng tin cậy qua các môi trường độc lập. BGL initial refit dùng normal labels offline ở windows 0–189 trước test 190–259. Danh tính checkpoint primary BGL lịch sử còn thiếu bằng chứng xác nhận; checkpoint tái dựng không khép lại khoảng trống này. Backup ở E:\\backups là bản sao cùng máy, chưa phải backup ngoài máy.\nNguồn số liệu trong project\nPrimary đã audit: reports/analysis_audit_v1.md; ablation_study.md; stress_testing.md. External: external_validation_summary_v1.md. V2: baseline_validation_v2.md; oov_study_v2.md; update_intervention_v2.md. Đề xuất: baseline_followup_freeze_v2r.md; docs/baseline_followup_protocol_v2r.md; docs/checklist_baseline_followup_v2.md. Các bảng và hình trong báo cáo được tổng hợp từ CSV hiện có; không chạy lại mô hình để lập báo cáo.\nTài liệu tham khảo\n[1] Meng et al. (2019). LogAnomaly: Unsupervised Detection of Sequential and Quantitative Anomalies in Unstructured Logs. IJCAI.\n[2] Xie, Zhang & Babar (2024). LogSD: Detecting Anomalies from System Logs through Self-supervised Learning and Frequency-based Masking. FSE.\n[3] Zhang et al. (2019). Robust Log-Based Anomaly Detection on Unstable Log Data (LogRobust). FSE.\n[4] Landauer, Skopik & Wurzenberger (2023). A Critical Review of Common Log Data Sets Used for Evaluation of Sequence-based Anomaly Detection Techniques. Tham khảo khi diễn giải split và giới hạn benchmark.\n",
+  "end": 11388
+}

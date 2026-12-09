@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-literature\\20261208T185212+0700",
+  "scope": "Documentation-only incremental package; requires referenced prior scientific payload packages, not a standalone raw-data backup.",
+  "files_verified": 16,
+  "bytes_verified": 198744,
+  "mismatches": 0,
+  "payload_manifest_sha256": "75161049943aee8897369768c2c95b3bb801eacbbd2081d3c5ae6add696d611b",
+  "protected_source_files_checked": 5761,
+  "protected_source_bytes_checked": 10964631415,
+  "protected_source_mismatches": 0,
+  "upstream_package": "E:\\backups\\adaptive-lad\\v2-final-closure\\20261208T163244+0700",
+  "upstream_manifest_sha256": "d465b497f22a3ec7aa22bf50dc6259de3bd06ce15344a596717f66601f0cfee2",
+  "upstream_payloads_rehashed_this_step": false,
+  "prior_full_payload_verification": "docs/final_validation_v2_backup.json",
+  "off_machine": false,
+  "fits": 0,
+  "evaluations": 0,
+  "holdout_opened": false,
+  "completed_items": [
+    "D2-07.1",
+    "D2-07.2",
+    "D2-07.3"
+  ],
+  "metadata_sidecar_manifest": "metadata_sidecar_manifest.json"
+}

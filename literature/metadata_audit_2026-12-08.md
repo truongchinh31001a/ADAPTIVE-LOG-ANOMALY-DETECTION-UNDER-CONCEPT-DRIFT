@@ -1,0 +1,41 @@
+# Audit metadata literature — 08/12/2026
+
+Đối chiếu **19 mục cũ + 5 bổ sung**: 23 DOI có primary registry match, 1 preprint có primary arXiv record. Đây là audit metadata, không phải 24 full-text reviews. Các phản hồi registry được lưu trong [evidence directory](../artifacts/draft2/07/literature_2026-12-08/metadata_index.json).
+
+| ID | Title / nguồn | Venue; registry date hoặc preprint date | Đính chính/giới hạn |
+|---|---|---|---|
+| L01 | [What Supercomputers Say: A Study of Five System Logs](https://doi.org/10.1109/dsn.2007.103) | 37th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN'07); 2007-6 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L02 | [Learning from Time-Changing Data with Adaptive Windowing](https://doi.org/10.1137/1.9781611972771.42) | Proceedings of the 2007 SIAM International Conference on Data Mining; 2007-4-26 | Conference is SDM 2007; later online digitization date is not the conference year. |
+| L03 | [A Survey on Concept Drift Adaptation](https://doi.org/10.1145/2523813) | ACM Computing Surveys; 2014-3 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L04 | [Drain: An Online Log Parsing Approach with Fixed Depth Tree](https://doi.org/10.1109/icws.2017.13) | 2017 IEEE International Conference on Web Services (ICWS); 2017-6 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L05 | [DeepLog: Anomaly Detection and Diagnosis from System Logs through Deep Learning](https://doi.org/10.1145/3133956.3134015) | Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security; 2017-10-30 | Registry short title DeepLog; retain full title from primary author page. |
+| L06 | [Robust Log-Based Anomaly Detection on Unstable Log Data](https://doi.org/10.1145/3338906.3338931) | Proceedings of the 2019 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering; 2019-8-12 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L07 | [LogAnomaly: Unsupervised Detection of Sequential and Quantitative Anomalies in Unstructured Logs](https://doi.org/10.24963/ijcai.2019/658) | Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence; 2019-8 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L08 | [Learning under Concept Drift: A Review](https://doi.org/10.1109/TKDE.2018.2876857) | IEEE Transactions on Knowledge and Data Engineering; 2018 | Registry: 2018; arXiv deposit: 2020. Journal issue year 2019 is not resolved by this registry record; verify publisher issue metadata before final bibliography. |
+| L09 | [HitAnomaly: Hierarchical Transformers for Anomaly Detection in System Log](https://doi.org/10.1109/tnsm.2020.3034647) | IEEE Transactions on Network and Service Management; 2020-12 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L10 | [LogBERT: Log Anomaly Detection via BERT](https://doi.org/10.1109/IJCNN52387.2021.9534113) | 2021 International Joint Conference on Neural Networks (IJCNN); 2021-7-18 | IJCNN 2021 DOI added; arXiv deposit is a separate version. |
+| L11 | [Log-based Anomaly Detection with Deep Learning: How Far Are We?](https://doi.org/10.1145/3510003.3510155) | Proceedings of the 44th International Conference on Software Engineering; 2022-5-21 | Old DOI 10.1109/ICSE43902.2022.00106 failed lookup; exact title + subtitle matched ACM proceedings DOI. |
+| L12 | [LogEncoder: Log-Based Contrastive Representation Learning for Anomaly Detection](https://doi.org/10.1109/tnsm.2023.3239522) | IEEE Transactions on Network and Service Management; 2023-6 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L13 | [Robust and Transferable Log-based Anomaly Detection](https://doi.org/10.1145/3588918) | Proceedings of the ACM on Management of Data; 2023-5-26 | Venue is PACM on Management of Data; do not infer method nickname from a secondary source. |
+| L14 | [LogOnline: A Semi-supervised Log-based Anomaly Detector Aided with Online Learning Mechanism](https://doi.org/10.1109/ase56229.2023.00043) | 2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE); 2023-9-11 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L15 | [EvLog: Identifying Anomalous Logs over Software Evolution](https://doi.org/10.1109/issre59848.2023.00018) | 2023 IEEE 34th International Symposium on Software Reliability Engineering (ISSRE); 2023-10-9 | Exact-title Crossref match; author arXiv page also states accepted ISSRE 2023. |
+| L16 | [Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics](https://doi.org/10.1109/issre59848.2023.00071) | 2023 IEEE 34th International Symposium on Software Reliability Engineering (ISSRE); 2023-10-9 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L17 | [LogSD: Detecting Anomalies from System Logs through Self-Supervised Learning and Frequency-Based Masking](https://doi.org/10.1145/3660800) | Proceedings of the ACM on Software Engineering; 2024-7-12 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L18 | [OMLog: Online Log Anomaly Detection for Evolving System with Meta-learning](https://doi.org/10.1109/JIOT.2025.3569628) | IEEE Internet of Things Journal; 2025-8-1 | Journal 2025; method screening uses arXiv 2410.16612v1 (2024), not an assertion of final-version equivalence. |
+| L19 | [Log-based Anomaly Detection for Evolving Software: An Incremental Deep-learning Approach](https://doi.org/10.1016/j.infsof.2026.108199) | Information and Software Technology; 2026-9 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L20 | [DA-MLAD: Drift-Decomposed Meta-Learning for Continual Log Anomaly Detection in Supercomputing Systems](https://doi.org/10.1145/3797905.3807873) | Proceedings of the 40th ACM International Conference on Supercomputing; 2026-7-5 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L21 | [Robust and efficient log anomaly detection: A hybrid ID-semantic approach for evolving systems](https://doi.org/10.1016/j.infsof.2026.108105) | Information and Software Technology; 2026-7 | Metadata verified; mechanism-review status is recorded separately in the matrix. |
+| L22 | [KDLog: a selective knowledge distillation approach for sequential log anomaly detection](https://doi.org/10.1016/j.eij.2025.100879) | Egyptian Informatics Journal; 2026-3 | Issue March 2026; DOI suffix contains 2025. Do not derive publication year from DOI. |
+| L23 | [Adaptive drift aware continual learning with pool-based model reuse for time series applications](https://doi.org/10.1016/j.knosys.2026.116530) | Knowledge-Based Systems; 2026-9 | Adjacent non-log time-series study; not a project benchmark. |
+| L24 | [LogCDM: Interpretable Log Anomaly Detection via Behavioral Graph Drift and Adaptive Signal Fusion](https://arxiv.org/abs/2611.12775) | arXiv preprint; no peer-reviewed venue verified; 2026-11-09 | Preprint only; no registered arXiv DOI assumed. |
+
+## Những điểm phải lưu ý khi tạo bibliography
+
+- ICSE 2022: thay DOI không khớp bằng **10.1145/3510003.3510155**; match cả subtitle “how far are we?”.
+- OMLog: journal **2025**, preprint **2024**; không gộp hai ngày hoặc tự giả định hai phiên bản giống hệt.
+- LogBERT và EvLog: đã bổ sung DOI conference qua primary registry.
+- Learning under Concept Drift: A Review: arXiv **2020 là ngày deposit**; registry trả 2018 với pages 1–1. Cần đối chiếu official journal issue record để chốt năm issue 2019 trước bibliography nộp. Audit không tự sửa một trường còn mâu thuẫn thành chắc chắn.
+- KDLog: issue **2026**, mặc dù DOI có chuỗi 2025. ADWIN vẫn là conference **2007**, không dùng ngày digitization để đổi năm.
+- LogCDM chỉ được ghi **preprint** trong lượt này. Không suy peer review từ việc có arXiv.
+
+Bản cũ được bảo toàn. Các metadata exceptions đã được công khai; chưa tạo bibliography theo style trường khi D2-07.4 còn mở.

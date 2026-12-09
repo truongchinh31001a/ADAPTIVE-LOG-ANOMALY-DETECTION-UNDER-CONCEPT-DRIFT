@@ -1,0 +1,48 @@
+{
+  "selected": null,
+  "decision": "no_adoption",
+  "summary": [
+    {
+      "candidate": "nll_fixed_parent_x2",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.2288675357274965,
+      "mean_fpr": 0.01014227131841391,
+      "mean_seconds": 0.007765366664292101
+    },
+    {
+      "candidate": "top_k9",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.7284979988636587,
+      "mean_fpr": 0.0444471082611888,
+      "mean_seconds": 2.7333347437282405e-06
+    }
+  ],
+  "revision": "coverage_sampling_v2r_r2",
+  "reported_on": "2026-12-05",
+  "policy_ready": false,
+  "operator_validated_for_new_weights": false,
+  "actual_incremental": {
+    "fits": 3,
+    "evaluations": 6,
+    "validation_population_forwards": 3,
+    "bounded_restore_sample_forwards": 6
+  },
+  "cumulative": {
+    "baseline_fits": 17,
+    "baseline_evaluations": 91,
+    "baseline_plus_oov_evaluations": 97,
+    "historical_update_arms_separate": 15
+  },
+  "holdout_unopened": true,
+  "policy_validation_unscored": true,
+  "checkpoint_sha256": {
+    "seed101": "33e24cd211c223244b9f64c0a532d0782a3787271fe0c16c08a80c5ce934f9ef",
+    "seed202": "9f30a40e3462d8eb0a42a1411f3050568b30d71706177c92c8954636cece49cb",
+    "seed303": "b53c730a6788f39e6d59978b81d60873a15fb75cb4059dd3e593e85041e27653"
+  },
+  "remaining_scope": "V2R-05 family protocol/results deferred; operator/reference/policy needs separate protocol"
+}

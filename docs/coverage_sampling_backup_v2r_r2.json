@@ -1,0 +1,16 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2r-sampling\\20261205T012918+0700",
+  "off_machine": false,
+  "files_verified": 220,
+  "bytes_verified": 189639629,
+  "mismatches": 0,
+  "manifest_sha256": "5b7a7ef4deda09428bc712dc2ba7b3ef4b71912e56d9ef2277971fbde3d50a86",
+  "method": "source SHA-256 before/after copy and destination readback",
+  "required_upstream_packages": [
+    "E:\\backups\\adaptive-lad\\v2r-results\\20261204T225043+0700"
+  ],
+  "incremental_fits": 3,
+  "incremental_evaluations": 6,
+  "progress": "24/27",
+  "source_input_seals_unchanged": 376
+}

@@ -1,0 +1,82 @@
+scope_id: external_validation_v2_scope_r1
+created_date: '2026-11-19'
+document: docs/v2_scope_and_exposure.md
+classification: planning_and_preservation_only
+datasets: [thunderbird, hdfs_v1]
+execution_authorized_in_this_step: V2-01
+future_experiment_protocol_required: true
+preserve_v1: true
+seeds:
+  historical_diagnostic: [1101, 1202, 1303]
+  development: [101, 202, 303]
+  proposed_confirmatory: [2101, 2202, 2303]
+  new_seeds_do_not_make_seen_data_independent: true
+namespaces:
+  run: artifacts/{dataset}/v2/{experiment_id}/{phase}/seed{seed}/{variant}
+  processed_data: data/silver/{dataset}/v2/{data_revision}
+  experiment_config: configs/experiments/{dataset}_{study}_v2.yaml
+  detector_config: configs/detector/v2/{variant}.yaml
+  policy_config: configs/policy/v2/{variant}.yaml
+  protocol: docs/{study}_protocol_v2.md
+  report: reports/{dataset}_{study}_v2.md
+  table_prefix: reports/tables/{dataset}_{study}_v2_
+minimum_scope:
+  baseline_anchors: [fixed_v1_deeplog, oov_only]
+  baseline_top_k_grid: [1, 3, 5, 9]
+  baseline_context_grid: [10, 20]
+  additional_isolated_baseline_contrasts_per_dataset: 2
+  oov_variants_per_dataset: 1
+  thunderbird_historical_update_arms: [A_no_update, B_expand_only, C_v1_update, D_one_epoch, E_representative_replay]
+  thunderbird_diagnostic_update_window: 85
+  thunderbird_diagnostic_future_windows: [86, 199]
+  thunderbird_diagnostic_old_probe_windows: [40, 79]
+  four_policy_evaluation: conditional_separate_protocol_and_budget
+  new_detector_families: deferred
+selection:
+  unit_by_dataset: {thunderbird: event, hdfs_v1: block}
+  baseline_primary: mean_per_seed_f1_on_pooled_development_predictions
+  baseline_constraints_each_seed:
+    maximum_normal_false_positive_rate: 0.01
+    minimum_anomaly_recall: 0.80
+    minimum_coverage: 0.99
+  tied_f1_absolute_tolerance: 0.005
+  tie_break_order: [lower_normal_false_positive_rate, lower_inference_seconds, lexical_config_id]
+  oov_constraints:
+    maximum_anomaly_subgroup_recall_drop_absolute: 0.02
+    require_lower_mean_normal_oov_false_positive_rate: true
+    require_no_lower_mean_f1_than_selected_baseline: true
+  update_constraints:
+    maximum_old_probe_normal_fpr_increase_absolute: 0.002
+    maximum_future_anomaly_subgroup_recall_drop_absolute: 0.02
+    require_positive_mean_future_f1_delta_vs_no_update: true
+    minimum_seeds_with_positive_future_f1_delta: 2
+  primary_choice_uses_validation_only: true
+  unsupported_subgroups: not_eligible_for_positive_claim_or_selection
+  no_eligible_variant: record_failure_and_hold_policy_extension
+  natural_ad_far: null
+  support_thresholds_and_time_folds: freeze_in_V2-02_before_tuning
+budget:
+  device: cpu
+  torch_threads_per_worker: 1
+  maximum_workers: 2
+  maximum_aggregate_worker_rss_gib: 22
+  minimum_free_workspace_gib: 15
+  minimum_free_backup_gib: 20
+  smoke_maximum_minutes: 10
+  maximum_minutes_per_logical_run: 30
+  maximum_wall_hours_per_stage_batch: 2
+  baseline_maximum_full_fits: 18
+  baseline_maximum_validation_evaluations: 60
+  oov_maximum_full_fits: 6
+  oov_maximum_validation_evaluations: 6
+  historical_update_maximum_logical_arm_runs: 15
+  development_update_maximum_logical_arm_runs: 15
+  initial_new_thunderbird_development_line_cap: 5000000
+  initial_additional_workspace_gib: 12
+  confirmatory_and_four_policy_matrix: freeze_later_before_test_access
+stop_rules:
+  integrity_or_label_leak_failure: stop_affected_stage_preserve_failure_evidence
+  no_positive_or_oov_group_support: no_recall_claim_do_not_tune_on_test
+  budget_or_resource_limit: stop_dispatch_keep_completed_and_checkpoint_active_when_supported
+  unsuccessful_baseline_or_operator_gate: no_silent_constraint_relaxation
+  revisions: version_rationale_and_new_budget_before_further_selection

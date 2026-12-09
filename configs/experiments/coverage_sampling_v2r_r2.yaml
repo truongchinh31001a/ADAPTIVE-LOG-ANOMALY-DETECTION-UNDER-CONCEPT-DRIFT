@@ -1,0 +1,64 @@
+revision: coverage_sampling_v2r_r2
+registered_on: '2026-12-05'
+protocol: docs/coverage_sampling_protocol_v2r_r2.md
+controls: artifacts/v2r/04/coverage_sampling_v2r_r2
+output: artifacts/thunderbird/v2r/coverage_sampling_v2r_r2
+seeds: [101, 202, 303]
+fit_split: normal_train_only
+evaluation_split: detector_validation
+forbidden_scoring: [policy_validation, exploratory_evaluation, reserved_holdout]
+events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+parent_root: artifacts/thunderbird/v2/baseline_validation_v2_r1/development
+parent_calibration: artifacts/thunderbird/v2r/baseline_followup_v2r_r1/calibrate
+sampler:
+  rare_maximum_normal_training_events: 100
+  mandatory: all_rare_targets_plus_middle_occurrence_of_each_nonrare_template
+  remainder: chronological_linspace_without_mandatory_rows
+  final_order: sorted_original_candidate_position
+  targets: 300000
+  replacement: false
+  context: original_causal_same_host_normal_filtered_stitching_before_sampling
+training:
+  context: 20
+  epochs: 5
+  steps_per_epoch: 586
+  optimizer_steps: 2930
+  batch_size: 512
+  unique_targets: 300000
+  target_exposures: 1500000
+  architecture_and_optimizer: unchanged_parent_config_per_seed
+inference: continuous_causal_host_history_with_all_observed_train_warmup
+decisions:
+  primary: top_k9_same_as_parent
+  secondary: nll_gt_2_times_frozen_parent_score_scale_initial_oov_always_alert
+  recalibrate_new_model_nll_scale: false
+  threshold_grid_extension: false
+selection:
+  each_run: {maximum_normal_fpr: 0.01, minimum_recall: 0.80, minimum_coverage: 0.99}
+  require_all_three_seeds: true
+  metric: mean_f1
+  tie_f1_tolerance: 0.005
+  tie_break: [lower_mean_fpr, lower_mean_decision_seconds, lexical_candidate_id]
+  no_eligible: no_adoption
+  policy_readiness: false
+budget:
+  previous_baseline_fits: 14
+  previous_baseline_evaluations: 85
+  previous_oov_evaluations: 6
+  previous_historical_update_arms: 15
+  maximum_incremental_fits: 3
+  maximum_incremental_evaluations: 6
+  maximum_incremental_validation_forward_passes: 3
+  cumulative_baseline_fit_cap: 17
+  cumulative_baseline_evaluation_cap: 91
+  cumulative_baseline_plus_oov_evaluation_cap: 97
+  maximum_workers: 2
+  torch_threads_per_worker: 1
+  maximum_aggregate_rss_gib: 22
+  maximum_smoke_minutes: 10
+  maximum_minutes_per_seed: 30
+  maximum_stage_hours: 2
+  minimum_free_d_gib: 15
+  minimum_free_e_gib: 20
+  maximum_additional_workspace_gib: 12
+  on_limit: preserve_attempt_stop_no_automatic_budget_or_grid_extension

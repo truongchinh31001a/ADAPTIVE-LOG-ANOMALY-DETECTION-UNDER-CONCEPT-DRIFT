@@ -1,5 +1,11 @@
 # Phát hiện bất thường log thích nghi dưới sự trôi phân phối
 
+> Đính chính Draft 2 ngày 18/11/2026: diễn giải cơ chế ở RQ2 được sửa theo
+> [ablation đủ 180 runs](ablation_study.md). Bảng số primary gốc được giữ để truy vết;
+> dùng [numerical errata](analysis_audit_v1.md) và [phân tích thống kê](statistical_analysis.md)
+> cho số làm tròn/uncertainty đã audit. D2-02.5 còn thiếu historical initial-checkpoint
+> identity; checkpoint tái dựng mới không khôi phục bằng chứng lịch sử đó.
+
 ## Tóm tắt
 
 Các mô hình phát hiện bất thường log thường được huấn luyện trên một giai đoạn lịch sử
@@ -19,9 +25,22 @@ seed đóng băng.
 Trên S1--S4, proposed tăng F1 tổng thể so với static từ 0,215 đến 0,549 điểm tuyệt đối và
 đạt post-adaptation F1 0,993/0,993/0,526/0,484. Phương pháp cập nhật đúng một lần ở mọi
 primary persistent-drift run, không cập nhật ở transient/no-drift controls và đạt FAR
-0. Kết quả không khẳng định proposed luôn có F1 tổng thể cao nhất: persistence guard làm
+0. Kết quả không khẳng định proposed luôn có F1 tổng thể cao nhất: ngưỡng persistence làm
 tăng Adaptation Delay so với naive/periodic. Đóng góp chính là trade-off an toàn--độ trễ
 có thể đo, tái lập và bảo vệ được, không phải một detector mới hay tuyên bố SOTA.
+
+Stress extension D2-05 trên ba paired seeds bổ sung burst 10/20 windows: proposed có
+false requests ở 3/3 seed S7 và 3/3 seed S8. Kết quả primary
+FAR=0 không phải bảo đảm an toàn cho anomaly kéo dài; xem [stress testing](stress_testing.md)
+cho contamination và chất lượng recovery: mean F1 recovery chung của proposed
+là 0.099/0.097 trên S7/S8, so với static 0.964.
+V1 được giữ nguyên, chưa redesign V2.
+
+Audit D2-06 trên 5 seeds S3/S4 ghi nhận mean vocabulary entries mới 3.2/3.0; 99.5%/100.0% injected-benign FP trong interval 206–259 vẫn là OOV.
+Selected buffer được tách khỏi incoming tail 20.000, actual training targets 40.000
+và replay sau update; S3/S4 không có anomaly targets trong training, khác long-burst
+stress. Xem [emergence failure analysis](emergence_failure_analysis.md) cho per-template
+lineage, checkpoint probes và giới hạn causal attribution; không tune V1 từ audit này.
 
 ## 1. Bài toán và khoảng trống nghiên cứu
 
@@ -109,7 +128,15 @@ unseen benign template gây tác động mạnh nhất.
 Trên diagnostics seed 1101, divergence nền xấp xỉ 0,0025. S1--S4 đạt persistence 6 và
 trigger một action. S5 có peak magnitude/anomaly evidence rất cao nhưng chỉ persistence
 5 nên bị từ chối. S6 có peak magnitude 0,00285 và persistence 0. Magnitude đơn lẻ không
-đủ; persistence và transient guard là thành phần quyết định để tránh false adaptation.
+đủ; ngưỡng persistence loại burst S5 dài 5 windows trong full V1. Transient guard
+không có đóng góp chặn trigger độc lập khi persistence đã đạt ngưỡng, vì điều kiện
+guard chỉ đúng dưới chính ngưỡng đó. D2-04 kiểm A0/A3 trên 2.100 windows của 30
+scenario/seed pairs: decisions/state ảnh hưởng trigger bằng nhau và predictions
+đã lưu giống hệt. A1 chỉ bỏ persistence gate, vẫn giữ các phụ thuộc guard; xem
+[ablation study](ablation_study.md) để đọc effects theo từng intervention. Đợt stress tối thiểu D2-05 ngày 18/11/2026 đã kiểm thêm burst 10/20 windows: proposed có
+false requests ở 3/3 seed S7 và 3/3 seed S8. Xem
+[stress testing](stress_testing.md) cho contamination và recovery diagnostics.
+S9/S10/S11 chưa chạy; không suy rộng thành safety guarantee ngoài protocol này.
 
 ### 5.3. RQ3
 
