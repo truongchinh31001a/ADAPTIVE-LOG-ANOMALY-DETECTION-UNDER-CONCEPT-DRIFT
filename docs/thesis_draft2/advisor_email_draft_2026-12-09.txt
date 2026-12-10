@@ -1,0 +1,27 @@
+Tiêu đề: [Luận văn] Gửi bản thảo và xin ý kiến chốt phạm vi nghiên cứu – Phạm Trường Chinh
+
+Kính gửi Thầy,
+
+Em gửi Thầy bản thảo luận văn hiện tại của đề tài “Adaptive Log Anomaly Detection under Concept Drift: A Drift-Aware Adaptation Policy” để Thầy xem và góp ý:
+
+https://docs.google.com/document/d/1iEBJWbMjs-oMKliLbSZrJS_F6zCIIop20SduTU3dR4g/edit
+
+Em đã soạn đủ nội dung 7 chương, tóm tắt/abstract, phụ lục và danh mục tài liệu tham khảo làm việc. Bản thảo vẫn đang hoàn thiện hình thức trình bày, trích dẫn và chèn hai hình kết quả đã chuẩn bị.
+
+Về kết quả, thử nghiệm chính trên BGL gồm 120 lượt chạy cho thấy policy đề xuất cải thiện so với mô hình giữ nguyên trong các kịch bản frequency drift và template emergence đã thử. Tuy nhiên, phương pháp không luôn đạt F1 cao nhất so với các chiến lược cập nhật khác; stress test với anomaly kéo dài cũng ghi nhận cập nhật không phù hợp và chất lượng phát hiện sau đó giảm. Em đã giữ các kết quả này trong phần thảo luận và giới hạn nghiên cứu.
+
+Các thử nghiệm bổ sung trên Thunderbird và HDFS chưa xác nhận khả năng chuyển giao chính sách. HDFS hiện có baseline tĩnh theo block; các cấu hình baseline V2/V2R chưa đạt đồng thời tiêu chí FPR, recall và coverage ở từng seed, nên em chưa chạy ma trận policy V2 hoặc mở holdout.
+
+Em đề xuất chốt luận văn quanh đánh giá quyết định thích nghi trên controlled BGL, dùng ablation, stress test và external/development studies để phân tích điều kiện hiệu quả và giới hạn. Em kính nhờ Thầy cho ý kiến về bốn điểm:
+
+1. Phạm vi và đóng góp này đã phù hợp yêu cầu luận văn chưa? Với H2, em giữ nguyên giả thuyết và trình bày mức hỗ trợ có điều kiện, kèm các kết quả không thuận lợi; cách kết luận này đã phù hợp chưa ạ?
+2. Có phần thực nghiệm nào bắt buộc bổ sung trước khi chốt không ạ, chẳng hạn adaptation trên HDFS, S9–S11 hoặc detector/policy mới? Nếu cần, nhờ Thầy giúp em xác định phần ưu tiên.
+3. Policy hiện quyết định update/no update với operator đã xác định; việc chưa tách lựa chọn lightweight update và retraining có cần bổ sung để đáp ứng đề cương không ạ?
+4. Nhờ Thầy hướng dẫn giúp em mẫu trình bày, ngôn ngữ, style trích dẫn và các mốc nộp/bảo vệ chính thức để em hoàn thiện bản cuối.
+
+Sau khi nhận góp ý, em sẽ cập nhật phạm vi và kế hoạch hoàn thiện tương ứng. Nếu thuận tiện, em xin phép trao đổi ngắn với Thầy để chốt các điểm trên.
+
+Em cảm ơn Thầy.
+
+Trân trọng,
+Phạm Trường Chinh

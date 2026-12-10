@@ -1,0 +1,31 @@
+{
+  "prepared_on": "2026-12-09",
+  "timezone": "Asia/Bangkok",
+  "status": "draft_prepared_for_user_review_and_sending",
+  "author_from_local_proposal": "Phạm Trường Chinh",
+  "recipient_name": null,
+  "recipient_email": null,
+  "subject": "[Luận văn] Gửi bản thảo và xin ý kiến chốt phạm vi nghiên cứu – Phạm Trường Chinh",
+  "email_draft": "docs/thesis_draft2/advisor_email_draft_2026-12-09.txt",
+  "discussion_brief": "docs/thesis_draft2/advisor_review_brief_2026-12-09.txt",
+  "thesis_url": "https://docs.google.com/document/d/1iEBJWbMjs-oMKliLbSZrJS_F6zCIIop20SduTU3dR4g/edit",
+  "question_groups": {
+    "Q1_scope_hypotheses": ["GV-01", "GV-04", "GV-05", "GV-07"],
+    "Q2_required_experiments": ["GV-02", "GV-06", "GV-07"],
+    "Q3_action_space": ["GV-03"],
+    "Q4_formal_requirements": ["GV-08"]
+  },
+  "main_material": "Linked working thesis, not an accepted final submission",
+  "optional_local_figures": ["docs/thesis_draft2/figures/05_primary_f1.png", "docs/thesis_draft2/figures/05_stress_recovery.png"],
+  "email_service_draft_created": false,
+  "email_sent": false,
+  "sent_at": null,
+  "attachments_uploaded": false,
+  "sharing_or_permissions_changed": false,
+  "advisor_response_recorded": false,
+  "advisor_approval_inferred": false,
+  "D2-07.13_complete": false,
+  "new_fits": 0,
+  "new_evaluations": 0,
+  "holdout_opened": false
+}
