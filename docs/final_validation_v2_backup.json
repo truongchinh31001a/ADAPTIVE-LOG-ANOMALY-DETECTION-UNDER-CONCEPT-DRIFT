@@ -1,0 +1,24 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2-final-closure\\20261208T163244+0700",
+  "reported_on": "2026-12-08",
+  "files_verified": 249,
+  "bytes_verified": 8012022,
+  "mismatches": 0,
+  "off_machine": false,
+  "manifest_sha256": "d465b497f22a3ec7aa22bf50dc6259de3bd06ce15344a596717f66601f0cfee2",
+  "required_upstream_packages": [
+    "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+    "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639",
+    "E:\\backups\\adaptive-lad\\v2-baseline-detector\\20261119T140454",
+    "E:\\backups\\adaptive-lad\\v2-oov-study\\20261119T143452",
+    "E:\\backups\\adaptive-lad\\v2r-freeze\\20261119T165203",
+    "E:\\backups\\adaptive-lad\\v2r-results\\20261204T225043+0700",
+    "E:\\backups\\adaptive-lad\\v2r-sampling\\20261205T012918+0700",
+    "E:\\backups\\adaptive-lad\\v2r-semantic-lsa\\20261205T213135+0700"
+  ],
+  "scope": "Final source/control/report plus referenced8payloads;not a standalone raw-data backup",
+  "V2_progress": "36/41;07closed_exploratory;06five_tasks_unrun",
+  "new_fits": 0,
+  "new_evaluations": 0,
+  "new_model_forwards": 0
+}

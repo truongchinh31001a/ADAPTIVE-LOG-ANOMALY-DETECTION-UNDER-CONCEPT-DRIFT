@@ -1,0 +1,21 @@
+{
+  "verified_at_bangkok": "2026-11-18T00:47:57.080632+07:00",
+  "session_id": "20261118T004314+0700",
+  "source": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\bgl\\statistics_draft2\\20261118T004314+0700",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-statistics\\20261118T004314+0700",
+  "files_copied_and_sha256_verified": 70,
+  "bytes_copied": 2872504,
+  "inventory_sha256": "fab5a5cddb9b5aedb2a61d58017585359dc4372d22c556726f5e3c8bbc82e664",
+  "d2_03_tasks_complete": 9,
+  "tests_passed": 38,
+  "quality_gates_all_exit_zero": true,
+  "primary_runs": 120,
+  "paired_metric_records": 630,
+  "eligible_metric_records": 550,
+  "original_primary_unchanged": true,
+  "csv_png_pdf_rebuilds_identical": true,
+  "common_interval_recomputed_drift_rows": 10,
+  "common_interval_raw_metric_only_drift_rows": 70,
+  "historical_checkpoint_gap_still_open": true,
+  "off_machine_backup": false
+}

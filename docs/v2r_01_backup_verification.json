@@ -1,0 +1,44 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2r-freeze\\20261119T165203",
+  "files_verified": 226,
+  "bytes_verified": 3175913,
+  "manifest_sha256": "d2e6be4e19936d7251ca60bce2efd89b5f966c85a8669fbbe16514909d90efdd",
+  "method": "source SHA-256 before/after copy and destination readback",
+  "required_upstream_packages": [
+    "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+    "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639",
+    "E:\\backups\\adaptive-lad\\v2-baseline-detector\\20261119T140454",
+    "E:\\backups\\adaptive-lad\\v2-oov-study\\20261119T143452"
+  ],
+  "protected_files_unchanged": 5543,
+  "mismatches": 0,
+  "scope": "V2R-01 source/config/control snapshot; old data/checkpoints/caches referenced upstream",
+  "off_machine": false,
+  "new_scientific_fits_or_evaluations": 0,
+  "final_checks": {
+    "V2R_01_completed_tasks": 4,
+    "V2R_progress": "4/27",
+    "V2_progress_unchanged": "31/41",
+    "payload_hashes_match": true,
+    "source_input_seals_match": true,
+    "input_files_pinned": 74,
+    "execution_files_sealed": 45,
+    "source_restores": 6,
+    "backup_restores": 6,
+    "pytest": "88 passed in 14.98s",
+    "ruff": "pass;102 files formatted",
+    "mypy_source_files": 38,
+    "yaml_configs": 48,
+    "new_scientific_fits": 0,
+    "new_evaluations": 0,
+    "new_forward_passes": 0,
+    "future_stage_outputs_absent": true,
+    "incremental_budget": {
+      "fits": 2,
+      "evaluations": 26
+    },
+    "holdout_unopened": true,
+    "policy_validation_unscored": true,
+    "local_links_verified": true
+  }
+}

@@ -1,0 +1,44 @@
+design_id: external_validation_design_v2_r1
+classification: development_design_no_model_selection
+scope: configs/experiments/v2_scope_v1.yaml
+protocol: docs/validation_protocol_v2.md
+output: artifacts/v2_plan/02/validation_design_v2_r1
+support:
+  minimum_normal_units_each_validation: 10000
+  minimum_anomalous_units_each_validation: 200
+  minimum_positive_hour_bins: 2
+  minimum_anomalies_in_positive_hour_bin: 20
+  minimum_anomaly_subgroup_for_recall: 50
+  minimum_normal_oov_units: 100
+thunderbird:
+  archive: data/bronze/thunderbird/Thunderbird.tar.gz
+  archive_sha256: 228f8589b7cd569b727c5da654c647aa538dd3dd95541e675a40523c5fff37cf
+  member: Thunderbird.log
+  maximum_total_source_lines: 7000000
+  development_end_exclusive_utc: '2005-11-20T00:00:00Z'
+  raw_output: data/bronze/thunderbird/v2/validation_design_v2_r1/development_prefix.log
+  events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+  train_end_line: 2000000
+  detector_end_candidates: [4000000, 4500000, 5000000]
+  cutoff_selection: first_candidate_meeting_both_validation_support_gates
+  no_eligible_cutoff: retain_first_candidate_and_flag_not_ready
+  window_size: 10000
+  parser: {implementation: drain3, similarity_threshold: 0.40, depth: 4, max_children: 100}
+  holdout:
+    start_inclusive_utc: '2005-12-01T00:00:00Z'
+    end_exclusive_utc: '2005-12-08T00:00:00Z'
+    access: reserved_unopened_no_label_or_model_score_scan
+    no_support_at_final_access: report_limitation_do_not_select_replacement_by_score
+hdfs_v1:
+  inventory: data/silver/hdfs_v1/baseline_v1/block_inventory.parquet
+  original_stats: data/silver/hdfs_v1/baseline_v1/dataset_stats.json
+  parser_templates: data/silver/hdfs_v1/baseline_v1/parser_source_end.json
+  assignment: data/silver/hdfs_v1/v2/validation_design_v2_r1/block_assignment.parquet
+  task: offline_complete_recorded_trace_classification
+  availability_proxy: last_observed_timestamp_retrospective_not_online_closure
+  end_time_quantile_cutoffs: [0.2, 0.4, 0.6]
+  same_end_timestamp_group: keep_together_later_interval
+  right_edge_diagnostic_seconds: 300
+  holdout_status: none_independent_all_source_labels_and_v1_outcomes_previously_exposed
+  stage03_sequence_preparation: reconstruct_all_blocks_from_raw_with_frozen_assignment
+  adaptation_online_ready: false

@@ -1,0 +1,45 @@
+{
+  "snapshot_id": "draft2-baseline-20261117T171811+0700-e262bba",
+  "created_at_bangkok": "2026-11-17T17:18:11.686566+07:00",
+  "source_root": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT",
+  "baseline_commit": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "working_branch": "codex/draft-2-validation",
+  "working_tree_status_at_capture": [
+    " M checklist.md",
+    "?? docs/checklist_draft1_2026-09-28.md"
+  ],
+  "capture_semantics": "baseline_head.zip/bundle preserve committed HEAD; payload preserves captured working files including uncommitted checklist documentation",
+  "payload_scope": [
+    "all Git-tracked files",
+    "data/**",
+    "artifacts/bgl/**",
+    "reports/figures/**",
+    "reports/tables/**",
+    "docs/checklist_draft1_2026-09-28.md"
+  ],
+  "excluded": [
+    ".git working metadata",
+    ".venv and caches",
+    "artifacts/demo",
+    "artifacts/draft2 control files (copied separately)",
+    "untracked files outside declared scope"
+  ],
+  "payload_files": 1381,
+  "payload_bytes": 1143017139,
+  "verified_copies": 1381,
+  "backup_root": "C:\\Users\\ADMIN\\research-backups\\adaptive-lad\\draft2-baseline-20261117T171811+0700-e262bba",
+  "backup_location_kind": "local folder outside repository, same computer",
+  "off_machine_verified": false,
+  "inventory_sha256": "f1f1436c984ab68b4d3704dfbbcd6f3db29cfef96eac566e1a3524b8922f4bdb",
+  "baseline_head_zip_sha256": "706d110b512c1fdd79a8e48a1ee621a3387da2b5a35d93b1e5e102d4db7d6ea2",
+  "baseline_git_bundle_sha256": "169112d89f0a3d419d2d117d97c0f60dd9a406dfc14de0fec8b138b6f71ac82a",
+  "archive_crc_verified": true,
+  "git_bundle_verified": true,
+  "known_missing_evidence": [
+    "No serialized detector checkpoint found in artifacts/data; batch creates and deep-copies an in-memory fitted detector",
+    "No persisted parser state found in artifacts/data",
+    "Primary aggregate directory contains merged results only; per-run evidence is in source batches",
+    "Detailed predictions/actions/features are present for diagnostics, not all historical primary runs"
+  ],
+  "scientific_audit_status": "not run; this is an integrity capture, not D2-02 validation"
+}

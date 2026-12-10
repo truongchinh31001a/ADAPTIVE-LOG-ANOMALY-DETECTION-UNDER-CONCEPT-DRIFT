@@ -1,0 +1,22 @@
+experiment_id: bgl_ablation_v1
+protocol: docs/ablation_protocol.md
+frozen_experiment: configs/experiments/frozen_test_v1.yaml
+input_events: data/silver/events/bgl_events.parquet
+input_sha256: 03c06bbc4b2a50c152bc4c331d361351938168c9256a3d8f10815a424ccdbd9f
+variants:
+  A0: configs/policy/ablation_v1/a0_full.yaml
+  A1: configs/policy/ablation_v1/a1_no_persistence_gate.yaml
+  A2: configs/policy/ablation_v1/a2_no_ntr_structural_branch.yaml
+  A3: configs/policy/ablation_v1/a3_no_transient_guard.yaml
+  A4: configs/policy/ablation_v1/a4_no_hysteresis.yaml
+  A5: configs/policy/ablation_v1/a5_no_recurrence.yaml
+test_seeds: [1101, 1202, 1303, 1404, 1505]
+test_scenarios: [S1, S2, S3, S4, S5, S6]
+drift_magnitude: 0.25
+expected_test_runs: 180
+validation_smoke_seed: 101
+validation_smoke_scenarios: [S1, S3, S5]
+historical_a0_reuse: false
+shared_prefix_execution: true
+workers: 2
+python_hash_seed: "0"

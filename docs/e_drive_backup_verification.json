@@ -1,0 +1,44 @@
+{
+  "verified_at_bangkok": "2026-11-17T18:44:30.458766+07:00",
+  "user_selected_destination": "E:\\backups",
+  "source_snapshot": "C:\\Users\\ADMIN\\research-backups\\adaptive-lad\\draft2-baseline-20261117T171811+0700-e262bba",
+  "destination_snapshot": "E:\\backups\\adaptive-lad\\draft2-baseline-20261117T171811+0700-e262bba",
+  "baseline_commit": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "all_copied_files": 1430,
+  "all_copied_bytes": 1145826139,
+  "all_files_sha256_verified": true,
+  "baseline_payload_files": 1381,
+  "baseline_payload_bytes": 1143017139,
+  "baseline_inventory_sha256_matches": true,
+  "baseline_payload_matches_original_manifest": true,
+  "zip_crc_verified": true,
+  "git_bundle_verified": true,
+  "restore_from_e_bundle_succeeded": true,
+  "restored_git_head": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "restore_check_path": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\draft2\\phase0\\e_drive_restore_20261117T184430+0700",
+  "storage_layout": [
+    {
+      "DriveLetter": "C",
+      "DiskNumber": 0,
+      "PartitionNumber": 2
+    },
+    {
+      "DriveLetter": "D",
+      "DiskNumber": 0,
+      "PartitionNumber": 4
+    },
+    {
+      "DriveLetter": "E",
+      "DiskNumber": 1,
+      "PartitionNumber": 4
+    }
+  ],
+  "separate_physical_disk_from_c_and_d": true,
+  "same_computer": true,
+  "off_machine_verified": false,
+  "onedrive_or_cloud_upload_performed": false,
+  "d2_01_3_scope": "backup to E:\\backups as selected by user; supersedes previous destination preference; not an off-machine copy",
+  "manifest_sha256": "63cc1e5ffa6569bc6a7168181575e557b75f25cbe29de19044bd89eec40789b9",
+  "git_bundle_verify_log": "The bundle contains this ref:\ne262bba49f18a0f1f6bab38b297b40409cd02295 HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\nE:/backups/adaptive-lad/draft2-baseline-20261117T171811+0700-e262bba/baseline_git.bundle is okay\n",
+  "git_restore_log": "Cloning into 'D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\draft2\\phase0\\e_drive_restore_20261117T184430+0700'...\n"
+}

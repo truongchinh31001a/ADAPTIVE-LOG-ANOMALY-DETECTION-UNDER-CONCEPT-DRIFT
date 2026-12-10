@@ -1,0 +1,71 @@
+{
+  "selected": null,
+  "decision": "no_adoption",
+  "summary": [
+    {
+      "candidate": "lsa_causal_q0.95",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.00020359185871347864,
+      "mean_fpr": 0.011103957377003535,
+      "mean_seconds": 0.0028622999998333
+    },
+    {
+      "candidate": "lsa_causal_q0.99",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.00022642601858230947,
+      "mean_fpr": 0.0014164031928917316,
+      "mean_seconds": 0.0034211666643386
+    },
+    {
+      "candidate": "lsa_causal_q0.995",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.000227199575894125,
+      "mean_fpr": 0.0011227806775411862,
+      "mean_seconds": 0.003987466667846666
+    },
+    {
+      "candidate": "lsa_causal_q0.999",
+      "eligible": false,
+      "deterministic": false,
+      "runs": 3,
+      "mean_f1": 0.000227199575894125,
+      "mean_fpr": 0.0011227806775411862,
+      "mean_seconds": 0.0024794666654390997
+    }
+  ],
+  "revision": "semantic_lsa_v2r_r3",
+  "family": "normal-only LSA causal ridge + lexical residual",
+  "policy_ready": false,
+  "operator_reference_trigger_validation": false,
+  "incremental": {
+    "composite_fits": 3,
+    "idf_components": 1,
+    "svd_components": 3,
+    "ridge_components": 3,
+    "evaluations": 12,
+    "validation_score_passes": 3
+  },
+  "cumulative": {
+    "baseline_fits": 20,
+    "baseline_evaluations": 103,
+    "baseline_plus_oov_evaluations": 109,
+    "historical_update_arms_separate": 15
+  },
+  "supervised_reference": {
+    "status": "deferred_NA",
+    "reason": "One normal-only family scope; no protocol/budget for training with anomaly labels."
+  },
+  "holdout_unopened": true,
+  "policy_validation_unscored": true,
+  "model_hashes": {
+    "seed101": "4c3a970795fae652541aa58040123840433d36f401b1e3233b2777d4631eca65",
+    "seed202": "01aaaab977ac9f128f061f20f96f23cf8cd715e2c9f0ec648782caef544ef4e6",
+    "seed303": "1b7db9f523c0b0a544cd032450a641428718e67e7bef23022bf677ce23a0c51d"
+  }
+}

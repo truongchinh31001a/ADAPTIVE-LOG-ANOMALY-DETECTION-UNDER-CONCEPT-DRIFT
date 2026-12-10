@@ -1,0 +1,76 @@
+GÓI CHUẨN BỊ TRAO ĐỔI VỚI GVHD — 09/12/2026
+Tác giả theo đề cương local: Phạm Trường Chinh
+Trạng thái: chuẩn bị để người nghiên cứu xem/gửi; chưa gửi email, chưa ghi nhận phản hồi mới.
+
+1. TÀI LIỆU CHÍNH
+
+Bản thảo làm việc:
+https://docs.google.com/document/d/1iEBJWbMjs-oMKliLbSZrJS_F6zCIIop20SduTU3dR4g/edit
+
+Đã có 7 chương, tóm tắt Việt/English, phụ lục A–G và 19 mục tham khảo làm việc. Chưa phải bản nộp theo mẫu trường hoặc bản được GVHD nghiệm thu. Hai hình primary/stress đã có PNG/PDF local, chưa nhúng Docs vì Insert Image/Chart disabled trong phiên editor hiện tại.
+
+Đọc ưu tiên nếu thời gian hạn chế: Chương1 mục1.5–1.7; Chương5 kết quả/thảo luận; Chương6 các giới hạn; Chương7 kết luận và future work. Các chương trong Docs là bản biên tập, có publication records riêng với source Markdown.
+
+2. BẰNG CHỨNG CHÍNH CẦN TRAO ĐỔI
+
+- Controlled BGL: 120 primary test runs = 6 scenarios × 4 policies × 5 model seeds. Proposed-static mean overall event-F1 gains S1–S4 lần lượt +0.429/+0.549/+0.215/+0.257 từ số chưa làm tròn; không phải chênh lệch phần trăm tương đối. Periodic có mean overall F1 cao hơn proposed ở cả S1–S4.
+- RQ1/H1 được hỗ trợ trong controlled injections đã thử, không tự chứng minh real P(Y|X) drift hay mọi hệ thống đều suy giảm.
+- Ablation: 180 logical test runs. Guard A0/A3 tương đương trong scope đã kiểm; chưa có independent guard benefit.
+- Stress: 48 test executions, 3 seeds/case/method. S7/S8 anomaly burst10/20 windows tạo2 false update requests/seed ở cả3 seeds; FAR2/70=2.857%. Recovery F1 khoảng0.099/0.097 so static khoảng0.964 trên cùng interval240–259. Primary FAR0 không là safety guarantee.
+- Thunderbird V1: proposed event-F1 mean0.018666 thấp hơn static0.025096 ở3/3 seeds. Refit detector, prefix cohort; mọi test alerts initial-OOV nên recall100% chưa kiểm known-template anomalies.
+- HDFS V1: static block-F1 mean0.402602, n3; chưa chạy adaptation policies. Không so event-F1 và block-F1 như cùng task. V2 HDFS là offline complete-recorded-trace classification, chưa online block-closure validation.
+- V2/V2R: chưa baseline đủ FPR≤1%, recall≥80%, coverage≥99% ở mỗi seed/run. TB NLL×2 meanF1≈0.947326 vẫn có2 seeds FPR vượt1%; không chọn best seed. No new detector/operator adoption, V2-06 chưa chạy.
+- A–E fixed-time intervention là diagnostic trên cohort lịch sử, chưa là policy confirmation; clean data chưa bảo đảm update có lợi. Alias/sampler/LSA negative outcomes không bác bỏ mọi family.
+
+Thực nghiệm chốt đến05/12/2026; viết báo cáo không tạo thêm fits/forwards hoặc holdout access. V2/V2R là development/exploratory, chưa independent confirmation. Thunderbird reservation UTC[2005-12-01,2005-12-08) chưa mở; HDFS chưa có fresh independent holdout.
+
+3. PHƯƠNG ÁN ĐỀ XUẤT ĐỂ THẦY QUYẾT ĐỊNH
+
+Giữ bài toán whether/when adaptation và canonical RQ/H1/H2. Trục chính là controlled BGL; ablation/stress kiểm cơ chế và failure; Thunderbird/HDFS/V2R/A–E là bằng chứng transfer/readiness/operator có giới hạn. Kết luận nhấn conditional utility cùng các phản ví dụ, không sửa H2 hồi tố hoặc nhận một policy mới chưa được kiểm chứng.
+
+Nếu phạm vi này được chấp nhận: ưu tiên góp ý nội dung → hình/citations/template → release/reproducibility → slide/demo/rehearsal. Không mặc định mở thêm dataset/model.
+
+Nếu cần bổ sung: đề nghị chỉ rõ deliverable, lý do, ưu tiên, compute/time budget, tiêu chí chấp nhận và lịch. Baseline/operator readiness phải đạt trước policy V2; freeze evaluation trước mọi holdout access. Không dùng approval về phạm vi để biến development thành held-out results.
+
+4. CÂU HỎI VÀ CÁCH GHI NHẬN PHẢN HỒI
+
+Q1 — Phiên bản đề cương, phạm vi và mức đóng góp (GV-01/GV-04/GV-05/GV-07)
+Thầy xác nhận giúp bản đề cương/RQ/H1/H2 chính thức và việc dùng controlled observable template-distribution drift. H1 có scope BGL, H2 hỗ trợ có điều kiện kèm failure có phù hợp mức đóng góp luận văn không?
+Ghi: ý kiến nguyên văn/tóm tắt được xác nhận; yêu cầu sửa; nguồn/ngày phản hồi. Chưa có quyết định.
+
+Q2 — Deliverable thực nghiệm bắt buộc (GV-02/GV-06/GV-07)
+HDFS baseline hiện tại đáp ứng vai trò baseline/pipeline trong đề cương chưa, hay cần adaptation? Thunderbird exploratory transfer/readiness đã đủ vai trò external study chưa? Có bắt buộc S9–S11 hoặc thêm detector family không? Nếu có, ưu tiên phần nào và điều kiện dừng là gì?
+Ghi riêng từng deliverable, không suy một câu “tiếp tục” thành phê duyệt mọi nhánh. Chưa có quyết định.
+
+Q3 — Action space và operator (GV-03)
+Có chấp nhận policy update/no update hiện tại, mô tả đúng model/reference update, thay vì tách lightweight/full retraining thành hai lựa chọn chưa thực hiện không?
+Ghi: chấp nhận scope hoặc yêu cầu bổ sung operator/action và protocol tương ứng. Chưa có quyết định.
+
+Q4 — Yêu cầu bản nộp và lịch (GV-08)
+Mẫu trường/khoa/chương trình, cấu trúc, ngôn ngữ, style citation, hạn gửi feedback/nộp/bảo vệ và thời lượng trình bày chính thức là gì?
+Ghi nguồn mẫu/URL, phiên bản, ngày và mốc được xác nhận; không dùng mốc roadmap cũ làm deadline chính thức. Chưa có quyết định.
+
+5. GIỚI HẠN KHÔNG ĐƯỢC ĐÓNG BẰNG VIỆC GỬI EMAIL
+
+Original primary checkpoint/parser/full telemetry identity gaps vẫn mở; reconstructed states không khôi phục state gốc. S9–S11/V2-06 chưa chạy; native AD/FAR N/A. Backup E là cùng máy, chưa off-machine. Scope approval, scientific confirmation và formal acceptance là ba việc khác nhau.
+
+6. TÀI LIỆU KÈM THEO NẾU CẦN
+
+Email nên dùng một link bản thảo làm tài liệu chính. Nếu gửi thêm figures, chọn hai file gọn:
+- docs/thesis_draft2/figures/05_primary_f1.png
+- docs/thesis_draft2/figures/05_stress_recovery.png
+Captions/units/n/source xem phụ lụcF và figure_verification.json. Không nói đã đính kèm nếu người gửi chưa chọn file. Không cần gửi raw datasets hoặc toàn bộ artifacts cho vòng xin ý kiến phạm vi này.
+
+7. TRẠNG THÁI THEO DÕI
+
+Ngày chuẩn bị:09/12/2026.
+Ngày gửi: chưa ghi nhận.
+Người nhận/địa chỉ email: chưa được cung cấp.
+Phản hồi/next action: chưa ghi nhận.
+D2-07.13: đã chuẩn bị nội dung; còn gửi, nhận và xử lý feedback, lưu version bàn giao. Chưa tick hoàn tất.
+
+NGUỒN ĐỐI CHIẾU
+docs/proposal_review.md; docs/draft2_scope_decisions.md; docs/rq_traceability_v2_closure.md;
+reports/final_validation_v2.md; docs/final_validation_v2_decision.json;
+docs/thesis_draft2/requirements.json; docs/thesis_draft2/10_consistency_review_2026-12-09.md;
+docs/thesis_draft2/google_docs_appendices_publication_2026-12-09.json.

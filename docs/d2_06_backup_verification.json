@@ -1,0 +1,39 @@
+{
+  "verified_at_bangkok": "2026-11-18T15:08:08.641376+07:00",
+  "session_id": "20261118T143415+0700",
+  "source": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\bgl\\diagnostics_v1\\20261118T143415+0700",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-diagnostics\\20261118T143415+0700",
+  "files_copied_and_sha256_verified": 901,
+  "bytes_copied": 223229015,
+  "inventory_sha256": "70cddbdbe3f27456836aff801bd1ade0edff3c7ab6f85b17dcc350a4e920ef1b",
+  "d2_06_tasks_complete": 6,
+  "tests_passed": 61,
+  "quality_gates_all_exit_zero": true,
+  "new_test_executions": 26,
+  "validation_executions": 4,
+  "analysis_source_runs": 47,
+  "observed_updates": 22,
+  "probe_anchor_checks": 44,
+  "training_targets_recomputed": 880000,
+  "baseline_files_checked": 1381,
+  "all_other_original_files_unchanged": true,
+  "previous_sessions_unchanged": {
+    "D2-04": {
+      "session_files": 1387,
+      "sealed_source_files": 64,
+      "derived_outputs": 12
+    },
+    "D2-05": {
+      "session_files": 521,
+      "sealed_source_files": 72,
+      "derived_outputs": 13
+    }
+  },
+  "historical_checkpoint_gap_still_open": true,
+  "off_machine_backup": false,
+  "inventory_excludes": [
+    "backup_inventory.json",
+    "verification.json",
+    "project/docs/d2_06_backup_verification.json"
+  ]
+}

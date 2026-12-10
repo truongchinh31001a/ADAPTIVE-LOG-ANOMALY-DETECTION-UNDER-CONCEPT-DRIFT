@@ -1,0 +1,83 @@
+{
+  "reported_on": "2026-12-08",
+  "classification": "exploratory_development_scope_closure",
+  "selected_detectors": {
+    "thunderbird": null,
+    "hdfs_v1": null
+  },
+  "selected_update_operator": null,
+  "each_run_gates": {
+    "maximum_normal_fpr": 0.01,
+    "minimum_anomaly_recall": 0.8,
+    "minimum_coverage": 0.99
+  },
+  "diagnostic_TB_NLL_x2": {
+    "mean_f1": 0.9473258381395088,
+    "mean_fpr": 0.008960006769228432,
+    "mean_recall": 0.994806955609703,
+    "per_seed_fpr": [
+      0.010370262692710117,
+      0.0101071957223683,
+      0.0064025618926068
+    ],
+    "eligible": false
+  },
+  "operator_validation": false,
+  "new_score_reference_trigger_calibration": false,
+  "controlled_external_adaptation_ground_truth": false,
+  "hdfs_online_completion_protocol": false,
+  "V2_06_policy_matrix": "not_run_prerequisites_failed",
+  "confirmatory_test": "not_run",
+  "holdout": {
+    "thunderbird": "2005-12-01inclusive_to2005-12-08exclusiveUTC;reserved_unopened;support_unknown",
+    "hdfs_v1": "no_independent_holdout_in_current_scope"
+  },
+  "scoring_unopened": [
+    "policy_validation",
+    "hdfs_exploratory_evaluation",
+    "thunderbird_reserved_holdout"
+  ],
+  "checkpoint_strategy": "Preserve every actual checkpoint and saved predictions; no adopted deployment checkpoint",
+  "seeds": {
+    "controlled_BGL_primary": [
+      1101,
+      1202,
+      1303,
+      1404,
+      1505
+    ],
+    "stress": [
+      1101,
+      1202,
+      1303
+    ],
+    "external_V1": [
+      1101,
+      1202,
+      1303
+    ],
+    "V2_development": [
+      101,
+      202,
+      303
+    ],
+    "PCA": "two actual deterministic fits; no artificial seed replications"
+  },
+  "current_capture_git_head": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "workspace_dirty": true,
+  "new_scientific_work_today": {
+    "fits": 0,
+    "evaluations": 0,
+    "model_forwards": 0
+  },
+  "V2_V2R_cumulative": {
+    "detector_fits": 20,
+    "baseline_evaluations": 103,
+    "OOV_study_evaluations": 6,
+    "combined_evaluations": 109,
+    "historical_update_arms_separate": 15
+  },
+  "V2R_scope": "27addressed;supervised05.3deferred/NA;no supervised experiment claimed",
+  "historical_BGL_gaps": "Primary checkpoint/parser identity and telemetry gaps retained",
+  "permission_scope": "Current user instruction continues V2-07 closure; no new models/test access"
+}

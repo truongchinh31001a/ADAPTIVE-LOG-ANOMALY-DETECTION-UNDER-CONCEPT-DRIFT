@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-thesis-related-work\\20261209T111056+0700",
+  "files_verified": 7,
+  "bytes_verified": 106803,
+  "mismatches": 0,
+  "payload_manifest_sha256": "ddb5b2418f57e962dd2743e4fadc87c39a814d87608b5197e068a22b4eb3df5e",
+  "upstream_package": "E:\\backups\\adaptive-lad\\draft2-thesis-introduction\\20261209T104829+0700",
+  "upstream_manifest_sha256": "bec9d2e2393a14cead4d8d71e378eb6af1eaa7f589c588be5474d042b7ca4c44",
+  "source_inputs_verified": 10,
+  "Google_Docs": "https://docs.google.com/document/d/1iEBJWbMjs-oMKliLbSZrJS_F6zCIIop20SduTU3dR4g/edit",
+  "scope": "Documentation increment: local Background/Related Work source, verification and live publication record; not a full Google Docs export or standalone data backup.",
+  "off_machine": false,
+  "fits": 0,
+  "evaluations": 0,
+  "holdout_opened": false,
+  "metadata_sidecar_manifest": "metadata_sidecar_manifest.json"
+}

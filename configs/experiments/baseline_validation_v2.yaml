@@ -1,0 +1,63 @@
+experiment_id: baseline_validation_v2_r1
+protocol: docs/baseline_validation_protocol_v2.md
+scope: configs/experiments/v2_scope_v1.yaml
+classification: development_selection_only
+seeds: [101, 202, 303]
+datasets: [thunderbird, hdfs_v1]
+fit_split: train
+selection_split: detector_validation
+unscored_splits: [policy_validation, exploratory_evaluation, reserved_holdout]
+detector_config: configs/detector/deep_log.yaml
+contexts: [10, 20]
+top_k: [1, 3, 5, 9]
+training: {epochs: 5, max_training_sequences: 300000}
+fixed_v1_anchor: {context: 10, top_k: 9}
+training_budget_contrast: none_fixed_v1_budget
+thunderbird:
+  events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+  events_sha256: c3cca329b2b543248be2c097de851d58eb5d8824c3ed25a87be75d72fbd6a611
+  base_context: reset_per_10000_event_window_by_host
+  contrast: continuous_causal_host_history_same_weights
+  warm_history: all_observed_train_events_including_unlabelled_for_inference
+hdfs_v1:
+  raw: data/bronze/hdfs_v1/HDFS.log
+  assignment: data/silver/hdfs_v1/v2/validation_design_v2_r1/block_assignment.parquet
+  assignment_sha256: 0818dbaf46891d72d46a0f372d822906b66ead875962c64f47e0ea6af004919f
+  sessions: data/silver/hdfs_v1/v2/baseline_validation_v2_r1/sessions.parquet
+  task: offline_complete_recorded_trace_classification
+  parser: {similarity_threshold: 0.40, depth: 4, max_children: 100}
+  base_prefix: left_padding_all_targets
+  base_aggregation: any_miss
+  contrasts:
+    - full_context_known_targets_only_oov_always_flags_short_known_abstains
+    - miss_fraction_at_least_0.10_oov_always_flags
+  length_bins: [10, 20, 40]
+selection:
+  constraints_each_seed: {maximum_normal_fpr: 0.01, minimum_recall: 0.80, minimum_coverage: 0.99}
+  metric: mean_f1
+  tie_f1_tolerance: 0.005
+  tie_break: [lower_mean_normal_fpr, lower_mean_inference_seconds, lexical_config_id]
+  no_eligible: no_adoption_keep_fixed_anchor_for_diagnostics
+  contrast_parent: eligible_grid_winner_else_diagnostic_best_mean_f1_same_tie_break
+  final_candidates: grid_and_contrasts_and_oov_only
+  policy_validation_used_for_selection: false
+  unsupported_oov_subgroup_claims: false
+budget:
+  maximum_full_fits: 12
+  maximum_logical_evaluations: 59
+  grid_evaluations: 48
+  contrast_evaluations: 9
+  deterministic_oov_evaluations: 2
+  additional_lstm_inference_passes_for_contrasts: 3
+  maximum_workers: 2
+  torch_threads: 1
+  maximum_aggregate_rss_gib: 22
+  maximum_minutes_per_worker: 30
+  maximum_stage_hours: 2
+  maximum_smoke_minutes: 10
+  minimum_free_d_gib: 15
+  minimum_free_e_gib: 20
+  maximum_additional_workspace_gib: 12
+template_frequency: deferred_no_additional_budget
+output: artifacts/{dataset}/v2/baseline_validation_v2_r1/development
+controls: artifacts/v2_plan/03/baseline_validation_v2_r1

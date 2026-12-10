@@ -1,0 +1,29 @@
+experiment_id: hdfs_baseline_v1
+dataset: hdfs_v1
+source_url: https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1
+source_record: https://zenodo.org/records/8196385
+archive_md5: 76a24b4d9a6164d543fb275f89773260
+archive: data/bronze/hdfs_v1/HDFS_v1.zip
+raw_log: data/bronze/hdfs_v1/HDFS.log
+labels: data/bronze/hdfs_v1/anomaly_label.csv
+sessions: data/silver/hdfs_v1/baseline_v1/sessions.parquet
+output: artifacts/hdfs_v1/baseline_v1
+protocol: docs/hdfs_baseline_protocol_v1.md
+train_time_fraction: 0.2
+validation_time_fraction: 0.2
+split_rule: whole_lifetime_within_wall_clock_interval_else_purge
+parser:
+  implementation: drain3
+  similarity_threshold: 0.40
+  depth: 4
+  max_children: 100
+detector_config: configs/detector/deep_log.yaml
+seeds: [1101, 1202, 1303]
+method: static
+evaluation_unit: block
+prediction_rule: any_top_k_miss_in_complete_block
+sequence_key: block_id
+prefix_context: left_pad_as_existing_v1
+evaluation_batch_blocks: 5000
+adaptation_ground_truth: unavailable
+classification: exploratory_session_baseline_fixed_hyperparameters

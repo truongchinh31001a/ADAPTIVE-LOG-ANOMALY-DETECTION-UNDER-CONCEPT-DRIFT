@@ -1,0 +1,58 @@
+{
+  "capture_id": "20261119T105829+0700",
+  "source_root": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT",
+  "backup_root": "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+  "control_root": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\v2_plan\\01\\20261119T105829+0700",
+  "payload_files": 4929,
+  "payload_bytes": 7078121020,
+  "inventory_sha256": "d41d501676cce40162f3ee7443f5542923ea59e06a77572cbdc6bcf3e6d7330c",
+  "snapshot_readback_verified": true,
+  "git_bundle_verified": true,
+  "external_checkpoints_restored": 18,
+  "scope_config_sha256": "da712419a3015989d8e5ee32a3a8c2dd24be6da7d734ec7a85dd52f8ce1aad4e",
+  "excluded": [
+    "environment/caches/secrets",
+    ".git working metadata",
+    "artifacts/v2_plan controls (saved separately)"
+  ],
+  "off_machine_backup": false,
+  "no_model_fitting_or_new_predictions": true,
+  "historical_bgl_checkpoint_parser_telemetry_gaps_still_open": true,
+  "status": "complete",
+  "preflight_estimated_bytes": 7078120066,
+  "completed_at": "2026-11-19T04:08:59.524465+00:00",
+  "completed_items": [
+    "V2-01.1",
+    "V2-01.2",
+    "V2-01.3",
+    "V2-01.4",
+    "V2-01.5"
+  ],
+  "baseline_head": "e262bba49f18a0f1f6bab38b297b40409cd02295",
+  "working_branch": "codex/draft-2-validation",
+  "baseline_files_unchanged": 4927,
+  "allowed_documentation_changes": [
+    {
+      "path": "checklist.md",
+      "before_sha256": "dad947d8c2886fe73e6669f1cc960e9446ed91721eb0219576f5f72b0821bf13",
+      "after_sha256": "e47d8f7309a152b5152ca5fd994be0887393b4f4b485ef7a27315ddf99333812"
+    },
+    {
+      "path": "docs/checklist_external_validation_v2.md",
+      "before_sha256": "483fe1ef800e1e6db6f44c26f6727899efac3fda5fe5b11719e3483298ccbab9",
+      "after_sha256": "b61d607f1090751bb5a11c57581407df1b5f0dc0b6ec9bd32a5d6e938242dd4a"
+    }
+  ],
+  "protected_baseline_mismatches": 0,
+  "scope_document": "docs/v2_scope_and_exposure.md",
+  "exposure_ledger": "docs/v2_exposure_ledger.csv",
+  "evidence": [
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\baseline_inventory.csv",
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\capture.json",
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\checkpoint_readback.json",
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\completion.json",
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\exposure_evidence.json",
+    "artifacts\\v2_plan\\01\\20261119T105829+0700\\scope_acceptance.json"
+  ],
+  "completion_root": "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700\\completion"
+}

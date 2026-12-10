@@ -1,0 +1,67 @@
+revision: semantic_lsa_v2r_r3
+registered_on: '2026-12-05'
+controls: artifacts/v2r/05/semantic_lsa_v2r_r3
+output: artifacts/thunderbird/v2r/semantic_lsa_v2r_r3
+protocol: docs/semantic_lsa_protocol_v2r_r3.md
+events: data/silver/thunderbird/v2/validation_design_v2_r1/events.parquet
+parent_root: artifacts/thunderbird/v2/baseline_validation_v2_r1/development
+seeds: [101, 202, 303]
+family: normal_only_lsa_causal_ridge_with_lexical_residual
+pretrained_encoder: none
+supervised_extension: deferred_not_needed_for_current_normal_only_question
+representation:
+  input: current_raw_message
+  normalization: lowercase_whitespace_and_syntactic_process_PID_only
+  body_error_codes_and_negation: preserved
+  hashing_features: 262144
+  ngram_range: [1, 2]
+  token_pattern: '(?u)\b\w+\b'
+  stopwords: none
+  alternate_sign: false
+  idf: weighted_smoothed_DF_all_normal_training_documents
+  tf: one_plus_log_count
+  normalize: l2
+  svd_components: 64
+  svd_iterations: 5
+  svd_oversamples: 10
+  svd_training: weighted_unique_texts_in_original_linspace_300k_parent_targets
+detector:
+  context: mean_previous_up_to_20_same_host_embeddings
+  training_context: original_normal_filtered_stitching
+  validation_warmup: all_observed_train_messages_labels_stripped
+  ridge_alpha: 1.0
+  ridge_solver: cholesky
+  sequential_score: mean_squared_prediction_error
+  lexical_score: squared_tfidf_residual_outside_LSA_subspace
+  scaling: each_score_normal_training_target_95th_quantile_floor_1e-12
+  score: max_normalized_sequential_and_lexical_residual
+  threshold_quantiles: [0.95, 0.99, 0.995, 0.999]
+  threshold_floor: 1.0e-12
+  prediction: initial_OOV_OR_score_strictly_greater_than_train_quantile
+selection:
+  each_run: {maximum_normal_fpr: 0.01, minimum_recall: 0.80, minimum_coverage: 0.99}
+  require_all_three_seeds: true
+  tie_f1_tolerance: 0.005
+  no_eligible: no_adoption_no_grid_extension
+budget:
+  previous_baseline_fits: 17
+  previous_baseline_evaluations: 91
+  previous_oov_evaluations: 6
+  historical_update_arms_separate: 15
+  incremental_composite_detector_fits: 3
+  actual_fitted_components: {shared_normal_train_idf: 1, svd: 3, ridge: 3}
+  incremental_evaluations: 12
+  incremental_validation_population_score_passes: 3
+  cumulative_baseline_fits: 20
+  cumulative_baseline_evaluations: 103
+  cumulative_baseline_plus_oov_evaluations: 109
+  maximum_workers: 1
+  threads_per_worker: 1
+  maximum_rss_gib: 22
+  minimum_free_d_gib: 15
+  minimum_free_e_gib: 20
+  maximum_additional_workspace_gib: 12
+  maximum_smoke_minutes: 10
+  maximum_minutes_per_seed: 30
+  maximum_stage_hours: 2
+  on_limit: stop_preserve_attempt_no_extension

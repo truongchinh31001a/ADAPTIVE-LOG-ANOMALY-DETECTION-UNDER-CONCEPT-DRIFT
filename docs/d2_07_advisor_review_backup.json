@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-09",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-advisor-review\\20261209T184050+0700",
+  "files_verified": 7,
+  "bytes_verified": 94678,
+  "mismatches": 0,
+  "payload_manifest_sha256": "07222007699267b6e9f0ce87c342dcb13a8896ae0ca4f5b797bcb3f884c01baa",
+  "upstream_package": "E:\\backups\\adaptive-lad\\draft2-thesis-appendices\\20261209T170012+0700",
+  "upstream_manifest_sha256": "5aa78ac1bd7904e7be536431527df7774436d9de8b9057f915eb3b35ee18c506",
+  "source_inputs_verified": 8,
+  "scope": "Unsent advisor email draft, discussion brief and preparation verification; no email-service draft or communication sent.",
+  "off_machine": false,
+  "email_sent": false,
+  "D2_07_13_complete": false
+}

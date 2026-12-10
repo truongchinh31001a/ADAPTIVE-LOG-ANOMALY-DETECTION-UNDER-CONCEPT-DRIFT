@@ -1,0 +1,44 @@
+{
+  "document": "https://docs.google.com/document/d/13v0_0dEVe5HM5VeMigxz58rL1PXbTSJiCDbF4lX1AZY",
+  "reportedOn": "2026-11-26",
+  "sourceResultsThrough": "2026-11-19",
+  "nativeTables": 7,
+  "inlineImages": 2,
+  "remainingMarkers": false,
+  "numberedQuestions": 4,
+  "sections": 7,
+  "tableContentMatches": true,
+  "inlineImageSizes": [
+    {
+      "height": {
+        "magnitude": 201.2779552715655,
+        "unit": "PT"
+      },
+      "width": {
+        "magnitude": 450,
+        "unit": "PT"
+      }
+    },
+    {
+      "height": {
+        "magnitude": 201.2779552715655,
+        "unit": "PT"
+      },
+      "width": {
+        "magnitude": 450,
+        "unit": "PT"
+      }
+    }
+  ],
+  "pdfPages": 7,
+  "renderedPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "experimentRunsPerformedForReport": 0
+}

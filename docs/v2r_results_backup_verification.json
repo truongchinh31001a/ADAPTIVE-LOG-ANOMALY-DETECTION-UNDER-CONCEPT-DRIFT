@@ -1,0 +1,25 @@
+{
+  "destination": "E:\\backups\\adaptive-lad\\v2r-results\\20261204T225043+0700",
+  "files_verified": 301,
+  "bytes_verified": 284681875,
+  "mismatches": 0,
+  "manifest_sha256": "3a3523f46ec1a5279a03767cbf5cf2024cb3ae17cfa49055adde77a823eec3a8",
+  "method": "source SHA-256 before/after copy and destination readback",
+  "protected_files_unchanged": 5543,
+  "off_machine": false,
+  "followup_progress": "22/27",
+  "actual_incremental": {
+    "fits": 2,
+    "evaluations": 26,
+    "tb_forward_passes": 0,
+    "training_only_audit_jobs": 2
+  },
+  "required_upstream_packages": [
+    "E:\\backups\\adaptive-lad\\v2r-freeze\\20261119T165203",
+    "E:\\backups\\adaptive-lad\\v2-baseline\\20261119T105829+0700",
+    "E:\\backups\\adaptive-lad\\v2-validation-update\\20261119T123639",
+    "E:\\backups\\adaptive-lad\\v2-baseline-detector\\20261119T140454",
+    "E:\\backups\\adaptive-lad\\v2-oov-study\\20261119T143452"
+  ],
+  "scope": "Completed NLL/PCA/coverage outputs, source/control/report; old input data referenced upstream"
+}

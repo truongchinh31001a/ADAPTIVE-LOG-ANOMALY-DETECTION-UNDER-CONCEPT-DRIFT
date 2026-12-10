@@ -1,0 +1,411 @@
+{
+  "created_at_utc": "2026-11-19T07:04:01.853578+00:00",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "package_version": "0.1.0",
+  "decision": {
+    "thunderbird": {
+      "selected_baseline": null,
+      "diagnostic_best": "L20_k9_continuous",
+      "decision": "no_adoption_gate_failure",
+      "fallback_anchor": "L10_k9",
+      "independent_confirmatory_claim": false,
+      "policy_extension_ready": false,
+      "operator_validation_still_required": true,
+      "checkpoint_catalog": [
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed101\\L10\\initial",
+          "fingerprint": "612e408da08bbe2e82fe2585987fb9663057563fe447fab46615d0f951019359",
+          "state_sha256": "a7cff351baa92733b90b5671ad3734f881f041f6ee88262ba893b31e9c124d52",
+          "weights_sha256": "8871552589f174842078a49983fc4938ede715cc15a2a0b97a878beff2dda7e4"
+        },
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed101\\L20\\initial",
+          "fingerprint": "ded05e255336e17ce47f6d35168e3c1a6fba23418bee5f97c554c43baf46743f",
+          "state_sha256": "8fdb3d7142c0b8206419ea4de096fb5f1c680fbefac83a7dc0a0a0679908455a",
+          "weights_sha256": "a8a01cd6703d5367f059baf27202b42886561cf1270944c9035454d59c921dd6"
+        },
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed202\\L10\\initial",
+          "fingerprint": "d85acf84d0290ad9b61a396acba9f3a1d79adb9c557795643c2bf19fca2291ef",
+          "state_sha256": "4fa11dc5c4d7900b86d171101ae99be1b351e6417b872c094a054dc8d39e96ee",
+          "weights_sha256": "791ea4a2a7e0ce7246f0abe0f2c62ff5cba93d5f07f26ecb68169de4aa0bfdaf"
+        },
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed202\\L20\\initial",
+          "fingerprint": "8c6ed32f9edef12debad007d9b4116390167f822965077b56d985b3315068087",
+          "state_sha256": "d8aac87042959bf234462dfc5a73cbeaaefa20d35fd7b1e94c1878d0b96601ff",
+          "weights_sha256": "50059bf08ed80b533a5ebea3295ceb3f675192d0a31b5b34529a8c4ea4bf0b62"
+        },
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed303\\L10\\initial",
+          "fingerprint": "c85036fa6b610dc6583289ddadebd12668bf91a6ab93648df69a2b2ce329ded5",
+          "state_sha256": "0fc28be7f087e3c26aedd587cf20671cab400a55d8a11e03a3a360624032afef",
+          "weights_sha256": "04dfe130243e7c514cb1e5024b7eababcecaa38436f17244711b4fc4f9c950a7"
+        },
+        {
+          "path": "artifacts\\thunderbird\\v2\\baseline_validation_v2_r1\\development\\seed303\\L20\\initial",
+          "fingerprint": "be67b1e9d124a01635ac211fbb41cc27a0ba52e6c49336d5ab0b1c7710032983",
+          "state_sha256": "623a0502643ff7bd5affb5a6291b2fedfb13416e7abf858e0cd37bae73996ebd",
+          "weights_sha256": "efb0a5a24d94a4027a5ce79f940c6cf1f6cc6b1a012f7ba1358e05c53b0b0111"
+        }
+      ],
+      "fixed_anchor_config": {
+        "kind": "deep_log",
+        "sequence_length": 10,
+        "embedding_dim": 32,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "top_k": 9,
+        "epochs": 5,
+        "update_epochs": 5,
+        "batch_size": 512,
+        "learning_rate": 0.001,
+        "max_training_sequences": 300000,
+        "replay_events": 20000,
+        "score_quantile": 0.95,
+        "random_seed": 101,
+        "device": "cpu",
+        "torch_num_threads": 1
+      },
+      "selection_summary": [
+        {
+          "dataset": "thunderbird",
+          "variant": "L10_k1",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.4275218097787574,
+          "sd_f1": 0.0221393339187212,
+          "mean_normal_fpr": 0.2278530607344794,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.50889323333407
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L10_k3",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6346061106736548,
+          "sd_f1": 0.0730723790989794,
+          "mean_normal_fpr": 0.1002115203083181,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.50889323333407
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L10_k5",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6939179934707161,
+          "sd_f1": 0.076644021867951,
+          "mean_normal_fpr": 0.0769618241913493,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.50889323333407
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L10_k9",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.7587226280315192,
+          "sd_f1": 0.0855977229765097,
+          "mean_normal_fpr": 0.0559558814090481,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.50889323333407
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L20_k1",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.4268984054423256,
+          "sd_f1": 0.0275405656065538,
+          "mean_normal_fpr": 0.2287878072888896,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 64.78068016666596
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L20_k3",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6168235367832824,
+          "sd_f1": 0.0556746756890225,
+          "mean_normal_fpr": 0.1068162188832906,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 64.78068016666596
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L20_k5",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6923447455539472,
+          "sd_f1": 0.0303976791686227,
+          "mean_normal_fpr": 0.0756920514540913,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 64.78068016666596
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L20_k9",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.7538988050751549,
+          "sd_f1": 0.0379974168729387,
+          "mean_normal_fpr": 0.055762784828756,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 64.78068016666596
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "L20_k9_continuous",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.8443393065205189,
+          "sd_f1": 0.0487334565186129,
+          "mean_normal_fpr": 0.031732747100794,
+          "mean_recall": 1.0,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 53.65352126666525
+        },
+        {
+          "dataset": "thunderbird",
+          "variant": "oov_only",
+          "eligible": false,
+          "runs": 1,
+          "mean_f1": 0.0002271995758941,
+          "sd_f1": null,
+          "mean_normal_fpr": 0.0011227806775411,
+          "mean_recall": 0.0001151167475681,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 3.943015799999557
+        }
+      ]
+    },
+    "hdfs_v1": {
+      "selected_baseline": null,
+      "diagnostic_best": "L20_k9",
+      "decision": "no_adoption_gate_failure",
+      "fallback_anchor": "L10_k9",
+      "independent_confirmatory_claim": false,
+      "policy_extension_ready": false,
+      "operator_validation_still_required": true,
+      "checkpoint_catalog": [
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed101\\L10\\initial",
+          "fingerprint": "70094526767bbdd89d9eabf82ab868ed427fdc73b0eee37a10bd08eac6473d6a",
+          "state_sha256": "672fc56bb8577f3698eb2af661b45addc13631d8b9b8d48213f1749ac3479c38",
+          "weights_sha256": "8968edf22268aff2d7a95db5f3d3b03b88f4074ffa7b325fb4ab57d232c498c7"
+        },
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed101\\L20\\initial",
+          "fingerprint": "803df9bb64232018b83f8791b057b2fb2028a2c7050d527d4e4e9a9ceecd34ee",
+          "state_sha256": "50ec03fde64feb8fee38ee7c81680c43b2276204e79326372385ceb6bb47a5f2",
+          "weights_sha256": "b588f430857f5998b29512e562beb667b7106e120cc66851b2bb04e61366f7a3"
+        },
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed202\\L10\\initial",
+          "fingerprint": "16ca5962aa605b7c22a7819d370256b4b363bb1e70553a33f73cd9685d396145",
+          "state_sha256": "5ce0a792a3d610fd9b060f2fa8a9fc7ba8d1a5b8f5ca2d8b8c1cdabcf6b67d72",
+          "weights_sha256": "56259f2571fe3a399ad9bcf54eef3b39820e7a99a8bdc1f769c403eafa7535d7"
+        },
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed202\\L20\\initial",
+          "fingerprint": "d8dbb942e136d71175f94cf2b59c8dca4a575b18ce6d5c5d69bcf7b0cb9e1bc0",
+          "state_sha256": "69bd02cf12cc30f8c3f71f84636bf4d7d30a10442d59161f83f477b39bb077a0",
+          "weights_sha256": "79f3735260741f31faa0f4e220f096f22db26f1e91a86897bb39e855b7f6a84d"
+        },
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed303\\L10\\initial",
+          "fingerprint": "887f7e27128ea18cf9b785b7afd1566a8b4766c70001765ad357ba49e4d303b4",
+          "state_sha256": "0cf4bc8fa9d7539be5a9f63158dca333c1a813688485c3379071b352f7d2c1b1",
+          "weights_sha256": "ee0c8c9279071f8116ece40e8edf5a44cb48f2c8fdd9326a68641495d41f5b4c"
+        },
+        {
+          "path": "artifacts\\hdfs_v1\\v2\\baseline_validation_v2_r1\\development\\seed303\\L20\\initial",
+          "fingerprint": "712094ec9f3674d6eef8cc902a2df3dddf6c4447b25a2445aade73fd724328af",
+          "state_sha256": "27f146e142961eca547b6b420eecb5f212f39241ee762a28553fa9f3f7e63509",
+          "weights_sha256": "ce571317beec2bc4a7d3be6072fdee5b440bfc58a28dda871dc3f261fe388e0d"
+        }
+      ],
+      "fixed_anchor_config": {
+        "kind": "deep_log",
+        "sequence_length": 10,
+        "embedding_dim": 32,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "top_k": 9,
+        "epochs": 5,
+        "update_epochs": 5,
+        "batch_size": 512,
+        "learning_rate": 0.001,
+        "max_training_sequences": 300000,
+        "replay_events": 20000,
+        "score_quantile": 0.95,
+        "random_seed": 101,
+        "device": "cpu",
+        "torch_num_threads": 1
+      },
+      "selection_summary": [
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L10_k1",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.0435781768661162,
+          "sd_f1": 0.0,
+          "mean_normal_fpr": 0.9999821989621994,
+          "mean_recall": 0.9926328034121752,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 27.657937333333397
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L10_k3",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.102604436231823,
+          "sd_f1": 0.0124939931524792,
+          "mean_normal_fpr": 0.2194422934857102,
+          "mean_recall": 0.5650769031924519,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 27.657937333333397
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L10_k5",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6226806443901548,
+          "sd_f1": 0.0036075507394725,
+          "mean_normal_fpr": 0.0046282698281309,
+          "mean_recall": 0.5432338115548663,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 27.657937333333397
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L10_k9",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6589557582777658,
+          "sd_f1": 0.0055683126761589,
+          "mean_normal_fpr": 0.0023942395841677,
+          "mean_recall": 0.5425875662401448,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 27.657937333333397
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k1",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.0435781768661162,
+          "sd_f1": 0.0,
+          "mean_normal_fpr": 0.9999821989621994,
+          "mean_recall": 0.9926328034121752,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.7630331333318
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k3",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.105101593148875,
+          "sd_f1": 0.0180327919868816,
+          "mean_normal_fpr": 0.2139002370504867,
+          "mean_recall": 0.5587436991081814,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.7630331333318
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k5",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6327228967612347,
+          "sd_f1": 0.0147907333105741,
+          "mean_normal_fpr": 0.0039933661465796,
+          "mean_recall": 0.5429753134289776,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.7630331333318
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k9",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.6628887372580451,
+          "sd_f1": 0.0079101002579763,
+          "mean_normal_fpr": 0.0021717266116614,
+          "mean_recall": 0.5425875662401447,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 47.7630331333318
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k9_fraction_010",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.5832536786380805,
+          "sd_f1": 0.0434415134016231,
+          "mean_normal_fpr": 0.0001186735853366,
+          "mean_recall": 0.4147602429882384,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 48.306317966664814
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "L20_k9_full_context",
+          "eligible": false,
+          "runs": 3,
+          "mean_f1": 0.4903804911760805,
+          "sd_f1": 0.0078716835018024,
+          "mean_normal_fpr": 0.0011808021741,
+          "mean_recall": 0.3416052733617681,
+          "minimum_coverage": 0.3956600424598893,
+          "mean_inference_seconds": 48.30491126666493
+        },
+        {
+          "dataset": "hdfs_v1",
+          "variant": "oov_only",
+          "eligible": false,
+          "runs": 1,
+          "mean_f1": 0.4027219300958862,
+          "sd_f1": null,
+          "mean_normal_fpr": 2.670155670075565e-05,
+          "mean_recall": 0.2524234199302055,
+          "minimum_coverage": 1.0,
+          "mean_inference_seconds": 0.4884519000006548
+        }
+      ]
+    }
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "source_config": "configs/experiments/baseline_validation_v2.yaml",
+  "source_config_sha256": "197736d298a0bc785e5ba72ecf32b7e117e29ba929cdc2771d71e7d763e64c70",
+  "execution_freeze_sha256": "5195da568ded0c6dcfc7bc2a3016ff065d68d48f452830cb6fbb8d7f10ccf439",
+  "report_pipeline": {
+    "scripts\\build_baseline_validation_v2.py": "62ee77b375901d5073c6c94de9d37e68811280230a36664e2ae87eedac4d5e52",
+    "scripts\\close_baseline_validation_v2.py": "45e852b95669f01bab6644629eccc44d848f8120230f2a09d788884fe3a4c6e0"
+  },
+  "selection_split": "detector_validation_only",
+  "no_refit": true,
+  "OOV_rules_unchanged": true,
+  "adaptation": false,
+  "policy_matrix_authorized_by_this_freeze": false
+}

@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-11-19T10:12:57.702184+07:00",
+  "destination": "E:\\backups\\adaptive-lad\\hdfs-baseline\\20261119T101141",
+  "files_verified": 204,
+  "bytes_verified": 2060914511,
+  "method": "source SHA-256 before/after copy, destination SHA-256 readback",
+  "location": "E drive on same machine; not off-machine/cloud backup",
+  "manifest_sha256": "6be0516de48c83cc631853fb0d34a9ad75bf1dcf1f030402380f0751dab0f49a"
+}

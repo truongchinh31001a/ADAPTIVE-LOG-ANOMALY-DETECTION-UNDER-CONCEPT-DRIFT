@@ -1,0 +1,28 @@
+experiment_id: thunderbird_pilot_v1
+dataset: thunderbird
+source_url: https://zenodo.org/records/8196385/files/Thunderbird.tar.gz?download=1
+source_record: https://zenodo.org/records/8196385
+archive_md5: 0891b048df2919dc78c99c4428686b44
+archive_member: Thunderbird.log
+max_source_lines: 2000000
+window_size: 10000
+train_fraction: 0.2
+validation_fraction: 0.2
+parser:
+  implementation: drain3
+  similarity_threshold: 0.40
+  depth: 4
+  max_children: 100
+  mode: chronological_online_no_reparse
+events: data/silver/thunderbird/pilot_v1/events.parquet
+detector_config: configs/detector/deep_log.yaml
+characterization_config: configs/characterization/default.yaml
+policy_config: configs/policy/default.yaml
+methods: [static, periodic, naive, proposed]
+test_seeds: [1101, 1202, 1303]
+fit_split: train
+evaluation_split: test
+protocol: docs/thunderbird_pilot_protocol_v1.md
+adaptation_ground_truth: unavailable
+classification: exploratory_frozen_policy_transfer
+output: artifacts/thunderbird/pilot_v1

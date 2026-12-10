@@ -1,0 +1,26 @@
+experiment_id: thunderbird_update_intervention_v2_r1
+classification: post_v1_diagnostic_not_confirmatory
+scope: configs/experiments/v2_scope_v1.yaml
+source_events: data/silver/thunderbird/pilot_v1/events.parquet
+source_sha256: 3a3c727a9b794bd6c469dc4cd30d638c1d28a747d80229c670c3d3402442ff3b
+source_runs: artifacts/thunderbird/pilot_v1
+anchor_registry: artifacts/v2_plan/01/20261119T105829+0700/exposure_evidence.json
+protocol: docs/update_intervention_protocol_v2.md
+output: artifacts/thunderbird/v2/update_intervention/diagnostic
+seeds: [1101, 1202, 1303]
+update_window: 85
+future_windows: [86, 199]
+old_probe_windows: [40, 79]
+arms: [C, A, B, D, E]
+v1_epochs: 5
+short_epochs: 1
+replay_targets: 20000
+representative_replay:
+  pool: offline_normal_train_known_to_m0
+  rule: equal_template_quota_then_uniform_without_replacement
+  rng_seed_offset: 2105
+fingerprint_tolerance: exact
+prediction_tolerance: exact
+score_atol: 0.0
+score_rtol: 0.0
+no_additional_updates: true

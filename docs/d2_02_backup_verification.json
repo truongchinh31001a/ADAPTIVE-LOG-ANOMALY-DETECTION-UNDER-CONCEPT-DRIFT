@@ -1,0 +1,14 @@
+{
+  "verified_at_bangkok": "2026-11-17T19:24:02.315957+07:00",
+  "audit_id": "20261117T185641+0700",
+  "source": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\bgl\\audit_draft2\\20261117T185641+0700",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-audits\\20261117T185641+0700",
+  "files_copied_and_sha256_verified": 215,
+  "bytes_copied": 73558304,
+  "manifest_sha256": "435c3bcecc1b63eb245b8816acfc60ac82049452d6c6bd46b7a61b9e4f38cdd2",
+  "baseline_snapshot_modified": false,
+  "environment_directory_included": false,
+  "off_machine_backup": false,
+  "reproduction_status": "PASS",
+  "historical_checkpoint_gap_still_open": true
+}

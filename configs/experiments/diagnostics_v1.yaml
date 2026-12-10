@@ -1,0 +1,34 @@
+experiment_id: bgl_diagnostics_v1
+protocol: docs/emergence_audit_protocol_v1.md
+frozen_experiment: configs/experiments/frozen_test_v1.yaml
+input_events: data/silver/events/bgl_events.parquet
+input_sha256: 03c06bbc4b2a50c152bc4c331d361351938168c9256a3d8f10815a424ccdbd9f
+checkpoint_registry: configs/experiments/diagnostic_checkpoints_v1.json
+ablation_source: artifacts/bgl/ablation_v1/20261118T112556+0700
+stress_source: artifacts/bgl/stress_v1/20261118T131854+0700
+test_seeds:
+- 1101
+- 1202
+- 1303
+- 1404
+- 1505
+stress_seeds:
+- 1101
+- 1202
+- 1303
+validation_seed: 101
+test_cases:
+- S3
+- S4
+stress_cases:
+- S7
+- S8
+validation_cases:
+- S3
+- S4
+expected_test_runs: 26
+expected_validation_runs: 4
+probe_late_window: 250
+validation_probe_late_window: 150
+workers: 2
+python_hash_seed: '0'

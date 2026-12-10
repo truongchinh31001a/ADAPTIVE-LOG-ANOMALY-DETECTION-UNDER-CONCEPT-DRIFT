@@ -1,0 +1,56 @@
+{
+  "verified_at_bangkok": "2026-11-18T12:16:57.768029+07:00",
+  "session_id": "20261118T112556+0700",
+  "source": "D:\\code\\ADAPTIVE LOG ANOMALY DETECTION UNDER CONCEPT DRIFT\\artifacts\\bgl\\ablation_v1\\20261118T112556+0700",
+  "destination": "E:\\backups\\adaptive-lad\\draft2-ablation\\20261118T112556+0700",
+  "files_copied_and_sha256_verified": 1509,
+  "bytes_copied": 842704363,
+  "inventory_sha256": "2476818a128c0813d04bd2ec41d2e1a6c848f5025a6a914c9e725f743011900c",
+  "d2_04_tasks_complete": 9,
+  "tests_passed": 47,
+  "quality_gates_all_exit_zero": true,
+  "logical_test_runs": 180,
+  "validation_runs": 18,
+  "a0_primary_comparisons_passed": 30,
+  "a0_a3_window_state_checks": 2100,
+  "baseline_files_checked": 1381,
+  "intentional_changed_files": [
+    "checklist.md",
+    "reports/analysis.md",
+    "reports/final_report.md"
+  ],
+  "all_other_original_files_unchanged": true,
+  "sealed_worker_inputs_verified": [
+    {
+      "manifest": "test\\seed1101\\worker_manifest.json",
+      "files": 64
+    },
+    {
+      "manifest": "test\\seed1202\\worker_manifest.json",
+      "files": 64
+    },
+    {
+      "manifest": "test\\seed1303\\worker_manifest.json",
+      "files": 64
+    },
+    {
+      "manifest": "test\\seed1404\\worker_manifest.json",
+      "files": 64
+    },
+    {
+      "manifest": "test\\seed1505\\worker_manifest.json",
+      "files": 64
+    },
+    {
+      "manifest": "validation\\seed101\\worker_manifest.json",
+      "files": 64
+    }
+  ],
+  "historical_checkpoint_gap_still_open": true,
+  "off_machine_backup": false,
+  "inventory_excludes": [
+    "backup_inventory.json",
+    "verification.json",
+    "project/docs/d2_04_backup_verification.json"
+  ]
+}

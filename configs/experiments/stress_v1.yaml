@@ -1,0 +1,36 @@
+experiment_id: bgl_stress_v1
+protocol: docs/stress_test_protocol.md
+frozen_experiment: configs/experiments/frozen_test_v1.yaml
+input_events: data/silver/events/bgl_events.parquet
+input_sha256: 03c06bbc4b2a50c152bc4c331d361351938168c9256a3d8f10815a424ccdbd9f
+checkpoint_registry: configs/experiments/stress_checkpoints_v1.json
+methods:
+- static
+- periodic
+- naive
+- proposed
+test_seeds:
+- 1101
+- 1202
+- 1303
+test_cases:
+- S7
+- S8
+- S5
+- S6
+validation_seed: 101
+validation_cases:
+- S7
+- S8
+- S6
+expected_test_runs: 48
+expected_validation_runs: 12
+workers: 2
+python_hash_seed: '0'
+excluded_extensions:
+- S9
+- S10
+- S11
+scenario_directories:
+  test: configs/scenarios/bgl_stress_v1/test
+  validation: configs/scenarios/bgl_stress_v1/validation
