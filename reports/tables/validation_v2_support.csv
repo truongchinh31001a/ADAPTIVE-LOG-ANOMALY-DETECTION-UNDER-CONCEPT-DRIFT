@@ -1,0 +1,8 @@
+dataset,split,unit,normal,anomalous,units,positive_hour_bins,ready,first_source_line,last_source_line,start,end,normal_known,normal_oov,anomaly_known,anomaly_oov,first_end_proxy,last_end_proxy,source_memberships,median_lifetime_seconds,median_length
+thunderbird,train,event,1993410,6590,2000000,7,True,1.0,2000000.0,2005-11-09 08:05:01+00:00,2005-11-12 01:14:25+00:00,1993410.0,0.0,6584.0,6.0,,,,,
+thunderbird,detector_validation,event,1843637,156363,2000000,63,True,2000001.0,4000000.0,2005-11-12 01:14:25+00:00,2005-11-16 12:05:31+00:00,1841567.0,2070.0,156345.0,18.0,,,,,
+thunderbird,policy_validation,event,1604078,115922,1720000,84,True,4000001.0,5720000.0,2005-11-16 12:05:31+00:00,2005-11-19 23:29:19+00:00,1570740.0,33338.0,115908.0,14.0,,,,,
+hdfs_v1,train,block,108683,6239,114922,12,True,,,,,,,,,1226263090.0,1226351043.0,2673919.0,37944.0,23.0
+hdfs_v1,detector_validation,block,112353,2579,114932,4,True,,,,,,,,,1226351044.0,1226370767.0,2413445.0,22620.0,19.0
+hdfs_v1,policy_validation,block,112882,2214,115096,3,True,,,,,,,,,1226370768.0,1226378954.0,2131869.0,7148.0,19.0
+hdfs_v1,exploratory_evaluation,block,224305,5806,230111,8,True,,,,,,,,,1226378955.0,1226402188.0,3956396.0,2385.0,19.0

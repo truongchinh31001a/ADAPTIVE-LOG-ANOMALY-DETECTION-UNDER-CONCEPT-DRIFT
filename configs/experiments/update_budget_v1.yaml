@@ -1,0 +1,28 @@
+experiment_id: bgl_update_budget_v1
+protocol: docs/bgl_equal_update_budget_protocol_v1.md
+frozen_experiment: configs/experiments/frozen_test_v1.yaml
+input_events: data/silver/events/bgl_events.parquet
+input_sha256: 03c06bbc4b2a50c152bc4c331d361351938168c9256a3d8f10815a424ccdbd9f
+checkpoint_registry: configs/experiments/update_budget_checkpoints_v1.json
+arms: [static_B0, proposed_cap_B1, naive_cap_B1, periodic_uniform_B1, periodic_cap5_B1]
+request_budget: 1
+budget_consumed_on: granted_request_including_empty_selection
+post_budget_delegate: not_called
+uniform_schedule: evaluation_window_ids[len(evaluation_window_ids) // 2 - 1]
+test_seeds: [1101, 1202, 1303, 1404, 1505]
+test_cases: [S1, S2, S3, S4, S5, S6]
+validation_seed: 101
+validation_cases: [S1, S3, S6]
+validation_reference_metrics:
+  S1: artifacts/bgl/ablation_v1/20261118T112556+0700/validation/seed101/runs/BGL_VAL_S1_seed101_mag0.25_A0/metrics.json
+  S3: artifacts/bgl/ablation_v1/20261118T112556+0700/validation/seed101/runs/BGL_VAL_S3_seed101_mag0.25_A0/metrics.json
+  S6: artifacts/bgl/stress_v1/20261118T131854+0700/validation/seed101/runs/BGL_VAL_S6_seed101_proposed/metrics.json
+expected_test_runs: 150
+expected_validation_runs: 15
+share_identical_prefixes: true
+max_workers: 2
+torch_threads_per_worker: 1
+python_hash_seed: '0'
+maximum_full_session_wall_seconds: 7200
+retune_on_test: false
+holdout_access: false

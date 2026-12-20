@@ -1,0 +1,631 @@
+scenario_id,seed,drift_magnitude,comparator,metric,unit,favorable_direction,proposed_value,comparator_value,eligible,exclusion_reason,difference,stream_sha256
+BGL_TEST_S1,1101,0.25,static,f1,absolute F1,higher,0.70721357850070721,0.27784393109470501,True,,0.4293696474060022,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,f1_common_post_drift,absolute F1,higher,0.62540089801154586,0.18112576630131891,True,,0.44427513171022692,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1202,0.25,static,f1,absolute F1,higher,0.70557403487551662,0.27609055770292651,True,,0.42948347717259011,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,f1_common_post_drift,absolute F1,higher,0.62650602409638556,0.18007202881152459,True,,0.44643399528486094,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1303,0.25,static,f1,absolute F1,higher,0.74499787143465301,0.32634032634032628,True,,0.41865754509432673,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,f1_common_post_drift,absolute F1,higher,0.67183462532299743,0.21837728876196871,True,,0.45345733656102871,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1404,0.25,static,f1,absolute F1,higher,0.71102082275266631,0.27953038894656979,True,,0.43149043380609653,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,f1_common_post_drift,absolute F1,higher,0.62933677585928671,0.18229410114985509,True,,0.4470426747094316,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1505,0.25,static,f1,absolute F1,higher,0.70614344799757889,0.27142303218301661,True,,0.43472041581456228,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,f1_common_post_drift,absolute F1,higher,0.62822164948453607,0.17659044600407511,True,,0.45163120348046093,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1101,0.25,periodic,f1,absolute F1,higher,0.70721357850070721,0.9971509971509972,True,,-0.28993741865028999,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.62540089801154586,1,True,,-0.37459910198845414,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1202,0.25,periodic,f1,absolute F1,higher,0.70557403487551662,0.9971509971509972,True,,-0.29157696227548058,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.62650602409638556,1,True,,-0.37349397590361444,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1303,0.25,periodic,f1,absolute F1,higher,0.74499787143465301,0.99786172487526725,True,,-0.25286385344061424,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.67183462532299743,1,True,,-0.32816537467700257,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1404,0.25,periodic,f1,absolute F1,higher,0.71102082275266631,0.47377326565143818,True,,0.23724755710122813,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.62933677585928671,0.38526128617998617,True,,0.24407548967930054,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1505,0.25,periodic,f1,absolute F1,higher,0.70614344799757889,0.9971509971509972,True,,-0.29100754915341831,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.62822164948453607,1,True,,-0.37177835051546393,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1101,0.25,naive,f1,absolute F1,higher,0.70721357850070721,0.92568103676276114,True,,-0.21846745826205394,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,f1_common_post_drift,absolute F1,higher,0.62540089801154586,1,True,,-0.37459910198845414,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1101,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,4994c284b55c4250b23767eca9a3a5b729dcc37ccfac20a3439a38ae98dbb2de
+BGL_TEST_S1,1202,0.25,naive,f1,absolute F1,higher,0.70557403487551662,0.9143155694879832,True,,-0.20874153461246658,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,f1_common_post_drift,absolute F1,higher,0.62650602409638556,0.98484848484848475,True,,-0.35834246075209919,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1202,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,fe8871d488f518408a0c670723aff6ea46739ea48e6e6a5a31a152de9082c52a
+BGL_TEST_S1,1303,0.25,naive,f1,absolute F1,higher,0.74499787143465301,0.91731096841829385,True,,-0.17231309698364083,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,f1_common_post_drift,absolute F1,higher,0.67183462532299743,0.9653465346534652,True,,-0.29351190933046778,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1303,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,b5ef2ce7301f624a2c72f66da5baae00392c699522445bd85c7d114def14bb21
+BGL_TEST_S1,1404,0.25,naive,f1,absolute F1,higher,0.71102082275266631,0.92739798622151559,True,,-0.21637716346884928,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,f1_common_post_drift,absolute F1,higher,0.62933677585928671,1,True,,-0.37066322414071329,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1404,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,8b8a403519f54ef548b30399b4dc5e429955fa928a48a0bc95213d000cdc572d
+BGL_TEST_S1,1505,0.25,naive,f1,absolute F1,higher,0.70614344799757889,0.9200841219768664,True,,-0.21394067397928751,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,f1_common_post_drift,absolute F1,higher,0.62822164948453607,0.99923136049192918,True,,-0.37100971100739311,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S1,1505,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,42e1cfa7db0da86ba0b8ac0e0d2e4b8e58b2d3e6b25a227a1b1fb75d6d6386e8
+BGL_TEST_S2,1101,0.25,static,f1,absolute F1,higher,0.7847533632286996,0.2353257580851206,True,,0.54942760514357902,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,f1_common_post_drift,absolute F1,higher,1,0.180313468029035,True,,0.81968653197096497,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,static,ad_observed,"windows, both observed only",lower,12,,False,both_observed_required:observed/right_censored,,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1202,0.25,static,f1,absolute F1,higher,0.76872391829562925,0.23773136355917809,True,,0.53099255473645113,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,f1_common_post_drift,absolute F1,higher,0.98559514783927216,0.1822429906542056,True,,0.80335215718506658,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,static,ad_observed,"windows, both observed only",lower,12,,False,both_observed_required:observed/right_censored,,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1303,0.25,static,f1,absolute F1,higher,0.83373034778465938,0.27961971718462891,True,,0.55411063060003052,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,f1_common_post_drift,absolute F1,higher,0.98088531187122741,0.21342965030372679,True,,0.76745566156750056,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,static,ad_observed,"windows, both observed only",lower,12,,False,both_observed_required:observed/right_censored,,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1404,0.25,static,f1,absolute F1,higher,0.78713594962329925,0.23790911871665019,True,,0.54922683090664903,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,f1_common_post_drift,absolute F1,higher,1,0.18105849582172701,True,,0.81894150417827305,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,static,ad_observed,"windows, both observed only",lower,12,,False,both_observed_required:observed/right_censored,,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1505,0.25,static,f1,absolute F1,higher,0.79212402399004189,0.23331777881474569,True,,0.5588062451752962,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,f1_common_post_drift,absolute F1,higher,1,0.17948363937594919,True,,0.82051636062405087,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,static,ad_observed,"windows, both observed only",lower,11,,False,both_observed_required:observed/right_censored,,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1101,0.25,periodic,f1,absolute F1,higher,0.7847533632286996,0.9971509971509972,True,,-0.2123976339222976,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,f1_common_post_drift,absolute F1,higher,1,1,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.2045454545454545,True,,-0.2045454545454545,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,false_adaptation_count,false requests / run,lower,0,9,True,,-9,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,periodic,ad_observed,"windows, both observed only",lower,12,4,True,,8,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1202,0.25,periodic,f1,absolute F1,higher,0.76872391829562925,0.9971509971509972,True,,-0.22842707885536795,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.98559514783927216,1,True,,-0.014404852160727843,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.2045454545454545,True,,-0.2045454545454545,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,false_adaptation_count,false requests / run,lower,0,9,True,,-9,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,periodic,ad_observed,"windows, both observed only",lower,12,4,True,,8,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1303,0.25,periodic,f1,absolute F1,higher,0.83373034778465938,0.99786172487526725,True,,-0.16413137709060788,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.98088531187122741,1,True,,-0.019114688128772594,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.2045454545454545,True,,-0.2045454545454545,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,false_adaptation_count,false requests / run,lower,0,9,True,,-9,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,periodic,ad_observed,"windows, both observed only",lower,12,4,True,,8,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1404,0.25,periodic,f1,absolute F1,higher,0.78713594962329925,0.99786172487526725,True,,-0.21072577525196801,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,f1_common_post_drift,absolute F1,higher,1,1,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.2045454545454545,True,,-0.2045454545454545,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,false_adaptation_count,false requests / run,lower,0,9,True,,-9,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,periodic,ad_observed,"windows, both observed only",lower,12,4,True,,8,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1505,0.25,periodic,f1,absolute F1,higher,0.79212402399004189,0.97874720357941836,True,,-0.18662317958937646,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,f1_common_post_drift,absolute F1,higher,1,1,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.2045454545454545,True,,-0.2045454545454545,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,false_adaptation_count,false requests / run,lower,0,9,True,,-9,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,periodic,ad_observed,"windows, both observed only",lower,11,4,True,,7,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1101,0.25,naive,f1,absolute F1,higher,0.7847533632286996,0.8843967150979154,True,,-0.099643351869215802,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,f1_common_post_drift,absolute F1,higher,1,1,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1101,0.25,naive,ad_observed,"windows, both observed only",lower,12,8,True,,4,af6f87ce87b86f7031a665a317b2287c90af38d2a47ecfc00fe8744944092973
+BGL_TEST_S2,1202,0.25,naive,f1,absolute F1,higher,0.76872391829562925,0.86891757696127114,True,,-0.10019365866564189,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,f1_common_post_drift,absolute F1,higher,0.98559514783927216,0.99718742009716199,True,,-0.011592272257889835,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1202,0.25,naive,ad_observed,"windows, both observed only",lower,12,8,True,,4,041942aa6d0134001b36ec04a61b1e3e68cfceb2bf8131a3f7fd8e8117fcd31b
+BGL_TEST_S2,1303,0.25,naive,f1,absolute F1,higher,0.83373034778465938,0.92020507427369524,True,,-0.086474726489035869,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,f1_common_post_drift,absolute F1,higher,0.98088531187122741,0.98088531187122741,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1303,0.25,naive,ad_observed,"windows, both observed only",lower,12,7,True,,5,ef4d4e36c8085b2f0db46b00a66b9de7a25d00ac9a747c37acd5d4d8f240241a
+BGL_TEST_S2,1404,0.25,naive,f1,absolute F1,higher,0.78713594962329925,0.87708307229670468,True,,-0.089947122673405433,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,f1_common_post_drift,absolute F1,higher,1,1,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1404,0.25,naive,ad_observed,"windows, both observed only",lower,12,8,True,,4,4ad391dc00a438c0e92b0a204f5e4be13a3d9c07407b26ae5c42c419606fb298
+BGL_TEST_S2,1505,0.25,naive,f1,absolute F1,higher,0.79212402399004189,0.86515881844024223,True,,-0.073034794450200335,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,f1_common_post_drift,absolute F1,higher,1,1,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S2,1505,0.25,naive,ad_observed,"windows, both observed only",lower,11,8,True,,3,857375e40d5097839febda38513a719fd81758027cbb70362d6b5310a855e9bf
+BGL_TEST_S3,1101,0.25,static,f1,absolute F1,higher,0.25210689332276881,0.044711007211246698,True,,0.2073958861115221,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,f1_common_post_drift,absolute F1,higher,0.24446838485124719,0.038579994638034597,True,,0.20588839021321259,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1202,0.25,static,f1,absolute F1,higher,0.2867442241520563,0.044706723891273198,True,,0.24203750026078311,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,f1_common_post_drift,absolute F1,higher,0.28394051686799171,0.038576463126785698,True,,0.24536405374120601,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1303,0.25,static,f1,absolute F1,higher,0.25330197213678302,0.0447258624104684,True,,0.20857610972631463,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,f1_common_post_drift,absolute F1,higher,0.2456900141584076,0.0385903406415153,True,,0.20709967351689229,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1404,0.25,static,f1,absolute F1,higher,0.2521704672358514,0.044729006121483901,True,,0.20744146111436751,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,f1_common_post_drift,absolute F1,higher,0.24442787306321981,0.038593117342700302,True,,0.20583475572051951,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1505,0.25,static,f1,absolute F1,higher,0.25235228378816821,0.044707294953184998,True,,0.20764498883498322,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,f1_common_post_drift,absolute F1,higher,0.24475234381481789,0.0385769675888087,True,,0.20617537622600918,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,static,ad_observed,"windows, both observed only",lower,5,,False,both_observed_required:observed/right_censored,,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1101,0.25,periodic,f1,absolute F1,higher,0.25210689332276881,0.32307195273918859,True,,-0.070965059416419785,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.24446838485124719,0.32670690514424938,True,,-0.082238520293002187,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1202,0.25,periodic,f1,absolute F1,higher,0.2867442241520563,0.3234302083814628,True,,-0.036685984229406499,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.28394051686799171,0.32714166897698921,True,,-0.043201152108997498,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1303,0.25,periodic,f1,absolute F1,higher,0.25330197213678302,0.31411263181512228,True,,-0.060810659678339263,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.2456900141584076,0.31581201156193128,True,,-0.070121997403523678,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1404,0.25,periodic,f1,absolute F1,higher,0.2521704672358514,0.3139154222162428,True,,-0.061744954980391398,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.24442787306321981,0.31557552417629442,True,,-0.071147651113074611,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1505,0.25,periodic,f1,absolute F1,higher,0.25235228378816821,0.32347504621072087,True,,-0.071122762422552666,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.24475234381481789,0.32719609582963621,True,,-0.082443752014818322,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.203125,True,,-0.203125,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,false_adaptation_count,false requests / run,lower,0,13,True,,-13,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,periodic,ad_observed,"windows, both observed only",lower,5,4,True,,1,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1101,0.25,naive,f1,absolute F1,higher,0.25210689332276881,0.17967145790554409,True,,0.072435435417224719,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,f1_common_post_drift,absolute F1,higher,0.24446838485124719,0.16700634057971009,True,,0.077462044271537106,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.015625,True,,-0.015625,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,adaptation_count,requests / run,context_dependent,1,2,True,,-1,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1101,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,f70f473b67116a1a9351bdc968101a1e80bfef687f7e1591df99c4e00f7a407e
+BGL_TEST_S3,1202,0.25,naive,f1,absolute F1,higher,0.2867442241520563,0.16608930859393531,True,,0.120654915558121,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,f1_common_post_drift,absolute F1,higher,0.28394051686799171,0.15319502505647439,True,,0.13074549181151732,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.015625,True,,-0.015625,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,adaptation_count,requests / run,context_dependent,1,2,True,,-1,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1202,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,3bddbdecd2e0c690bbbce726ac42aa02f11670f7ececdd61567e8fc20c2f7678
+BGL_TEST_S3,1303,0.25,naive,f1,absolute F1,higher,0.25330197213678302,0.17873100983020551,True,,0.074570962306577504,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,f1_common_post_drift,absolute F1,higher,0.2456900141584076,0.16599144722034659,True,,0.079698566938061016,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.015625,True,,-0.015625,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,adaptation_count,requests / run,context_dependent,1,2,True,,-1,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1303,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,e345861bbff82bc34e3d9c49d2ecdbbe667838043664f28d51329e857329b217
+BGL_TEST_S3,1404,0.25,naive,f1,absolute F1,higher,0.2521704672358514,0.18047749187851281,True,,0.071692975357338595,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,f1_common_post_drift,absolute F1,higher,0.24442787306321981,0.16778046352907719,True,,0.076647409534142619,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.015625,True,,-0.015625,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,adaptation_count,requests / run,context_dependent,1,2,True,,-1,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1404,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,54b6202738131edacc89ae90611d0b692eaf07758917cb9b40509f1f06298715
+BGL_TEST_S3,1505,0.25,naive,f1,absolute F1,higher,0.25235228378816821,0.1803565907451303,True,,0.071995693043037906,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,f1_common_post_drift,absolute F1,higher,0.24475234381481789,0.16771369282810769,True,,0.0770386509867102,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.015625,True,,-0.015625,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,adaptation_count,requests / run,context_dependent,1,2,True,,-1,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S3,1505,0.25,naive,ad_observed,"windows, both observed only",lower,5,0,True,,5,f789aad67de4bd5357b9590cef922e4c88320b1abc4e095e5dd626e046d3d10f
+BGL_TEST_S4,1101,0.25,static,f1,absolute F1,higher,0.30184123151222458,0.044717576562879301,True,,0.2571236549493453,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,f1_common_post_drift,absolute F1,higher,0.48361096184846858,0.038585484712288003,True,,0.44502547713618057,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,static,ad_observed,"windows, both observed only",lower,8,,False,both_observed_required:observed/right_censored,,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1202,0.25,static,f1,absolute F1,higher,0.29824038174768858,0.044706438365787998,True,,0.25353394338190061,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,f1_common_post_drift,absolute F1,higher,0.47297889112726638,0.0385750105366926,True,,0.43440388059057378,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,static,ad_observed,"windows, both observed only",lower,8,,False,both_observed_required:observed/right_censored,,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1303,0.25,static,f1,absolute F1,higher,0.3035559410234171,0.044727862902710497,True,,0.25882807812070663,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,f1_common_post_drift,absolute F1,higher,0.48815765684324708,0.038590999721287197,True,,0.44956665712195987,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,static,ad_observed,"windows, both observed only",lower,8,,False,both_observed_required:observed/right_censored,,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1404,0.25,static,f1,absolute F1,higher,0.30220610456331221,0.044730149398698897,True,,0.2574759551646133,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.038593481989708397,True,,0.44618971219289327,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,static,ad_observed,"windows, both observed only",lower,8,,False,both_observed_required:observed/right_censored,,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1505,0.25,static,f1,absolute F1,higher,0.30207569153756519,0.044708151573407497,True,,0.25736753996415768,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.0385769395627946,True,,0.44620625461980706,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,adaptation_count,requests / run,context_dependent,1,0,True,,1,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,missed_adaptations,missed episodes / run,lower,0,1,True,,-1,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,static,ad_observed,"windows, both observed only",lower,8,,False,both_observed_required:observed/right_censored,,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1101,0.25,periodic,f1,absolute F1,higher,0.30184123151222458,0.50028587764436816,True,,-0.19844464613214358,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.48361096184846858,0.63566804002354327,True,,-0.15205707817507469,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20370370370370369,True,,-0.20370370370370369,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,false_adaptation_count,false requests / run,lower,0,11,True,,-11,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,periodic,ad_observed,"windows, both observed only",lower,8,4,True,,4,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1202,0.25,periodic,f1,absolute F1,higher,0.29824038174768858,0.51775147928994081,True,,-0.21951109754225223,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.47297889112726638,0.67306493830238068,True,,-0.2000860471751143,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20370370370370369,True,,-0.20370370370370369,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,false_adaptation_count,false requests / run,lower,0,11,True,,-11,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,periodic,ad_observed,"windows, both observed only",lower,8,4,True,,4,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1303,0.25,periodic,f1,absolute F1,higher,0.3035559410234171,0.51391234123779461,True,,-0.21035640021437751,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.48815765684324708,0.66502463054187189,True,,-0.17686697369862481,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20370370370370369,True,,-0.20370370370370369,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,false_adaptation_count,false requests / run,lower,0,11,True,,-11,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,periodic,ad_observed,"windows, both observed only",lower,8,4,True,,4,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1404,0.25,periodic,f1,absolute F1,higher,0.30220610456331221,0.51327174072444637,True,,-0.21106563616113416,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.6611165523996082,True,,-0.17633335821700652,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20370370370370369,True,,-0.20370370370370369,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,false_adaptation_count,false requests / run,lower,0,11,True,,-11,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,periodic,ad_observed,"windows, both observed only",lower,8,4,True,,4,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1505,0.25,periodic,f1,absolute F1,higher,0.30207569153756519,0.51267027977149549,True,,-0.21059458823393029,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.66233288360112841,True,,-0.17754968941852672,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20370370370370369,True,,-0.20370370370370369,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,adaptation_count,requests / run,context_dependent,1,14,True,,-13,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,false_adaptation_count,false requests / run,lower,0,11,True,,-11,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,periodic,ad_observed,"windows, both observed only",lower,8,4,True,,4,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1101,0.25,naive,f1,absolute F1,higher,0.30184123151222458,0.41841004184100411,True,,-0.11656881032877953,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,f1_common_post_drift,absolute F1,higher,0.48361096184846858,0.48175573200107058,True,,0.0018552298473979989,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1101,0.25,naive,ad_observed,"windows, both observed only",lower,8,4,True,,4,8404a7ad07f201a2f4b7d531ab6fa884b76ecc396f4f7b95d93507e5f6ef3be9
+BGL_TEST_S4,1202,0.25,naive,f1,absolute F1,higher,0.29824038174768858,0.41728763040238448,True,,-0.1190472486546959,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,f1_common_post_drift,absolute F1,higher,0.47297889112726638,0.47970151905481029,True,,-0.0067226279275439116,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1202,0.25,naive,ad_observed,"windows, both observed only",lower,8,4,True,,4,074908bd119b8ae4e926ead2400bf5c53989bee6e4d7f583e267ef524250d764
+BGL_TEST_S4,1303,0.25,naive,f1,absolute F1,higher,0.3035559410234171,0.42219541616405309,True,,-0.118639475140636,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,f1_common_post_drift,absolute F1,higher,0.48815765684324708,0.48806941431670281,True,,8.8242526544268785e-05,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1303,0.25,naive,ad_observed,"windows, both observed only",lower,8,4,True,,4,5dec1ed2ab67eed50f03950d4cc04c5d1cf4b3fa3eb2915d1e376e6ce3fdb679
+BGL_TEST_S4,1404,0.25,naive,f1,absolute F1,higher,0.30220610456331221,0.4198404606249625,True,,-0.11763435606165029,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.48287579361530891,True,,0.0019074005672927719,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1404,0.25,naive,ad_observed,"windows, both observed only",lower,8,4,True,,4,194c88f43f96b9a102385cf5d7138bedbec83514626e092c12b523a05c1b3500
+BGL_TEST_S4,1505,0.25,naive,f1,absolute F1,higher,0.30207569153756519,0.42016806722689071,True,,-0.11809237568932551,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,f1_common_post_drift,absolute F1,higher,0.48478319418260168,0.48478319418260168,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,adaptation_count,requests / run,context_dependent,1,1,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S4,1505,0.25,naive,ad_observed,"windows, both observed only",lower,8,4,True,,4,6b6fbf490338d97ae7a8bafbf8259d6e63e4945ffb971a2d8ee589d2ae505ea7
+BGL_TEST_S5,1101,0.25,static,f1,absolute F1,higher,0.99129353233830841,0.99129353233830841,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1202,0.25,static,f1,absolute F1,higher,0.99120052237181677,0.99120052237181677,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1303,0.25,static,f1,absolute F1,higher,0.99323629336408681,0.99323629336408681,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1404,0.25,static,f1,absolute F1,higher,0.99320448877805478,0.99320448877805478,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1505,0.25,static,f1,absolute F1,higher,0.99110862401293276,0.99110862401293276,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1101,0.25,periodic,f1,absolute F1,higher,0.99129353233830841,0.94359313077939244,True,,0.047700401558915972,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1202,0.25,periodic,f1,absolute F1,higher,0.99120052237181677,0.94321297611575439,True,,0.047987546256062386,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1303,0.25,periodic,f1,absolute F1,higher,0.99323629336408681,0.94402960417630344,True,,0.04920668918778337,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1404,0.25,periodic,f1,absolute F1,higher,0.99320448877805478,0.94315928618638478,True,,0.050045202591670002,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1505,0.25,periodic,f1,absolute F1,higher,0.99110862401293276,0.94314314975717717,True,,0.047965474255755591,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1101,0.25,naive,f1,absolute F1,higher,0.99129353233830841,0.64982981048031263,True,,0.34146372185799578,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.0142857142857142,True,,-0.0142857142857142,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,adaptation_count,requests / run,context_dependent,0,1,True,,-1,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1101,0.25,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,a7606e21b8b137b853481230847e682e62fa3d62bae296f9f19b148936e8dab3
+BGL_TEST_S5,1202,0.25,naive,f1,absolute F1,higher,0.99120052237181677,0.65404273146208625,True,,0.33715779090973053,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.0142857142857142,True,,-0.0142857142857142,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,adaptation_count,requests / run,context_dependent,0,1,True,,-1,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1202,0.25,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,3c7f4ef0fc43d66b64037f3a6275019e4f6f85eea675e083afd92327bdb83a0e
+BGL_TEST_S5,1303,0.25,naive,f1,absolute F1,higher,0.99323629336408681,0.65286062337225914,True,,0.34037566999182767,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.0142857142857142,True,,-0.0142857142857142,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,adaptation_count,requests / run,context_dependent,0,1,True,,-1,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1303,0.25,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,7fd7f640c80847568ac6797e63f4ab58c7acda72f2002f7e2d60bd1dfaff44d1
+BGL_TEST_S5,1404,0.25,naive,f1,absolute F1,higher,0.99320448877805478,0.65475291551304637,True,,0.33845157326500841,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.0142857142857142,True,,-0.0142857142857142,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,adaptation_count,requests / run,context_dependent,0,1,True,,-1,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1404,0.25,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,6241fca09232f9fcd8cf36549c6a28d42382af4c601acab56546f9151283be07
+BGL_TEST_S5,1505,0.25,naive,f1,absolute F1,higher,0.99110862401293276,0.65429875622932288,True,,0.33680986778360988,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,false_adaptation_rate,actions / invalid window,lower,0,0.0142857142857142,True,,-0.0142857142857142,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,adaptation_count,requests / run,context_dependent,0,1,True,,-1,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,false_adaptation_count,false requests / run,lower,0,1,True,,-1,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S5,1505,0.25,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,87bef0ae120dcfbcd9ab6c94563fe584bb27b7d5131c92d4d16a7d317a602b90
+BGL_TEST_S6,1101,0,static,f1,absolute F1,higher,0.96140640021974999,0.96140640021974999,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1202,0,static,f1,absolute F1,higher,0.96153846153846156,0.96153846153846156,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1303,0,static,f1,absolute F1,higher,0.97073914852308962,0.97073914852308962,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1404,0,static,f1,absolute F1,higher,0.970873786407767,0.970873786407767,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1505,0,static,f1,absolute F1,higher,0.96127437517165604,0.96127437517165604,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,adaptation_count,requests / run,context_dependent,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,false_adaptation_count,false requests / run,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,missed_adaptations,missed episodes / run,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,static,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1101,0,periodic,f1,absolute F1,higher,0.96140640021974999,0.9971509971509972,True,,-0.035744596931247208,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1202,0,periodic,f1,absolute F1,higher,0.96153846153846156,0.9971509971509972,True,,-0.035612535612535634,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1303,0,periodic,f1,absolute F1,higher,0.97073914852308962,0.99786172487526725,True,,-0.02712257635217763,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1404,0,periodic,f1,absolute F1,higher,0.970873786407767,0.99786172487526725,True,,-0.02698793846750025,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1505,0,periodic,f1,absolute F1,higher,0.96127437517165604,0.9971509971509972,True,,-0.035876621979341161,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,false_adaptation_rate,actions / invalid window,lower,0,0.20000000000000001,True,,-0.20000000000000001,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,adaptation_count,requests / run,context_dependent,0,14,True,,-14,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,false_adaptation_count,false requests / run,lower,0,14,True,,-14,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,missed_adaptations,missed episodes / run,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,periodic,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1101,0,naive,f1,absolute F1,higher,0.96140640021974999,0.96140640021974999,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,adaptation_count,requests / run,context_dependent,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1101,0,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,c1f5a5ad44fc76cc5bf91fc874e0e914501ba8fab8801bd7f32e74c73e2fdd32
+BGL_TEST_S6,1202,0,naive,f1,absolute F1,higher,0.96153846153846156,0.96153846153846156,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,adaptation_count,requests / run,context_dependent,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1202,0,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,72f11ba1d448c8389261ab6d2b645e986fa38cb57e23f5f8bc1b3ebc892e9d6b
+BGL_TEST_S6,1303,0,naive,f1,absolute F1,higher,0.97073914852308962,0.97073914852308962,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,adaptation_count,requests / run,context_dependent,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1303,0,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,0ef3150c24dd45afdd349a5b7f79abad03cfe8f91bb15daa2e3238782fdf4b79
+BGL_TEST_S6,1404,0,naive,f1,absolute F1,higher,0.970873786407767,0.970873786407767,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,adaptation_count,requests / run,context_dependent,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1404,0,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,daf6a131f845c27b9ac1ea4bc74b848f293e67b617144dc3a583fc2b3fbba25d
+BGL_TEST_S6,1505,0,naive,f1,absolute F1,higher,0.96127437517165604,0.96127437517165604,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,f1_common_post_drift,absolute F1,higher,,,False,no_ground_truth_drift_episode,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,false_adaptation_rate,actions / invalid window,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,adaptation_count,requests / run,context_dependent,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,false_adaptation_count,false requests / run,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,missed_adaptations,missed episodes / run,lower,0,0,True,,0,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a
+BGL_TEST_S6,1505,0,naive,ad_observed,"windows, both observed only",lower,,,False,both_observed_required:not_applicable/not_applicable,,fd24fc1304d2c2f520fbab55f70b74945170c164b677862d9b96a0ea8ee7c47a

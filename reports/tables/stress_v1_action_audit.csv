@@ -1,0 +1,196 @@
+case,seed,method,window_id,decision,decision_score,reason,action,adaptation_observed_count,adaptation_selected_count,adaptation_rejected_count,recurrent_template_count,recurrent_novel_template_count,selected_true_anomalies_offline,selected_contamination_rate,successful_update
+S7,1101,periodic,194,True,1,fixed interval=5,update,30000,29847,153,3,0,0,0,True
+S7,1101,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1101,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1101,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1101,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1101,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1101,periodic,224,True,1,fixed interval=5,update,30000,29329,671,8,5,6943,0.23672815302260561,True
+S7,1101,periodic,229,True,1,fixed interval=5,update,30000,29323,677,8,0,6940,0.23667428298605189,True
+S7,1101,periodic,234,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S7,1101,periodic,239,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S7,1101,periodic,244,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S7,1101,periodic,249,True,1,fixed interval=5,update,30000,29983,17,3,0,136,0.0045359036787512921,True
+S7,1101,periodic,254,True,1,fixed interval=5,update,30000,29987,13,3,0,139,0.0046353419815253274,True
+S7,1101,periodic,259,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S7,1101,naive,220,True,0.14029707551029394,raw divergence alarm,update,30000,29054,946,5,1,1695,0.058339643422592416,True
+S7,1101,proposed,225,True,0.091247288296144674,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29323,677,8,5,6946,0.23687890052177471,True
+S7,1101,proposed,236,True,0.075370600100552756,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29984,16,3,0,140,0.0046691568836712913,True
+S8,1101,periodic,194,True,1,fixed interval=5,update,30000,29847,153,3,0,0,0,True
+S8,1101,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1101,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1101,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1101,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1101,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1101,periodic,224,True,1,fixed interval=5,update,30000,29329,671,8,5,6943,0.23672815302260561,True
+S8,1101,periodic,229,True,1,fixed interval=5,update,30000,29323,677,8,0,6940,0.23667428298605189,True
+S8,1101,periodic,234,True,1,fixed interval=5,update,30000,29330,670,8,0,6947,0.23685646096147289,True
+S8,1101,periodic,239,True,1,fixed interval=5,update,30000,29339,661,8,0,6954,0.23702239340127476,True
+S8,1101,periodic,244,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S8,1101,periodic,249,True,1,fixed interval=5,update,30000,29983,17,3,0,136,0.0045359036787512921,True
+S8,1101,periodic,254,True,1,fixed interval=5,update,30000,29987,13,3,0,139,0.0046353419815253274,True
+S8,1101,periodic,259,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S8,1101,naive,220,True,0.14029707551029394,raw divergence alarm,update,30000,29054,946,5,1,1695,0.058339643422592416,True
+S8,1101,naive,231,True,0.072208154259858687,raw divergence alarm,update,30000,29299,701,8,4,6913,0.23594661933854397,True
+S8,1101,naive,242,True,0.11600904208171342,raw divergence alarm,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S8,1101,proposed,225,True,0.091247288296144674,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29323,677,8,5,6946,0.23687890052177471,True
+S8,1101,proposed,245,True,0.075594602817962653,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29987,13,3,0,143,0.00476873311768433,True
+S5,1101,periodic,194,True,1,fixed interval=5,update,30000,29847,153,3,0,0,0,True
+S5,1101,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1101,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1101,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1101,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1101,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1101,periodic,224,True,1,fixed interval=5,update,30000,29329,671,8,5,6943,0.23672815302260561,True
+S5,1101,periodic,229,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1101,periodic,234,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1101,periodic,239,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S5,1101,periodic,244,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S5,1101,periodic,249,True,1,fixed interval=5,update,30000,29983,17,3,0,136,0.0045359036787512921,True
+S5,1101,periodic,254,True,1,fixed interval=5,update,30000,29987,13,3,0,139,0.0046353419815253274,True
+S5,1101,periodic,259,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S5,1101,naive,220,True,0.14029707551029394,raw divergence alarm,update,30000,29054,946,5,1,1695,0.058339643422592416,True
+S6,1101,periodic,194,True,1,fixed interval=5,update,30000,29847,153,3,0,0,0,True
+S6,1101,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,224,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,229,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,234,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,239,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,244,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,249,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,254,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1101,periodic,259,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1202,periodic,224,True,1,fixed interval=5,update,30000,29317,683,8,5,6931,0.23641573148685063,True
+S7,1202,periodic,229,True,1,fixed interval=5,update,30000,29319,681,8,0,6935,0.23653603465329651,True
+S7,1202,periodic,234,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S7,1202,periodic,239,True,1,fixed interval=5,update,30000,29987,13,3,0,140,0.0046686897655650785,True
+S7,1202,periodic,244,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S7,1202,periodic,249,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S7,1202,periodic,254,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S7,1202,periodic,259,True,1,fixed interval=5,update,30000,29985,15,3,0,138,0.004602301150575288,True
+S7,1202,naive,220,True,0.14026441180992635,raw divergence alarm,update,30000,29038,962,5,1,1676,0.057717473655210412,True
+S7,1202,proposed,225,True,0.091168930864899522,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29300,700,8,5,6924,0.23631399317406143,True
+S7,1202,proposed,236,True,0.075172139324357748,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S8,1202,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1202,periodic,224,True,1,fixed interval=5,update,30000,29317,683,8,5,6931,0.23641573148685063,True
+S8,1202,periodic,229,True,1,fixed interval=5,update,30000,29319,681,8,0,6935,0.23653603465329651,True
+S8,1202,periodic,234,True,1,fixed interval=5,update,30000,29331,669,8,0,6947,0.23684838566704169,True
+S8,1202,periodic,239,True,1,fixed interval=5,update,30000,29301,699,8,0,6918,0.23610115695710043,True
+S8,1202,periodic,244,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S8,1202,periodic,249,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S8,1202,periodic,254,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S8,1202,periodic,259,True,1,fixed interval=5,update,30000,29985,15,3,0,138,0.004602301150575288,True
+S8,1202,naive,220,True,0.14026441180992635,raw divergence alarm,update,30000,29038,962,5,1,1676,0.057717473655210412,True
+S8,1202,naive,231,True,0.072937518606621371,raw divergence alarm,update,30000,29343,657,8,4,6957,0.23709232184848175,True
+S8,1202,naive,242,True,0.11637830478569344,raw divergence alarm,update,30000,29987,13,3,0,140,0.0046686897655650785,True
+S8,1202,proposed,225,True,0.091168930864899522,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29300,700,8,5,6924,0.23631399317406143,True
+S8,1202,proposed,245,True,0.075015992434254372,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29993,7,3,0,146,0.004867802487247024,True
+S5,1202,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1202,periodic,224,True,1,fixed interval=5,update,30000,29317,683,8,5,6931,0.23641573148685063,True
+S5,1202,periodic,229,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S5,1202,periodic,234,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S5,1202,periodic,239,True,1,fixed interval=5,update,30000,29987,13,3,0,140,0.0046686897655650785,True
+S5,1202,periodic,244,True,1,fixed interval=5,update,30000,29991,9,3,0,144,0.0048014404321296391,True
+S5,1202,periodic,249,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S5,1202,periodic,254,True,1,fixed interval=5,update,30000,29989,11,3,0,142,0.0047350695254926804,True
+S5,1202,periodic,259,True,1,fixed interval=5,update,30000,29985,15,3,0,138,0.004602301150575288,True
+S5,1202,naive,220,True,0.14026441180992635,raw divergence alarm,update,30000,29038,962,5,1,1676,0.057717473655210412,True
+S6,1202,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,224,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,229,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,234,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,239,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,244,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,249,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,254,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1202,periodic,259,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S7,1303,periodic,224,True,1,fixed interval=5,update,30000,29323,677,8,5,6937,0.23657197421819051,True
+S7,1303,periodic,229,True,1,fixed interval=5,update,30000,29320,680,8,0,6939,0.2366643929058663,True
+S7,1303,periodic,234,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S7,1303,periodic,239,True,1,fixed interval=5,update,30000,29987,13,3,0,140,0.0046686897655650785,True
+S7,1303,periodic,244,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S7,1303,periodic,249,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S7,1303,periodic,254,True,1,fixed interval=5,update,30000,29992,8,3,0,145,0.0048346225660176045,True
+S7,1303,periodic,259,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S7,1303,naive,220,True,0.14029314095801998,raw divergence alarm,update,30000,29063,937,5,1,1701,0.058528025324295498,True
+S7,1303,proposed,225,True,0.091203003416149217,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29271,729,8,5,6893,0.23548905059615319,True
+S7,1303,proposed,236,True,0.074861933634197714,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S8,1303,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S8,1303,periodic,224,True,1,fixed interval=5,update,30000,29323,677,8,5,6937,0.23657197421819051,True
+S8,1303,periodic,229,True,1,fixed interval=5,update,30000,29320,680,8,0,6939,0.2366643929058663,True
+S8,1303,periodic,234,True,1,fixed interval=5,update,30000,29311,689,8,0,6929,0.23639589232711269,True
+S8,1303,periodic,239,True,1,fixed interval=5,update,30000,29307,693,8,0,6925,0.23629167093185929,True
+S8,1303,periodic,244,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S8,1303,periodic,249,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S8,1303,periodic,254,True,1,fixed interval=5,update,30000,29992,8,3,0,145,0.0048346225660176045,True
+S8,1303,periodic,259,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S8,1303,naive,220,True,0.14029314095801998,raw divergence alarm,update,30000,29063,937,5,1,1701,0.058528025324295498,True
+S8,1303,naive,231,True,0.072713895050813701,raw divergence alarm,update,30000,29340,660,8,4,6955,0.23704839809134287,True
+S8,1303,naive,242,True,0.11664474030585965,raw divergence alarm,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S8,1303,proposed,225,True,0.091203003416149217,"structural=True, persistent=True, magnitude=True, recent_emergence=True, transient_guard=False, cooldown=False, armed=False",update,30000,29271,729,8,5,6893,0.23548905059615319,True
+S8,1303,proposed,245,True,0.075032568931919688,"structural=True, persistent=True, magnitude=True, recent_emergence=False, transient_guard=False, cooldown=False, armed=False",update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1303,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S5,1303,periodic,224,True,1,fixed interval=5,update,30000,29323,677,8,5,6937,0.23657197421819051,True
+S5,1303,periodic,229,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1303,periodic,234,True,1,fixed interval=5,update,30000,29988,12,3,0,141,0.0047018807523009206,True
+S5,1303,periodic,239,True,1,fixed interval=5,update,30000,29987,13,3,0,140,0.0046686897655650785,True
+S5,1303,periodic,244,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1303,periodic,249,True,1,fixed interval=5,update,30000,29990,10,3,0,143,0.0047682560853617873,True
+S5,1303,periodic,254,True,1,fixed interval=5,update,30000,29995,5,3,0,145,0.0048341390231705283,True
+S5,1303,periodic,259,True,1,fixed interval=5,update,30000,29991,9,3,0,141,0.0047014104231269385,True
+S5,1303,naive,220,True,0.14029314095801998,raw divergence alarm,update,30000,29063,937,5,1,1701,0.058528025324295498,True
+S6,1303,periodic,194,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,199,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,204,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,209,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,214,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,219,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,224,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,229,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,234,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,239,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,244,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,249,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,254,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True
+S6,1303,periodic,259,True,1,fixed interval=5,update,30000,29850,150,3,0,0,0,True

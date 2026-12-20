@@ -10,14 +10,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.11"
       - name: Install
-        run: uv sync --extra dev
+        run: uv sync --locked --extra dev
       - name: Validate configs
         run: uv run adaptive-lad validate-configs
       - name: Lint and format
+        # Preserve the archived advisor-report script as historical evidence.
         run: |
-          uv run ruff check .
-          uv run ruff format --check .
+          uv run ruff check --extend-exclude reports/advisor_2026-11-26/build_charts.py .
+          uv run ruff format --check --extend-exclude reports/advisor_2026-11-26/build_charts.py .
       - name: Type check
         run: uv run mypy src/adaptive_lad
       - name: Test

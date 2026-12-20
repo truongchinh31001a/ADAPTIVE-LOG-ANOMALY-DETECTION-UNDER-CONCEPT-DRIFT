@@ -1,0 +1,127 @@
+scenario_id,comparator,metric,n_total_pairs,n_excluded,n,mean,sample_sd,min,max,ci95_low,ci95_high,bootstrap_resamples,positive_pairs,negative_pairs,zero_pairs,unit
+BGL_TEST_S1,naive,ad_observed,5,0,5,5,0,5,5,5,5,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S1,naive,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S1,naive,f1,5,0,5,-0.20596798546125963,0.01916047796006207,-0.21846745826205394,-0.17231309698364083,-0.21672598348821878,-0.18882965676508862,3125,0,5,0,absolute F1
+BGL_TEST_S1,naive,f1_common_post_drift,5,0,5,-0.35362528144382549,0.034162407403082636,-0.37459910198845414,-0.29351190933046778,-0.37237617002648155,-0.32269545814639133,3125,0,5,0,absolute F1
+BGL_TEST_S1,naive,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S1,naive,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S1,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S1,periodic,ad_observed,5,0,5,1,0,1,1,1,1,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S1,periodic,adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,requests / run
+BGL_TEST_S1,periodic,f1,5,0,5,-0.177627645283715,0.23250529843953033,-0.29157696227548058,0.23724755710122813,-0.29102128830161755,0.033460371117517915,3125,1,4,0,absolute F1
+BGL_TEST_S1,periodic,f1_common_post_drift,5,0,5,-0.24079226268104695,0.27175456211563476,-0.37459910198845414,0.24407548967930054,-0.37359290125992017,0.0058923984744889803,3125,1,4,0,absolute F1
+BGL_TEST_S1,periodic,false_adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,false requests / run
+BGL_TEST_S1,periodic,false_adaptation_rate,5,0,5,-0.203125,0,-0.203125,-0.203125,-0.203125,-0.203125,3125,0,5,0,actions / invalid window
+BGL_TEST_S1,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S1,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S1,static,adaptation_count,5,0,5,1,0,1,1,1,1,3125,5,0,0,requests / run
+BGL_TEST_S1,static,f1,5,0,5,0.42874430385871554,0.0060401837287405594,0.41865754509432673,0.43472041581456228,0.4233665432990158,0.4326256403577734,3125,5,0,0,absolute F1
+BGL_TEST_S1,static,f1_common_post_drift,5,0,5,0.44856806834920182,0.0038274710667092087,0.44427513171022692,0.45345733656102871,0.44569218573992153,0.45168744168968156,3125,5,0,0,absolute F1
+BGL_TEST_S1,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S1,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S1,static,missed_adaptations,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,missed episodes / run
+BGL_TEST_S2,naive,ad_observed,5,0,5,4,0.70710678118654757,3,5,3.3999999999999999,4.5999999999999996,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S2,naive,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S2,naive,f1,5,0,5,-0.089858730829499869,0.011147350313619169,-0.10019365866564189,-0.073034794450200335,-0.097924228748624165,-0.081044492341770538,3125,0,5,0,absolute F1
+BGL_TEST_S2,naive,f1_common_post_drift,5,0,5,-0.002318454451577967,0.0051842217564653289,-0.011592272257889835,0,-0.0069553633547339011,0,3125,0,1,4,absolute F1
+BGL_TEST_S2,naive,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S2,naive,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S2,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S2,periodic,ad_observed,5,0,5,7.7999999999999998,0.44721359549995793,7,8,7.4000000000000004,8,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S2,periodic,adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,requests / run
+BGL_TEST_S2,periodic,f1,5,0,5,-0.20046100894192359,0.025205540965073124,-0.22842707885536795,-0.16413137709060788,-0.21847504016145983,-0.17828298895669953,3125,0,5,0,absolute F1
+BGL_TEST_S2,periodic,f1_common_post_drift,5,0,5,-0.0067039080579000872,0.009329511667134258,-0.019114688128772594,0,-0.014349783309409125,0,3125,0,2,3,absolute F1
+BGL_TEST_S2,periodic,false_adaptation_count,5,0,5,-9,0,-9,-9,-9,-9,3125,0,5,0,false requests / run
+BGL_TEST_S2,periodic,false_adaptation_rate,5,0,5,-0.2045454545454545,0,-0.2045454545454545,-0.2045454545454545,-0.2045454545454545,-0.2045454545454545,3125,0,5,0,actions / invalid window
+BGL_TEST_S2,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S2,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S2,static,adaptation_count,5,0,5,1,0,1,1,1,1,3125,5,0,0,requests / run
+BGL_TEST_S2,static,f1,5,0,5,0.54851277331240123,0.010554577486583498,0.53099255473645113,0.5588062451752962,0.53926302514320668,0.55505478916260931,3125,5,0,0,absolute F1
+BGL_TEST_S2,static,f1_common_post_drift,5,0,5,0.80599044310517132,0.022683722432927836,0.76745566156750056,0.82051636062405087,0.78524710050232382,0.81986945787366106,3125,5,0,0,absolute F1
+BGL_TEST_S2,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S2,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S2,static,missed_adaptations,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,missed episodes / run
+BGL_TEST_S3,naive,ad_observed,5,0,5,5,0,5,5,5,5,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S3,naive,adaptation_count,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,requests / run
+BGL_TEST_S3,naive,f1,5,0,5,0.082269996336459955,0.021487382449235624,0.071692975357338595,0.120654915558121,0.071962554443595547,0.10164573686765581,3125,5,0,0,absolute F1
+BGL_TEST_S3,naive,f1_common_post_drift,5,0,5,0.088318432708393652,0.023746920103210976,0.076647409534142619,0.13074549181151732,0.076966833062648551,0.10971649038135112,3125,5,0,0,absolute F1
+BGL_TEST_S3,naive,false_adaptation_count,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,false requests / run
+BGL_TEST_S3,naive,false_adaptation_rate,5,0,5,-0.015625,0,-0.015625,-0.015625,-0.015625,-0.015625,3125,0,5,0,actions / invalid window
+BGL_TEST_S3,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S3,periodic,ad_observed,5,0,5,1,0,1,1,1,1,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S3,periodic,adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,requests / run
+BGL_TEST_S3,periodic,f1,5,0,5,-0.060265884145421923,0.014060941187998338,-0.071122762422552666,-0.036685984229406499,-0.069184119731667257,-0.048366734356595706,3125,0,5,0,absolute F1
+BGL_TEST_S3,periodic,f1_common_post_drift,5,0,5,-0.069830614586683271,0.015999961881253001,-0.082443752014818322,-0.043201152108997498,-0.080102439145743137,-0.056392794804703675,3125,0,5,0,absolute F1
+BGL_TEST_S3,periodic,false_adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,false requests / run
+BGL_TEST_S3,periodic,false_adaptation_rate,5,0,5,-0.203125,0,-0.203125,-0.203125,-0.203125,-0.203125,3125,0,5,0,actions / invalid window
+BGL_TEST_S3,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S3,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S3,static,adaptation_count,5,0,5,1,0,1,1,1,1,3125,5,0,0,requests / run
+BGL_TEST_S3,static,f1,5,0,5,0.21461918920959411,0.015334747712807592,0.2073958861115221,0.24203750026078311,0.20746393665735252,0.22841689932403719,3125,5,0,0,absolute F1
+BGL_TEST_S3,static,f1_common_post_drift,5,0,5,0.21407244988356794,0.017499902088353152,0.20583475572051951,0.24536405374120601,0.20592433361869472,0.229805318092206,3125,5,0,0,absolute F1
+BGL_TEST_S3,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S3,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S3,static,missed_adaptations,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,missed episodes / run
+BGL_TEST_S4,naive,ad_observed,5,0,5,4,0,4,4,4,4,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S4,naive,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S4,naive,f1,5,0,5,-0.11799645317501746,0.00096126582341396851,-0.1190472486546959,-0.11656881032877953,-0.11869316465599786,-0.11719605243772498,3125,0,5,0,absolute F1
+BGL_TEST_S4,naive,f1_common_post_drift,5,0,5,-0.00057435099726177441,0.0035578143700238031,-0.0067226279275439116,0.0019074005672927719,-0.003662530787046747,0.001522700671185162,3125,3,1,1,absolute F1
+BGL_TEST_S4,naive,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S4,naive,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S4,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S4,periodic,ad_observed,5,0,5,4,0,4,4,4,4,3125,5,0,0,"windows, both observed only"
+BGL_TEST_S4,periodic,adaptation_count,5,0,5,-13,0,-13,-13,-13,-13,3125,0,5,0,requests / run
+BGL_TEST_S4,periodic,f1,5,0,5,-0.20999447365676754,0.0075100459964624498,-0.21951109754225223,-0.19844464613214358,-0.21589685621501292,-0.20335119495438853,3125,0,5,0,absolute F1
+BGL_TEST_S4,periodic,f1_common_post_drift,5,0,5,-0.17657862933686941,0.016992582373477946,-0.2000860471751143,-0.15205707817507469,-0.19069169468819486,-0.16201085643215149,3125,0,5,0,absolute F1
+BGL_TEST_S4,periodic,false_adaptation_count,5,0,5,-11,0,-11,-11,-11,-11,3125,0,5,0,false requests / run
+BGL_TEST_S4,periodic,false_adaptation_rate,5,0,5,-0.20370370370370366,3.1031676915590914e-17,-0.20370370370370369,-0.20370370370370369,-0.20370370370370366,-0.20370370370370366,3125,0,5,0,actions / invalid window
+BGL_TEST_S4,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S4,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S4,static,adaptation_count,5,0,5,1,0,1,1,1,1,3125,5,0,0,requests / run
+BGL_TEST_S4,static,f1,5,0,5,0.25686583431614468,0.0019775189905616442,0.25353394338190061,0.25882807812070663,0.25506738201480345,0.25819508585512463,3125,5,0,0,absolute F1
+BGL_TEST_S4,static,f1_common_post_drift,5,0,5,0.44427839633228289,0.0057749385047861099,0.43440388059057378,0.44956665712195987,0.43911821323150163,0.44798303213899066,3125,5,0,0,absolute F1
+BGL_TEST_S4,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S4,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S4,static,missed_adaptations,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,missed episodes / run
+BGL_TEST_S5,naive,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S5,naive,adaptation_count,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,requests / run
+BGL_TEST_S5,naive,f1,5,0,5,0.33885172476163444,0.002021364077152755,0.33680986778360988,0.34146372185799578,0.33727737813033787,0.34042607139293102,3125,5,0,0,absolute F1
+BGL_TEST_S5,naive,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S5,naive,false_adaptation_count,5,0,5,-1,0,-1,-1,-1,-1,3125,0,5,0,false requests / run
+BGL_TEST_S5,naive,false_adaptation_rate,5,0,5,-0.014285714285714202,1.9394798072244321e-18,-0.0142857142857142,-0.0142857142857142,-0.014285714285714202,-0.014285714285714202,3125,0,5,0,actions / invalid window
+BGL_TEST_S5,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S5,periodic,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S5,periodic,adaptation_count,5,0,5,-14,0,-14,-14,-14,-14,3125,0,5,0,requests / run
+BGL_TEST_S5,periodic,f1,5,0,5,0.048581062770037466,0.0010052224967541513,0.047700401558915972,0.050045202591670002,0.0478638595770811,0.049461554243709793,3125,5,0,0,absolute F1
+BGL_TEST_S5,periodic,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S5,periodic,false_adaptation_count,5,0,5,-14,0,-14,-14,-14,-14,3125,0,5,0,false requests / run
+BGL_TEST_S5,periodic,false_adaptation_rate,5,0,5,-0.20000000000000001,0,-0.20000000000000001,-0.20000000000000001,-0.20000000000000001,-0.20000000000000001,3125,0,5,0,actions / invalid window
+BGL_TEST_S5,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S5,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S5,static,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S5,static,f1,5,0,5,0,0,0,0,0,0,3125,0,0,5,absolute F1
+BGL_TEST_S5,static,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S5,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S5,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S5,static,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S6,naive,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S6,naive,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S6,naive,f1,5,0,5,0,0,0,0,0,0,3125,0,0,5,absolute F1
+BGL_TEST_S6,naive,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S6,naive,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S6,naive,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S6,naive,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S6,periodic,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S6,periodic,adaptation_count,5,0,5,-14,0,-14,-14,-14,-14,3125,0,5,0,requests / run
+BGL_TEST_S6,periodic,f1,5,0,5,-0.032268853868560377,0.0047604944053311424,-0.035876621979341161,-0.02698793846750025,-0.035770994686742476,-0.028766197737185119,3125,0,5,0,absolute F1
+BGL_TEST_S6,periodic,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S6,periodic,false_adaptation_count,5,0,5,-14,0,-14,-14,-14,-14,3125,0,5,0,false requests / run
+BGL_TEST_S6,periodic,false_adaptation_rate,5,0,5,-0.20000000000000001,0,-0.20000000000000001,-0.20000000000000001,-0.20000000000000001,-0.20000000000000001,3125,0,5,0,actions / invalid window
+BGL_TEST_S6,periodic,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
+BGL_TEST_S6,static,ad_observed,5,5,0,,,,,,,0,0,0,0,"windows, both observed only"
+BGL_TEST_S6,static,adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,requests / run
+BGL_TEST_S6,static,f1,5,0,5,0,0,0,0,0,0,3125,0,0,5,absolute F1
+BGL_TEST_S6,static,f1_common_post_drift,5,5,0,,,,,,,0,0,0,0,absolute F1
+BGL_TEST_S6,static,false_adaptation_count,5,0,5,0,0,0,0,0,0,3125,0,0,5,false requests / run
+BGL_TEST_S6,static,false_adaptation_rate,5,0,5,0,0,0,0,0,0,3125,0,0,5,actions / invalid window
+BGL_TEST_S6,static,missed_adaptations,5,0,5,0,0,0,0,0,0,3125,0,0,5,missed episodes / run
