@@ -49,6 +49,7 @@ in the reproduction guides; this repository alone is not a complete recovery pac
 ## Quick start
 
 Prerequisites: Python 3.10+ and [uv](https://docs.astral.sh/uv/) (recommended).
+CI uses Python 3.11 with `uv.lock`, matching the locally verified research environment.
 
 ```powershell
 uv sync --extra dev --extra research

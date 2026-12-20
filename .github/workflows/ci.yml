@@ -10,8 +10,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.11"
       - name: Install
-        run: uv sync --extra dev
+        run: uv sync --locked --extra dev
       - name: Validate configs
         run: uv run adaptive-lad validate-configs
       - name: Lint and format

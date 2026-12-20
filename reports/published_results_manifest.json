@@ -89,8 +89,8 @@
   "files": [
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 768,
-      "sha256": "f5b3d10a0b868029800999858a6b7612a9a145641004b025dc6999a48bfa31b1"
+      "bytes": 824,
+      "sha256": "9cb63ce69b09087def68703822b66b6707756e6b62bacc510606fd4c23bdea71"
     },
     {
       "path": ".gitignore",
@@ -99,8 +99,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7404,
-      "sha256": "9c13cbc6be5800005e6afeb1d4df32466b9eaaca7c48b434976db09b55ff75de"
+      "bytes": 7492,
+      "sha256": "ba899788ca891597a2469d09940278c4288d21fc2e4947377984d6286334e626"
     },
     {
       "path": "configs/experiments/update_budget_checkpoints_v1.json",
@@ -707,5 +707,6 @@
       "bytes": 5939,
       "sha256": "2ca0437018a44cfb5847e7e41e893fbdafbe70988bb546ae6e8598cdd9f0365f"
     }
-  ]
+  ],
+  "ci_runtime": "Python 3.11; uv sync --locked --extra dev"
 }
