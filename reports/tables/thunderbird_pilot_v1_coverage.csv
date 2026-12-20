@@ -1,0 +1,4 @@
+seed,fit_seconds,evaluation_events,initial_oov_events,initial_oov_rate,normal_oov_events,alert_oov_events,normal_train_templates,test_templates,training_summary
+1101,72.82654750000006,1200000,228618,0.190515,222028,6590,871,553,"{'sequences': 300000, 'vocabulary_size': 871, 'epochs': 5, 'final_loss': 0.5609859789276123}"
+1202,73.36531309999987,1200000,228618,0.190515,222028,6590,871,553,"{'sequences': 300000, 'vocabulary_size': 871, 'epochs': 5, 'final_loss': 0.5649669242159525}"
+1303,72.25088570000003,1200000,228618,0.190515,222028,6590,871,553,"{'sequences': 300000, 'vocabulary_size': 871, 'epochs': 5, 'final_loss': 0.5666442381985982}"

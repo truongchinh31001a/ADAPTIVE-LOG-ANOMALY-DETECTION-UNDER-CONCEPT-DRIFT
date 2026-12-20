@@ -20,6 +20,32 @@ The included demo data is synthetic and is only a smoke test. The reportable BGL
 are under `artifacts/bgl/test_primary_fixed/`; the direct RQ1--RQ3 answers are in
 `reports/analysis.md`.
 
+## Final report and published results
+
+The [reviewed English thesis PDF](output/pdf/thesis_submission_english_final_2026-12-14.pdf)
+contains 78 pages, including the common-update-budget comparison, six embedded figures,
+and detailed appendices. Author declarations and final advisor acceptance remain pending.
+
+- [Results index](reports/README.md): study reports and their scope.
+- [Saved CSV tables](reports/tables/): primary, ablation, stress, external/development,
+  and supplementary budget results, including per-seed values.
+- [Figures](reports/figures/): PNG and PDF versions of the saved result plots.
+- [Common-budget study](reports/update_budget_v1.md) and
+  [S6 explanation](reports/s6_periodic_explanation_2026-12-12.md).
+- [Published-file manifest](reports/published_results_manifest.json): Git-published content
+  hashes and the boundary between these files and the separately retained run archive.
+
+Controlled BGL is the main evaluation. H2 is partially supported: Proposed improves on
+Static in S1-S4, but has lower F1 than unrestricted Periodic and does not dominate the
+common-budget comparators. Long anomalies can still cause harmful updates. External
+and baseline-development studies describe transfer limitations rather than independent
+confirmation.
+
+The code and published tables/plots can be inspected from a clone. Raw datasets, processed
+event stores, full predictions/checkpoints and the reserved Thunderbird interval are not
+included. The research artifacts referenced below require the separate archive described
+in the reproduction guides; this repository alone is not a complete recovery package.
+
 ## Quick start
 
 Prerequisites: Python 3.10+ and [uv](https://docs.astral.sh/uv/) (recommended).

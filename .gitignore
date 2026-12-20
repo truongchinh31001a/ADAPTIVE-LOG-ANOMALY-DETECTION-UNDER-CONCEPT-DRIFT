@@ -36,6 +36,17 @@ notebooks/.ipynb_checkpoints/
 !reports/figures/.gitkeep
 !reports/tables/.gitkeep
 
+# Publish compact results used by the thesis; keep raw run artifacts local.
+!reports/figures/*.png
+!reports/figures/*.pdf
+!reports/tables/*.csv
+
+# Publish only the reviewed final report, not intermediate exports or ZIP archives.
+output/*
+!output/pdf/
+output/pdf/*
+!output/pdf/thesis_submission_english_final_2026-12-14.pdf
+
 # Track source instructions/license while keeping the new raw dataset local.
 !data/bronze/thunderbird/
 data/bronze/thunderbird/*

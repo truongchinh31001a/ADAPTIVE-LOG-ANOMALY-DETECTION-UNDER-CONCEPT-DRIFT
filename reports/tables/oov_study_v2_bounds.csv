@@ -1,0 +1,7 @@
+dataset,seed,optimistic_fpr_if_all_normal_oov_fp_removed,maximum_recall_with_known_predictions_fixed,initial_anomaly_oov_already_all_detected
+thunderbird,101,0.04432054683215839,1.0,True
+thunderbird,202,0.022125830627178777,1.0,True
+thunderbird,303,0.025383521810421465,1.0,True
+hdfs_v1,101,0.0016376954776463467,0.5424583171772005,True
+hdfs_v1,202,0.0025099463298710314,0.5428460643660333,True
+hdfs_v1,303,0.0022874333573647343,0.5424583171772005,True

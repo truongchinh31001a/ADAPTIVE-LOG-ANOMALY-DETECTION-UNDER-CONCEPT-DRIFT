@@ -1,0 +1,3 @@
+candidate_targets,sampled_targets,unique_sampled_uids,duplicate_sample_exposures,candidate_context_hashes,sampled_context_hashes,context_hash_not_collision_free_proof,dataset,total_templates,missed_templates,rare_templates,rare_templates_missed,rare_candidate_targets,rare_sampled_targets,total_sequences,missed_sequences,total_hours,missed_hours,sampled_context_fraction,epoch_target_exposures
+1993410,300000,300000,0,763620,142319,True,thunderbird,979,170,547,170,7701,1169,4533,1,62,0,0.18637411277860716,1500000
+2589194,300000,300000,0,70784,21975,True,hdfs_v1,18,0,6,0,212,31,108683,849,26,0,0.3104515144665461,1500000

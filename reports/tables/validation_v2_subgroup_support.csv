@@ -1,0 +1,4 @@
+dataset,split,normal_oov,anomaly_known,anomaly_oov,normal_oov_support_ready,anomaly_known_support_ready,anomaly_oov_support_ready
+thunderbird,train,0.0,6584.0,6.0,False,True,False
+thunderbird,detector_validation,2070.0,156345.0,18.0,True,True,False
+thunderbird,policy_validation,33338.0,115908.0,14.0,True,True,False
